@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="cream" data-font="lexend">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>English UX Flow</title>
+  <meta name="description" content="Curso de inglés Audio-First para profesionales de UX con dislexia: frases cortas, audio primero y práctica sin presión.">
+  <script>
+    // Aplica fuente y tema antes de pintar, para que no haya parpadeo.
+    try {
+      var p = (JSON.parse(localStorage.getItem('english-ux-flow:v1') || '{}').prefs) || {};
+      if (['cream', 'peach', 'dark'].indexOf(p.theme) > -1) document.documentElement.dataset.theme = p.theme;
+      if (['lexend', 'atkinson'].indexOf(p.font) > -1) document.documentElement.dataset.font = p.font;
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@400;700&display=swap">
+  <link rel="stylesheet" href="src/styles/tokens.css">
+  <link rel="stylesheet" href="src/styles/app.css">
+  <script type="module" src="src/js/main.js"></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <p>Cargando el curso…</p>
+  </main>
+  <div id="live-region" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  <noscript>
+    <p class="app">Esta app necesita JavaScript para reproducir el audio y guardar tu progreso.</p>
+  </noscript>
+</body>
+</html>

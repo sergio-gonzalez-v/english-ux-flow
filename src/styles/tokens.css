@@ -1,0 +1,248 @@
+/* ==========================================================================
+   English UX Flow · Design tokens
+   Fuente de reglas: /CLAUDE.md · curso-ingles/00-fuentes/arquitectura.md §3
+   Arquitectura en 3 niveles (skill 03-ui-design-system-wcag):
+     1. Primitivos   → valores crudos. No se usan directo en componentes.
+     2. Semánticos   → significado. Cambian por tema (crema / melocotón / oscuro).
+     3. Componente   → decisiones de cada uno de los 5 componentes base.
+   Tema:   <html data-theme="cream | peach | dark">   (default: cream)
+   Fuente: <html data-font="lexend | atkinson">       (default: lexend)
+   Prohibido: #FFFFFF, #000000, height fijo en contenedores de texto,
+   cursivas, subrayados, text-transform: uppercase, pares rojo-verde.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. PRIMITIVOS
+   -------------------------------------------------------------------------- */
+:root {
+  /* Neutros cálidos (sin blanco ni negro puros) */
+  --color-cream-50: #FBF8F2;
+  --color-cream-100: #F6F1E7;
+  --color-peach-100: #F5E2CA;
+  --color-peach-200: #EDD1B0;
+  --color-charcoal-900: #222222;
+  --color-charcoal-700: #4A4540;
+  --color-stone-500: #6B635A;
+  --color-stone-400: #9A9186;
+  --color-night-900: #1E1C1A;
+  --color-night-800: #2A2724;
+  --color-paper-100: #ECE6DA;
+  --color-paper-300: #C9C1B4;
+
+  /* Roles de color (oscuros para fondo claro) */
+  --color-petrol-700: #0B5563;   /* azul petróleo */
+  --color-violet-700: #5B3D8A;   /* violeta suave oscuro */
+  --color-ochre-700: #7A4A00;    /* ocre / ámbar oscuro */
+  --color-sage-700: #3B6346;     /* verde salvia oscuro */
+
+  /* Roles de color (claros para modo oscuro mate) */
+  --color-petrol-300: #7FC8D4;
+  --color-violet-300: #C3AEE8;
+  --color-ochre-300: #E3B567;
+  --color-sage-300: #9CCBA6;
+
+  /* Tintes de fondo para estados (con texto primario encima) */
+  --color-petrol-50: #DCEBEC;
+  --color-sage-50: #E1ECDF;
+  --color-petrol-950: #16343A;
+  --color-sage-950: #1F3324;
+
+  /* Tipografía: familias */
+  --font-lexend: "Lexend", "Atkinson Hyperlegible", Verdana, Arial, sans-serif;
+  --font-atkinson: "Atkinson Hyperlegible", "Lexend", Verdana, Arial, sans-serif;
+
+  /* Tipografía: escala (cuerpo 18px; encabezados ≥ 20% mayores) */
+  --font-size-100: 1rem;       /* 16px · solo etiquetas secundarias */
+  --font-size-200: 1.125rem;   /* 18px · cuerpo */
+  --font-size-300: 1.375rem;   /* 22px · h3 / frase en tarjeta */
+  --font-size-400: 1.625rem;   /* 26px · h2 */
+  --font-size-500: 2rem;       /* 32px · h1 */
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;     /* único énfasis permitido */
+  --line-height-body: 1.5;
+  --line-height-heading: 1.3;
+  --letter-spacing-body: 0.04em;
+  --word-spacing-body: 0.16em;
+
+  /* Espaciado (base 4px / 8px) */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.5rem;   /* 24px */
+  --space-6: 2rem;     /* 32px */
+  --space-7: 3rem;     /* 48px */
+
+  /* Radios amplios */
+  --radius-sm: 0.5rem;   /* 8px */
+  --radius-md: 0.75rem;  /* 12px */
+  --radius-lg: 1.25rem;  /* 20px */
+  --radius-pill: 999px;
+
+  /* Bordes */
+  --border-width-1: 1px;
+  --border-width-2: 2px;
+  --border-width-3: 3px;
+
+  /* Tamaños mínimos (nunca alturas fijas) */
+  --size-touch-min: 3rem;        /* 48px · ≥ 44px mobile WCAG 2.5.8 */
+  --size-play-min: 4.5rem;       /* 72px · botón Play grande */
+  --size-progress-min: 0.5rem;   /* 8px · barra de progreso */
+  --size-reading-max: 65ch;
+
+  /* Motion */
+  --motion-duration-fast: 120ms;
+  --motion-duration-base: 200ms;
+  --motion-duration-slow: 320ms;
+  --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --motion-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+}
+
+/* --------------------------------------------------------------------------
+   2. SEMÁNTICOS · tema Crema (default, modo claro)
+   Contrastes medidos sobre --bg-cream (#F6F1E7):
+   texto 14.13 · muted 8.42 · action 7.48 · connector 7.52 · ux 6.65 ·
+   feedback-ok 6.10 · borde de control 5.24
+   -------------------------------------------------------------------------- */
+:root,
+[data-theme="cream"] {
+  color-scheme: light;
+
+  --bg-cream: var(--color-cream-100);
+  --bg-peach: var(--color-peach-200);
+
+  --bg-page: var(--bg-cream);
+  --bg-surface: var(--color-cream-50);
+  --text-primary: var(--color-charcoal-900);
+  --text-secondary: var(--color-charcoal-700);
+  --border-control: var(--color-stone-500);
+
+  --role-action: var(--color-petrol-700);
+  --role-connector: var(--color-violet-700);
+  --role-ux: var(--color-ochre-700);
+  --role-neutral: var(--text-primary);
+  --role-feedback-ok: var(--color-sage-700);
+
+  --bg-selected: var(--color-petrol-50);
+  --bg-feedback-ok: var(--color-sage-50);
+  --bg-interactive: var(--role-action);
+  --text-on-interactive: var(--color-cream-50);   /* 7.94 sobre petrol-700 */
+  --focus-ring: var(--color-petrol-700);
+}
+
+/* Tema Melocotón (alternativa BDA cálida, modo claro)
+   Contrastes sobre #EDD1B0: texto 10.87 · muted 6.47 · action 5.75 ·
+   connector 5.79 · ux 5.11 · feedback-ok 4.69 · borde 4.03 (≥ 3 controles) */
+[data-theme="peach"] {
+  color-scheme: light;
+  --bg-page: var(--bg-peach);
+  --bg-surface: var(--color-peach-100);
+}
+
+/* Tema Oscuro mate (modo dual obligatorio; sin negro ni blanco puros)
+   Contrastes sobre #1E1C1A: texto 13.67 · muted 9.52 · action 8.99 ·
+   connector 8.53 · ux 8.96 · feedback-ok 9.31 · borde 5.48 */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: var(--color-night-900);
+  --bg-surface: var(--color-night-800);
+  --text-primary: var(--color-paper-100);
+  --text-secondary: var(--color-paper-300);
+  --border-control: var(--color-stone-400);
+
+  --role-action: var(--color-petrol-300);
+  --role-connector: var(--color-violet-300);
+  --role-ux: var(--color-ochre-300);
+  --role-feedback-ok: var(--color-sage-300);
+
+  --bg-selected: var(--color-petrol-950);
+  --bg-feedback-ok: var(--color-sage-950);
+  --text-on-interactive: var(--color-night-900);
+  --focus-ring: var(--color-petrol-300);
+}
+
+/* Tipografía semántica (selector de fuente) */
+:root,
+[data-font="lexend"] {
+  --font-body: var(--font-lexend);
+}
+[data-font="atkinson"] {
+  --font-body: var(--font-atkinson);
+}
+
+:root {
+  --text-body-size: var(--font-size-200);
+  --text-body-line-height: var(--line-height-body);
+  --text-body-letter-spacing: var(--letter-spacing-body);
+  --text-body-max-width: var(--size-reading-max);
+  --text-phrase-size: var(--font-size-300);
+  --text-heading-size: var(--font-size-400);
+}
+
+/* --------------------------------------------------------------------------
+   3. COMPONENTE · 5 componentes base (arquitectura.md §3)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Comunes */
+  --control-min-height: var(--size-touch-min);
+  --control-padding-inline: var(--space-4);
+  --control-padding-block: var(--space-3);
+  --control-radius: var(--radius-md);
+  --control-border: var(--border-width-2) solid var(--border-control);
+  --focus-outline: var(--border-width-3) solid var(--focus-ring);
+  --focus-offset: var(--border-width-2);
+
+  /* AccessibilityBar */
+  --a11y-bar-gap: var(--space-3);
+  --a11y-bar-padding: var(--space-3) var(--space-4);
+  --a11y-bar-bg: var(--bg-surface);
+  --a11y-segment-radius: var(--radius-pill);
+  --a11y-segment-selected-bg: var(--bg-interactive);
+  --a11y-segment-selected-text: var(--text-on-interactive);
+
+  /* ModuleCard */
+  --module-card-padding: var(--space-5);
+  --module-card-gap: var(--space-3);
+  --module-card-radius: var(--radius-lg);
+  --module-card-bg: var(--bg-surface);
+  --module-progress-min-height: var(--size-progress-min);
+  --module-progress-track: var(--border-control);
+  --module-progress-fill: var(--role-action);
+
+  /* AudioFirstCard */
+  --audio-card-padding: var(--space-5);
+  --audio-card-gap: var(--space-4);
+  --audio-card-radius: var(--radius-lg);
+  --audio-card-bg: var(--bg-surface);
+  --audio-play-min-size: var(--size-play-min);
+  --audio-play-bg: var(--bg-interactive);
+  --audio-play-icon: var(--text-on-interactive);
+  --audio-token-gap: var(--space-2);
+
+  /* QuickCheckOption */
+  --option-min-height: var(--size-touch-min);
+  --option-padding: var(--space-4);
+  --option-radius: var(--radius-md);
+  --option-bg: var(--bg-surface);
+  --option-border: var(--control-border);
+  --option-selected-bg: var(--bg-selected);
+  --option-selected-border: var(--border-width-3) solid var(--role-action);
+  --option-ok-bg: var(--bg-feedback-ok);
+  --option-ok-border: var(--border-width-3) solid var(--role-feedback-ok);
+
+  /* ProgressHeader */
+  --progress-header-padding: var(--space-3) var(--space-4);
+  --progress-header-gap: var(--space-3);
+  --progress-back-min-size: var(--size-touch-min);
+}
+
+/* --------------------------------------------------------------------------
+   Movimiento reducido: sin desplazamientos ni rebotes
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration-fast: 0ms;
+    --motion-duration-base: 0ms;
+    --motion-duration-slow: 0ms;
+  }
+}

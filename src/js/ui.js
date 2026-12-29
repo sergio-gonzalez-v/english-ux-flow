@@ -1,0 +1,209 @@
+// Piezas compartidas de interfaz. Todo se crea con nodos del DOM (sin innerHTML con datos).
+import { getPrefs, setPref, RATES, FONTS, THEMES } from './store.js';
+import * as speech from './speech.js';
+
+/** Crea un elemento: h('p', { class: 'x', onClick: fn }, 'texto', otroNodo) */
+export function h(tag, attrs = {}, ...children) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v === false || v === null || v === undefined) continue;
+    if (k.startsWith('on') && typeof v === 'function') el.addEventListener(k.slice(2).toLowerCase(), v);
+    else if (k === 'class') el.className = v;
+    else if (k === 'dataset') Object.assign(el.dataset, v);
+    else el.setAttribute(k, v === true ? '' : v);
+  }
+  for (const c of children.flat(Infinity)) {
+    if (c === null || c === undefined || c === false) continue;
+    el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  }
+  return el;
+}
+
+const SVG_NS = 'http://www.w3.org/2000/svg';
+const ICONS = {
+  play: [['path', { d: 'M8 4.5 20 12 8 19.5Z', fill: 'currentColor' }]],
+  pause: [
+    ['rect', { x: 6, y: 4, width: 4, height: 16, rx: 1, fill: 'currentColor' }],
+    ['rect', { x: 14, y: 4, width: 4, height: 16, rx: 1, fill: 'currentColor' }],
+  ],
+  back: [['path', { d: 'M15 5 8 12l7 7', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
+  check: [['path', { d: 'm5 12.5 5 4.5 9-10', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
+};
+
+/** Íconos decorativos: el nombre accesible lo da siempre el botón que los contiene. */
+export function icon(name) {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('focusable', 'false');
+  svg.classList.add('icon');
+  for (const [tag, attrs] of ICONS[name]) {
+    const node = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+    svg.append(node);
+  }
+  return svg;
+}
+
+/** Mensajes de estado para lectores de pantalla (WCAG 4.1.3), sin mover el foco. */
+export function announce(message) {
+  const region = document.getElementById('live-region');
+  if (!region) return;
+  region.textContent = '';
+  // Un pequeño retraso garantiza que el mismo mensaje se anuncie dos veces seguidas.
+  setTimeout(() => { region.textContent = message; }, 50);
+}
+
+let groupCount = 0;
+
+/**
+ * Grupo de opciones tipo chip con radios nativos (flechas del teclado incluidas).
+ * @param {{legend:string, options:{value:string,label:string,lang?:string}[], value:string, onChange:(v:string)=>void, compact?:boolean}} cfg
+ */
+export function chipGroup({ legend, options, value, onChange, compact = false }) {
+  const name = `chips-${++groupCount}`;
+  return h('fieldset', { class: `chip-group${compact ? ' chip-group--compact' : ''}` },
+    h('legend', { class: 'chip-group__legend' }, legend),
+    h('div', { class: 'chip-group__options' },
+      options.map((o) => h('label', { class: 'chip' },
+        h('input', {
+          class: 'chip__input', type: 'radio', name, value: o.value,
+          checked: String(o.value) === String(value),
+          onChange: (e) => onChange(e.target.value),
+        }),
+        h('span', { class: 'chip__box' }, icon('check'), h('span', { lang: o.lang || null }, o.label)),
+      )),
+    ),
+  );
+}
+
+export const FONT_LABELS = { lexend: 'Lexend', atkinson: 'Atkinson' };
+export const THEME_LABELS = { cream: 'Crema', peach: 'Melocotón', dark: 'Oscuro' };
+export const rateLabel = (r) => `${r}x`;
+
+/** Selector de velocidad. Todos los selectores de la página quedan sincronizados. */
+export function rateSelector({ compact = false } = {}) {
+  const group = chipGroup({
+    legend: compact ? 'Velocidad' : 'Velocidad del audio',
+    compact,
+    options: RATES.map((r) => ({ value: String(r), label: rateLabel(r) })),
+    value: String(getPrefs().rate),
+    onChange: (v) => {
+      setPref('rate', Number(v));
+      document.querySelectorAll(`.chip__input[value="${v}"]`).forEach((input) => {
+        if (input.closest('[data-rate]')) input.checked = true;
+      });
+      announce(`Velocidad ${rateLabel(Number(v))}`);
+    },
+  });
+  group.dataset.rate = '';
+  return group;
+}
+
+/** AccessibilityBar: fuente, tema y velocidad. Cambios inmediatos y guardados. */
+export function accessibilityBar() {
+  const prefs = getPrefs();
+  const rate = rateSelector();
+  return h('section', { class: 'a11y-bar', 'aria-labelledby': 'a11y-title' },
+    h('h2', { id: 'a11y-title', class: 'visually-hidden' }, 'Preferencias de lectura y audio'),
+    chipGroup({
+      legend: 'Fuente',
+      options: FONTS.map((f) => ({ value: f, label: FONT_LABELS[f] })),
+      value: prefs.font,
+      onChange: (v) => { setPref('font', v); announce(`Fuente ${FONT_LABELS[v]}`); },
+    }),
+    chipGroup({
+      legend: 'Fondo',
+      options: THEMES.map((t) => ({ value: t, label: THEME_LABELS[t] })),
+      value: prefs.theme,
+      onChange: (v) => { setPref('theme', v); announce(`Fondo ${THEME_LABELS[v]}`); },
+    }),
+    rate,
+  );
+}
+
+/** Frase coloreada por función. Cada palabra guarda su posición para resaltarla al hablar. */
+export function phrase(card, { tag = 'p' } = {}) {
+  let offset = 0;
+  return h(tag, { class: 'phrase', lang: 'en' },
+    card.tokens.map((t, i) => {
+      const start = offset;
+      offset += t.text.length + 1;
+      return [
+        h('span', { class: `token token--${t.role}`, dataset: { start: String(start) } }, t.text),
+        i < card.tokens.length - 1 ? ' ' : null,
+      ];
+    }),
+  );
+}
+
+/**
+ * Guía fonética: cada palabra va en un bloque que no se parte (RN-23),
+ * y los guiones son no separables (U+2011) por si el bloque no cabe.
+ */
+export function phonetic(text) {
+  const words = text.split(/\s+/).filter(Boolean);
+  return h('p', { class: 'phonetic', lang: 'es' },
+    words.map((w, i) => [
+      h('span', { class: 'phonetic__word' }, w.replaceAll('-', '\u2011')),
+      i < words.length - 1 ? ' ' : null,
+    ]),
+  );
+}
+
+/**
+ * Botón de audio. Alterna entre escuchar y detener; anuncia el estado.
+ * @param {{text:string, label:string, size?:'large'|'small', highlightIn?:HTMLElement, caption?:boolean}} cfg
+ */
+export function playButton({ text, label, size = 'large', highlightIn = null, caption = true }) {
+  let playing = false;
+  const iconSlot = h('span', { class: 'play__icon' }, icon('play'));
+  const captionEl = caption ? h('span', { class: 'play__caption' }, 'Escuchar') : null;
+  const btn = h('button', { type: 'button', class: `play play--${size}`, 'aria-label': label, 'aria-pressed': 'false' }, iconSlot);
+
+  const clearHighlight = () => highlightIn?.querySelectorAll('.token.is-speaking').forEach((n) => n.classList.remove('is-speaking'));
+  const setPlaying = (value) => {
+    playing = value;
+    btn.setAttribute('aria-pressed', String(value));
+    btn.classList.toggle('is-playing', value);
+    iconSlot.replaceChildren(icon(value ? 'pause' : 'play'));
+    if (captionEl) captionEl.textContent = value ? 'Reproduciendo…' : 'Escuchar';
+    if (!value) clearHighlight();
+  };
+
+  btn.addEventListener('click', () => {
+    if (!speech.isSupported) {
+      announce('Este navegador no puede leer en voz alta. Usa la guía «Cómo suena».');
+      return;
+    }
+    if (playing) {
+      speech.stop();
+      setPlaying(false);
+      announce('Audio detenido');
+      return;
+    }
+    // Detiene cualquier otro botón que estuviera sonando.
+    document.querySelectorAll('.play.is-playing').forEach((other) => other !== btn && other.dispatchEvent(new CustomEvent('audio:reset')));
+    speech.speak(text, {
+      onStart: () => { setPlaying(true); announce('Reproduciendo'); },
+      onEnd: () => setPlaying(false),
+      onBoundary: (charIndex) => {
+        if (!highlightIn) return;
+        const tokens = [...highlightIn.querySelectorAll('.token')];
+        const current = tokens.filter((t) => Number(t.dataset.start) <= charIndex).pop();
+        clearHighlight();
+        current?.classList.add('is-speaking');
+      },
+    });
+  });
+  btn.addEventListener('audio:reset', () => setPlaying(false));
+
+  return captionEl ? h('div', { class: 'play-wrap' }, btn, captionEl) : btn;
+}
+
+/** Aviso cuando no hay síntesis de voz (RN-10). */
+export function speechNotice() {
+  if (speech.isSupported) return null;
+  return h('p', { class: 'notice', role: 'note' },
+    'Este navegador no puede leer en voz alta. Puedes seguir con la guía «Cómo suena» o abrir el curso en Chrome, Edge o Safari.');
+}
