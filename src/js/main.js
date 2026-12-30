@@ -33,14 +33,15 @@ function moduleView([, id, step, stage]) {
   const mod = data.modules.find((m) => m.id === id);
   if (!mod) return home();
   setCurrentModule(mod);
-  if (step === 'cierre') return { title: `${mod.title} · Cierre`, nodes: renderClosing(mod, nextModuleAfter(data.modules, mod)) };
+  if (step === 'cierre') return { title: `${mod.title} · Cierre`, nodes: renderClosing(mod, nextModuleAfter(data.modules, mod), data.blocks.find((b) => b.id === mod.block)) };
+  const courseBlock = data.blocks.find((b) => b.id === mod.block);
   const index = Number(step) - 1;
   if (!mod.cards[index]) return home();
-  if (stage !== 'practica') return { title: `${mod.title} · Frase ${index + 1}`, nodes: renderListen(mod, index) };
+  if (stage !== 'practica') return { title: `${mod.title} · Frase ${index + 1}`, nodes: renderListen(mod, index, courseBlock) };
   const isLast = index + 1 === mod.cards.length;
   return {
     title: `${mod.title} · Práctica ${index + 1}`,
-    nodes: renderPractice(mod, index, `#/m/${mod.id}/${isLast ? 'cierre' : index + 2}`),
+    nodes: renderPractice(mod, index, `#/m/${mod.id}/${isLast ? 'cierre' : index + 2}`, courseBlock),
   };
 }
 

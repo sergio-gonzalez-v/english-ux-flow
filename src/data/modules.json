@@ -15,16 +15,19 @@
     {
       "id": "entrevista",
       "title": "Fundamentos de entrevista",
+      "shortTitle": "Fundamentos",
       "summary": "Preséntate y cuenta tu trabajo."
     },
     {
       "id": "producto",
       "title": "Día a día en producto",
+      "shortTitle": "Producto",
       "summary": "Investiga, opina y entrega con tu equipo."
     },
     {
       "id": "liderazgo",
       "title": "Liderazgo y stakeholders",
+      "shortTitle": "Liderazgo",
       "summary": "Defiende prioridades y decisiones."
     }
   ],

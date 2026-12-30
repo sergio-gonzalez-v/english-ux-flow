@@ -1,5 +1,5 @@
 /* ==========================================================================
-   English UX Flow · Design tokens v2
+   English UX Flow · Design tokens v2.1 (estilo editorial)
    Documentación: curso-ingles/design.md · Reglas: /CLAUDE.md §3 y §6
    Arquitectura en 3 niveles (skill 03-ui-design-system-wcag):
      1. Primitivos   → valores crudos. Los de color y familia no se usan directo
@@ -61,6 +61,8 @@
   --font-size-300: 1.375rem;   /* 22px · h3 / frase en tarjeta */
   --font-size-400: 1.625rem;   /* 26px · h2 */
   --font-size-500: 2rem;       /* 32px · h1 */
+  --font-size-600: 2.25rem;    /* 36px · titular del Dashboard en móvil */
+  --font-size-700: 3rem;       /* 48px · titular del Dashboard en pantalla ancha */
   --font-weight-regular: 400;
   --font-weight-bold: 700;     /* único énfasis permitido */
   --line-height-body: 1.5;
@@ -76,12 +78,13 @@
   --space-5: 1.5rem;   /* 24px */
   --space-6: 2rem;     /* 32px */
   --space-7: 3rem;     /* 48px */
+  --space-8: 4.5rem;   /* 72px · entre secciones */
 
   /* Radios amplios */
   --radius-sm: 0.5rem;   /* 8px */
   --radius-md: 0.75rem;  /* 12px */
   --radius-lg: 1.25rem;  /* 20px */
-  --radius-pill: 999px;
+  --radius-pill: 9999px;
 
   /* Bordes */
   --border-width-1: 1px;
@@ -94,13 +97,16 @@
   --size-icon-md: 1.5rem;        /* 24px */
   --size-icon-lg: 2.25rem;       /* 36px */
   --size-swatch: 1.75rem;        /* 28px · muestra de color */
-  --size-page-max: 40rem;
+  --size-swatch-sm: 0.75rem;     /* 12px · punto de la línea de bloques */
+  --size-page-max: 72rem;        /* Dashboard y módulos */
+  --size-focus-max: 40rem;       /* pantallas de una sola idea */
   --size-progress-min: 0.5rem;   /* 8px · barra de progreso */
   --size-reading-max: 65ch;
+  --size-lead-max: 56ch;         /* párrafo de apoyo del titular */
 
-  /* Elevación sutil (carbón translúcido, nunca negro puro) */
-  --shadow-1: 0 1px 2px rgb(34 34 34 / 0.06), 0 2px 8px rgb(34 34 34 / 0.05);
-  --shadow-2: 0 2px 4px rgb(34 34 34 / 0.08), 0 8px 24px rgb(34 34 34 / 0.10);
+  /* Elevación difusa (carbón translúcido, nunca negro puro) */
+  --shadow-1: 0 1px 2px rgb(34 34 34 / 0.05), 0 4px 16px rgb(34 34 34 / 0.05);
+  --shadow-2: 0 2px 4px rgb(34 34 34 / 0.06), 0 12px 32px rgb(34 34 34 / 0.10);
   --shadow-none: 0 0 0 0 transparent;
 
   /* Motion: micro-interacciones de 150 a 220 ms */
@@ -147,6 +153,8 @@
   --bg-interactive: var(--role-action);
   --text-on-interactive: var(--color-cream-50);   /* 7.94 sobre petrol-700 */
   --focus-ring: var(--color-petrol-700);
+  --text-accent: var(--role-action);      /* palabra clave del titular */
+  --bg-halo: var(--bg-selected);          /* círculo suave, solo decorativo */
   --elevation-card: var(--shadow-1);
   --elevation-panel: var(--shadow-2);
 }
@@ -213,7 +221,7 @@
   --control-padding-inline: var(--space-4);
   --control-padding-block: var(--space-3);
   --control-radius: var(--radius-md);
-  --control-border: var(--border-width-2) solid var(--border-control);
+  --control-border: var(--border-width-1) solid var(--border-control);   /* fino y con contraste ≥ 3:1 */
   --card-border: var(--border-width-1) solid var(--border-subtle);
   --card-radius: var(--radius-lg);
   --card-padding: var(--space-5);
@@ -225,6 +233,25 @@
   --button-padding-inline: var(--space-5);
   --button-primary-bg: var(--bg-interactive);
   --button-primary-text: var(--text-on-interactive);
+
+  /* Eyebrow y etiqueta de bloque */
+  --eyebrow-size: var(--font-size-100);
+  --eyebrow-color: var(--text-secondary);
+  --tag-bg: var(--bg-selected);
+  --tag-text: var(--text-primary);
+  --tag-radius: var(--radius-pill);
+  --tag-padding: var(--space-1) var(--space-3);
+
+  /* BlockFilter (chips píldora) */
+  --filter-radius: var(--radius-pill);
+  --filter-gap: var(--space-2);
+  --filter-active-bg: var(--bg-interactive);
+  --filter-active-text: var(--text-on-interactive);
+
+  /* BlockTimeline */
+  --timeline-line: var(--border-width-2) solid var(--border-subtle);
+  --timeline-dot: var(--role-action);
+  --timeline-gap: var(--space-7);
 
   /* AccessibilityBar y AccessibilityQuickDrawer */
   --a11y-bar-gap: var(--space-5);
@@ -241,6 +268,8 @@
   --module-card-gap: var(--space-3);
   --module-card-radius: var(--card-radius);
   --module-card-bg: var(--bg-surface);
+  --module-metric-size: var(--font-size-400);
+  --module-link-color: var(--role-action);
   --module-progress-min-height: var(--size-progress-min);
   --module-progress-track: var(--border-subtle);
   --module-progress-fill: var(--role-action);
@@ -250,6 +279,7 @@
   --audio-card-gap: var(--space-5);
   --audio-card-radius: var(--card-radius);
   --audio-card-bg: var(--bg-surface);
+  --audio-phrase-size: var(--font-size-400);
   --audio-play-min-size: var(--size-play-min);
   --audio-play-bg: var(--bg-interactive);
   --audio-play-icon: var(--text-on-interactive);
@@ -267,19 +297,29 @@
   --option-ok-border: var(--role-feedback-ok);
 
   /* ProgressHeader */
+  --progress-header-border: var(--card-border);
   --progress-header-padding: var(--space-2) var(--space-4);
   --progress-header-gap: var(--space-3);
   --progress-back-min-size: var(--size-touch-min);
 
   /* DashboardHero */
   --hero-gap: var(--space-4);
-  --hero-title-size: var(--font-size-500);
+  --hero-title-size: var(--font-size-600);
+  --hero-title-accent: var(--text-accent);
+  --hero-halo: var(--bg-halo);
+  --hero-flow-max: 24rem;
 
   /* ProfileStepCard */
   --step-card-padding: var(--card-padding);
   --step-card-gap: var(--space-4);
   --step-card-radius: var(--card-radius);
   --step-card-bg: var(--bg-surface);
+}
+
+@media (min-width: 60rem) {
+  :root {
+    --hero-title-size: var(--font-size-700);
+  }
 }
 
 /* --------------------------------------------------------------------------

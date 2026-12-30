@@ -1,6 +1,6 @@
 // Vista 05 · Micro-lección: 1 idea por pantalla, adaptada al perfil.
 // Pantalla A (escuchar): AudioFirstCard. Pantalla B (practicar): pregunta + 2 QuickCheckOption.
-import { h, icon, announce, phrase, phonetic, playButton, progressHeader, rateSelector, speechNotice } from '../ui.js';
+import { h, icon, announce, phrase, phonetic, playButton, progressHeader, rateSelector, speechNotice, tag } from '../ui.js';
 import { adaptationFor, markCardDone } from '../store.js';
 
 const header = (mod, n, stage) => progressHeader({
@@ -24,7 +24,7 @@ function phoneticBlock(card, mode) {
   return h('div', { class: 'audio-card__block' }, btn, guide);
 }
 
-export function renderListen(mod, index) {
+export function renderListen(mod, index, courseBlock) {
   const card = mod.cards[index];
   const phraseEl = phrase(card);
   return [
@@ -32,9 +32,11 @@ export function renderListen(mod, index) {
     h('main', { class: 'screen' },
       speechNotice(),
       h('section', { class: 'audio-card', 'aria-labelledby': 'audio-title' },
-        h('h1', { id: 'audio-title', class: 'page-title', tabindex: '-1' }, 'Escucha la frase'),
+        tag(courseBlock.shortTitle),
+        h('h1', { id: 'audio-title', class: 'card-title', tabindex: '-1' }, 'Escucha la frase'),
         playButton({ text: card.phrase, label: `Escuchar frase: ${card.phrase}`, highlightIn: phraseEl }),
         rateSelector({ compact: true }),
+        h('hr', { class: 'divider', 'aria-hidden': 'true' }),
         phoneticBlock(card, adaptationFor(mod).phonetics),
         block('Frase', phraseEl),
         block('Significa', h('p', {}, card.spanishMeaning)),
@@ -79,7 +81,7 @@ function optionRow(option, qc, onCorrect) {
     option.say ? playButton({ text: option.say, label: `Escuchar opción: ${option.say}`, size: 'small', caption: false }) : null, btn);
 }
 
-export function renderPractice(mod, index, nextHref) {
+export function renderPractice(mod, index, nextHref, courseBlock) {
   const card = mod.cards[index];
   const qc = card.quickCheck;
   const adaptation = adaptationFor(mod);
@@ -101,7 +103,8 @@ export function renderPractice(mod, index, nextHref) {
     h('main', { class: 'screen' },
       speechNotice(),
       h('section', { class: 'practice', 'aria-labelledby': 'question' },
-        h('h1', { id: 'question', class: 'page-title', tabindex: '-1' }, qc.question),
+        tag(courseBlock.shortTitle),
+        h('h1', { id: 'question', class: 'card-title', tabindex: '-1' }, qc.question),
         playButton({ text: card.phrase, label: listen ? 'Escuchar la frase otra vez' : `Escuchar frase: ${card.phrase}`, size: 'small' }),
         // En las preguntas de oído la frase no se muestra escrita (RN-11).
         listen ? null : phrase(card),

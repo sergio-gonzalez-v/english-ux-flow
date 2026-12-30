@@ -33,6 +33,7 @@ const ICONS = {
     ['path', { d: 'M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11', fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linecap': 'round' }],
   ],
   text: [['path', { d: 'M5 7h14M5 12h14M5 17h8', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round' }]],
+  next: [['path', { d: 'M5 12h13M13 6.5 18.5 12 13 17.5', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
   check: [['path', { d: 'm5 12.5 5 4.5 9-10', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
 };
 
@@ -50,6 +51,35 @@ export function icon(name) {
   }
   return svg;
 }
+
+/** Esquema de un teléfono con el botón de audio en el centro. Solo decorativo. */
+export function phoneArt() {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 160 300');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('focusable', 'false');
+  svg.classList.add('flow__phone');
+  const parts = [
+    ['rect', 'is-surface', { x: 2, y: 2, width: 156, height: 296, rx: 22 }],
+    ['rect', 'is-line', { x: 60, y: 14, width: 40, height: 5, rx: 2.5 }],
+    ['rect', 'is-line', { x: 20, y: 40, width: 84, height: 9, rx: 4.5 }],
+    ['circle', 'is-action', { cx: 58, cy: 124, r: 28 }],
+    ['path', 'is-on-action', { d: 'M50 111 72 124 50 137Z' }],
+    ['rect', 'is-line', { x: 20, y: 184, width: 120, height: 7, rx: 3.5 }],
+    ['rect', 'is-line', { x: 20, y: 202, width: 92, height: 7, rx: 3.5 }],
+    ['rect', 'is-action', { x: 20, y: 252, width: 120, height: 24, rx: 12 }],
+  ];
+  for (const [tag, cls, attrs] of parts) {
+    const node = document.createElementNS(SVG_NS, tag);
+    node.setAttribute('class', cls);
+    for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+    svg.append(node);
+  }
+  return svg;
+}
+
+/** Etiqueta pequeña con el bloque o el paso. */
+export const tag = (text) => h('p', { class: 'tag' }, text);
 
 /** Mensajes de estado para lectores de pantalla (WCAG 4.1.3), sin mover el foco. */
 export function announce(message) {
@@ -149,26 +179,39 @@ function quickDrawer() {
 }
 
 /**
- * ProgressHeader: cabecera de todas las pantallas, con volver y acceso directo a los ajustes.
- * @param {{title:string, subtitle?:string, back?:{href:string,label:string}, settings?:boolean}} cfg
+ * ProgressHeader: cabecera de todas las pantallas, con acceso directo a los ajustes.
+ * Sin `title` muestra la marca (Dashboard y módulos); con `title`, volver y el paso actual.
+ * @param {{title?:string, subtitle?:string, back?:{href:string,label:string}, settings?:boolean}} cfg
  */
-export function progressHeader({ title, subtitle, back, settings = true }) {
+export function progressHeader({ title, subtitle, back, settings = true } = {}) {
   const { btn, drawer } = quickDrawer();
   return h('header', { class: 'app-header' },
     h('div', { class: 'progress-header' },
       back ? h('a', { class: 'icon-btn', href: back.href, 'aria-label': back.label }, icon('back')) : null,
-      h('div', { class: 'progress-header__text' },
-        h('p', { class: 'progress-header__step' }, title),
-        subtitle ? h('p', { class: 'progress-header__module' }, subtitle) : null),
+      title
+        ? h('div', { class: 'progress-header__text' },
+          h('p', { class: 'progress-header__step' }, title),
+          subtitle ? h('p', { class: 'progress-header__module' }, subtitle) : null)
+        : h('a', { class: 'brand', href: '#/', 'aria-label': 'English UX Flow, ir al inicio' },
+          h('span', { class: 'brand__mark' }, icon('sound')), h('span', {}, 'English UX Flow')),
       settings ? btn : null,
     ),
     settings ? drawer : null,
   );
 }
 
+/** CalmClosing: título cercano, una línea de apoyo y acciones. Cierra el Dashboard y cada módulo. */
+export function calmClosing({ title, text }, ...actions) {
+  return h('section', { class: 'calm', 'aria-labelledby': 'calm-title' },
+    h('div', { class: 'stack' },
+      h('h2', { id: 'calm-title', class: 'section-title' }, title),
+      h('p', { class: 'lead' }, text)),
+    actions);
+}
+
 /** Reiniciar curso con confirmación en la misma página (sin ventanas emergentes). */
 export function resetControl(onReset) {
-  const ask = h('button', { type: 'button', class: 'button' }, 'Reiniciar curso');
+  const ask = h('button', { type: 'button', class: 'button button--quiet' }, 'Reiniciar curso');
   const yes = h('button', { type: 'button', class: 'button', onClick: onReset }, 'Sí, reiniciar');
   const no = h('button', { type: 'button', class: 'button button--primary' }, 'No, seguir con mi curso');
   const title = h('h2', { class: 'section-title', tabindex: '-1' }, '¿Reiniciar el curso?');

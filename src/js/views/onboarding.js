@@ -1,5 +1,5 @@
 // Vistas 02 y 03 · Configuración visual y test de comodidad de lectura.
-import { h, icon, announce, fontSelector, themeSelector, progressHeader, PROFILE_LABELS } from '../ui.js';
+import { h, icon, announce, tag, fontSelector, themeSelector, progressHeader, PROFILE_LABELS } from '../ui.js';
 import { getProfile, setProfile, DEFAULT_PROFILE } from '../store.js';
 
 // Cada respuesta suma apoyo: 0 (poco) a 2 (mucho). No mide inglés ni diagnostica.
@@ -35,11 +35,11 @@ export function renderConfig() {
     progressHeader({ title: 'Paso 1 de 2', subtitle: 'Tu lectura', back: { href: '#/', label: 'Volver al inicio' }, settings: false }),
     h('main', { class: 'screen' },
       h('div', { class: 'stack' },
-        h('h1', { class: 'page-title', tabindex: '-1' }, 'Elige cómo quieres leer'),
-        h('p', {}, 'Lo ves al instante. Puedes cambiarlo cuando quieras en Ajustes.')),
+        h('h1', { class: 'page-title page-title--large', tabindex: '-1' }, 'Elige cómo quieres ', h('span', { class: 'accent' }, 'leer')),
+        h('p', { class: 'lead' }, 'Lo ves al instante. Puedes cambiarlo cuando quieras en Ajustes.')),
       h('div', { class: 'a11y-bar' }, fontSelector(), themeSelector()),
       h('section', { class: 'step-card', 'aria-label': 'Ejemplo de lectura' },
-        h('p', { class: 'label' }, 'Así se verá el texto'),
+        tag('Así se verá el texto'),
         h('p', {}, 'Escucha primero, lee después. Una idea por pantalla.')),
       h('nav', { class: 'actions', 'aria-label': 'Siguiente paso' },
         h('a', { class: 'button button--primary', href: getProfile() ? '#/modulos' : '#/test/1' }, 'Continuar')),
@@ -83,12 +83,13 @@ export function renderQuestion(index, data) {
 
   return [
     progressHeader({
-      title: 'Paso 2 de 2', subtitle: `Pregunta ${index + 1} de ${QUESTIONS.length}`,
+      title: 'Paso 2 de 2', subtitle: 'Tu comodidad',
       back: index ? { href: `#/test/${index}`, label: 'Volver a la pregunta anterior' } : { href: '#/config', label: 'Volver al paso 1' },
     }),
     h('main', { class: 'screen' },
       index === 0 ? h('p', {}, 'Tus respuestas adaptan el curso a ti. No es un diagnóstico médico ni hay respuestas malas.') : null,
       h('section', { class: 'step-card', 'aria-labelledby': 'question' },
+        tag(`Pregunta ${index + 1} de ${QUESTIONS.length}`),
         h('h1', { id: 'question', class: 'page-title', tabindex: '-1' }, q.text), group),
       h('nav', { class: 'actions', 'aria-label': 'Siguiente paso' },
         next,
@@ -110,8 +111,9 @@ export function renderResult() {
     h('main', { class: 'screen' },
       h('section', { class: 'step-card', 'aria-labelledby': 'result-title' },
         h('div', { class: 'stack' },
-          h('p', { class: 'label' }, 'Tu curso está listo'),
-          h('h1', { id: 'result-title', class: 'page-title', tabindex: '-1' }, PROFILE_LABELS[level])),
+          tag('Tu curso está listo'),
+          h('h1', { id: 'result-title', class: 'page-title page-title--large', tabindex: '-1' }, PROFILE_LABELS[level])),
+        h('hr', { class: 'divider', 'aria-hidden': 'true' }),
         h('ul', { class: 'bullets', role: 'list' },
           CHANGES[level].map((t) => h('li', { class: 'bullets__item' }, icon('check'), h('span', {}, t)))),
         h('p', { class: 'muted' }, 'Es una adaptación, no un diagnóstico. Puedes repetir el test cuando quieras.')),
