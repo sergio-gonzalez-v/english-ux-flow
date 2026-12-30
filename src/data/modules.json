@@ -1,6 +1,33 @@
 {
-  "version": 1,
-  "roles": ["action", "connector", "ux", "neutral"],
+  "version": 2,
+  "roles": [
+    "action",
+    "connector",
+    "ux",
+    "neutral"
+  ],
+  "profiles": [
+    "alto",
+    "medio",
+    "ligero"
+  ],
+  "blocks": [
+    {
+      "id": "entrevista",
+      "title": "Fundamentos de entrevista",
+      "summary": "Preséntate y cuenta tu trabajo."
+    },
+    {
+      "id": "producto",
+      "title": "Día a día en producto",
+      "summary": "Investiga, opina y entrega con tu equipo."
+    },
+    {
+      "id": "liderazgo",
+      "title": "Liderazgo y stakeholders",
+      "summary": "Defiende prioridades y decisiones."
+    }
+  ],
   "modules": [
     {
       "id": "m1-presentacion-ux",
@@ -8,6 +35,12 @@
       "objective": "Presentarte con seguridad en 30 segundos.",
       "soundFocus": "Sonidos de inicio y verbos de acción cortos",
       "durationMinutes": 4,
+      "block": "entrevista",
+      "adaptations": {
+        "alto": { "suggestedRate": 0.75, "phonetics": "always", "distractor": "alto", "showGloss": true },
+        "medio": { "suggestedRate": 1, "phonetics": "lesson", "distractor": "medio", "showGloss": true },
+        "ligero": { "suggestedRate": 1, "phonetics": "onDemand", "distractor": "ligero", "showGloss": false }
+      },
       "cards": [
         {
           "id": "m1-c1",
@@ -25,10 +58,13 @@
           "quickCheck": {
             "type": "listen",
             "question": "Escucha la frase. ¿Qué verbo oíste al inicio?",
-            "options": [
-              { "text": "lead (liderar)", "isCorrect": true },
-              { "text": "read (leer)", "isCorrect": false }
-            ],
+            "correct": { "text": "lead", "gloss": "liderar", "say": "lead" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "manage", "gloss": "gestionar", "say": "manage" },
+              "medio": { "text": "read", "gloss": "leer", "say": "read" },
+              "ligero": { "text": "need", "gloss": "necesitar", "say": "need" }
+            },
             "feedbackOk": "Muy bien. Lead suena «lid», con i larga.",
             "feedbackRetry": "Casi. Escúchala otra vez: lead empieza con l, «lid»."
           }
@@ -49,10 +85,13 @@
           "quickCheck": {
             "type": "context",
             "question": "¿Qué cuentas de ti con esta frase?",
-            "options": [
-              { "text": "Cómo usas lo que aprendes de los usuarios", "isCorrect": true },
-              { "text": "Cuántos años llevas trabajando", "isCorrect": false }
-            ],
+            "correct": { "text": "Cómo usas lo que aprendes de los usuarios" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "En qué ciudad vives" },
+              "medio": { "text": "Cuántos años llevas trabajando" },
+              "ligero": { "text": "Cómo organizas a tu equipo de investigación" }
+            },
             "feedbackOk": "Exacto. Muestras que la investigación te lleva a decidir.",
             "feedbackRetry": "Piensa en research: habla de lo que aprendes y cómo lo usas."
           }
@@ -73,255 +112,111 @@
           "quickCheck": {
             "type": "listen",
             "question": "Escucha la frase. ¿Qué palabra oíste?",
-            "options": [
-              { "text": "sheep (oveja), con i larga", "isCorrect": false },
-              { "text": "ship (lanzar, entregar), con i corta", "isCorrect": true }
-            ],
+            "correct": { "text": "ship", "gloss": "lanzar, entregar", "say": "ship" },
+            "correctPosition": 1,
+            "distractors": {
+              "alto": { "text": "start", "gloss": "empezar", "say": "start" },
+              "medio": { "text": "sheep", "gloss": "oveja, con i larga", "say": "sheep" },
+              "ligero": { "text": "chip", "gloss": "ficha, con ch", "say": "chip" }
+            },
             "feedbackOk": "Bien hecho. Ship es corta y rápida: «ship».",
-            "feedbackRetry": "Son muy parecidas. Ship tiene una i corta; vuelve a escucharla."
+            "feedbackRetry": "Escucha la palabra otra vez: ship es corta y empieza con «sh»."
           }
         }
       ]
     },
     {
-      "id": "m2-discovery-research",
-      "title": "Discovery & Research",
-      "objective": "Explicar cómo validas problemas con usuarios.",
-      "soundFocus": "Palabras con -y final y terminación -tion",
+      "id": "m6-casos-portafolio",
+      "title": "Casos de portafolio",
+      "objective": "Contar un proyecto con problema, prueba y resultado.",
+      "soundFocus": "Los tres sonidos del final -ed",
       "durationMinutes": 5,
+      "block": "entrevista",
+      "adaptations": {
+        "alto": { "suggestedRate": 0.75, "phonetics": "always", "distractor": "alto", "showGloss": true },
+        "medio": { "suggestedRate": 0.75, "phonetics": "lesson", "distractor": "medio", "showGloss": true },
+        "ligero": { "suggestedRate": 1, "phonetics": "onDemand", "distractor": "ligero", "showGloss": false }
+      },
       "cards": [
         {
-          "id": "m2-c1",
-          "phrase": "We start every project with discovery.",
-          "tokens": [
-            { "text": "We", "role": "neutral" },
-            { "text": "start", "role": "action" },
-            { "text": "every", "role": "neutral" },
-            { "text": "project", "role": "ux" },
-            { "text": "with", "role": "connector" },
-            { "text": "discovery.", "role": "ux" }
-          ],
-          "phoneticEs": "uí start é-vri pró-yect uid dis-cá-ve-ri",
-          "spanishMeaning": "Empezamos cada proyecto con una fase de descubrimiento.",
-          "quickCheck": {
-            "type": "listen",
-            "question": "Escucha discovery. ¿Cómo suena la y del final?",
-            "options": [
-              { "text": "Como una i: «dis-cá-ve-ri»", "isCorrect": true },
-              { "text": "Como «ai»: «dis-cá-ve-rai»", "isCorrect": false }
-            ],
-            "feedbackOk": "Así es. La -y final suena «i», igual que en every.",
-            "feedbackRetry": "Escucha el final otra vez: la -y suena como una i corta."
-          }
-        },
-        {
-          "id": "m2-c2",
-          "phrase": "I validate problems before proposing solutions.",
+          "id": "m6-c1",
+          "phrase": "I noticed users dropped at checkout.",
           "tokens": [
             { "text": "I", "role": "neutral" },
-            { "text": "validate", "role": "action" },
-            { "text": "problems", "role": "neutral" },
-            { "text": "before", "role": "connector" },
-            { "text": "proposing", "role": "action" },
-            { "text": "solutions.", "role": "ux" }
+            { "text": "noticed", "role": "action" },
+            { "text": "users", "role": "ux" },
+            { "text": "dropped", "role": "action" },
+            { "text": "at", "role": "connector" },
+            { "text": "checkout.", "role": "ux" }
           ],
-          "phoneticEs": "ái vá-li-deit pró-blems bi-fór pro-póu-sing so-lú-shons",
-          "spanishMeaning": "Valido los problemas antes de proponer soluciones.",
+          "phoneticEs": "ái nóu-tist iú-sers drópt at chéc-aut",
+          "spanishMeaning": "Noté que los usuarios abandonaban en el pago.",
           "quickCheck": {
             "type": "listen",
-            "question": "Escucha solutions. ¿Cómo suena el final -tion?",
-            "options": [
-              { "text": "«shon», como un shhh suave", "isCorrect": true },
-              { "text": "«sión», como en español", "isCorrect": false }
-            ],
-            "feedbackOk": "Perfecto. -tion siempre suena «shon».",
-            "feedbackRetry": "Es una trampa común del español. En inglés -tion suena «shon»."
+            "question": "Escucha dropped. ¿Cómo suena el final -ed?",
+            "correct": { "text": "Como una t: «drópt»" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "Como «edo»: «dro-pé-do»" },
+              "medio": { "text": "Como «ed»: «dró-ped»" },
+              "ligero": { "text": "Como una d: «drópd»" }
+            },
+            "feedbackOk": "Así es. Después de una p, -ed suena como una t.",
+            "feedbackRetry": "Escucha el final otra vez: es corto y suena como una t."
           }
         },
         {
-          "id": "m2-c3",
-          "phrase": "Users showed us a real opportunity.",
-          "tokens": [
-            { "text": "Users", "role": "ux" },
-            { "text": "showed", "role": "action" },
-            { "text": "us", "role": "neutral" },
-            { "text": "a", "role": "neutral" },
-            { "text": "real", "role": "neutral" },
-            { "text": "opportunity.", "role": "ux" }
-          ],
-          "phoneticEs": "iú-sers shoud as a ríal o-por-tiú-ni-ti",
-          "spanishMeaning": "Los usuarios nos mostraron una oportunidad real.",
-          "quickCheck": {
-            "type": "context",
-            "question": "¿Cuándo usarías esta frase?",
-            "options": [
-              { "text": "Al pedir más presupuesto", "isCorrect": false },
-              { "text": "Al contar un hallazgo de una entrevista", "isCorrect": true }
-            ],
-            "feedbackOk": "Muy bien. Es ideal para contar lo que descubriste con usuarios.",
-            "feedbackRetry": "Fíjate en Users showed us: habla de algo que te mostraron los usuarios."
-          }
-        }
-      ]
-    },
-    {
-      "id": "m3-tradeoffs-roadmap",
-      "title": "Trade-offs & Roadmap",
-      "objective": "Defender prioridades frente a stakeholders.",
-      "soundFocus": "Vocales largas y pares de contraste (more / less)",
-      "durationMinutes": 4,
-      "cards": [
-        {
-          "id": "m3-c1",
-          "phrase": "We chose speed over more features.",
+          "id": "m6-c2",
+          "phrase": "We tested three ideas with users.",
           "tokens": [
             { "text": "We", "role": "neutral" },
-            { "text": "chose", "role": "action" },
-            { "text": "speed", "role": "neutral" },
-            { "text": "over", "role": "connector" },
-            { "text": "more", "role": "neutral" },
-            { "text": "features.", "role": "ux" }
+            { "text": "tested", "role": "action" },
+            { "text": "three", "role": "neutral" },
+            { "text": "ideas", "role": "ux" },
+            { "text": "with", "role": "connector" },
+            { "text": "users.", "role": "ux" }
           ],
-          "phoneticEs": "uí chous spid óu-ver mor fí-chers",
-          "spanishMeaning": "Elegimos la rapidez en lugar de más funciones.",
+          "phoneticEs": "uí tés-tid zri ai-dí-as uid iú-sers",
+          "spanishMeaning": "Probamos tres ideas con usuarios.",
           "quickCheck": {
             "type": "listen",
-            "question": "Escucha la frase. ¿Oíste more o less?",
-            "options": [
-              { "text": "more (más)", "isCorrect": true },
-              { "text": "less (menos)", "isCorrect": false }
-            ],
-            "feedbackOk": "Bien. More suena «mor»: elegiste no sumar más funciones.",
-            "feedbackRetry": "Vuelve a escuchar: suena «mor», que significa más."
+            "question": "Escucha tested. ¿Cómo suena el final -ed?",
+            "correct": { "text": "Suma una sílaba: «tés-tid»" },
+            "correctPosition": 1,
+            "distractors": {
+              "alto": { "text": "Como «ado»: «tes-tá-do»" },
+              "medio": { "text": "No suena: «tes»" },
+              "ligero": { "text": "Una t, sin otra sílaba: «test»" }
+            },
+            "feedbackOk": "Muy bien. Después de una t, -ed suma una sílaba.",
+            "feedbackRetry": "Cuenta las sílabas: el final añade una más, «tés-tid»."
           }
         },
         {
-          "id": "m3-c2",
-          "phrase": "Let's move this to the roadmap.",
+          "id": "m6-c3",
+          "phrase": "The result improved our conversion rate.",
           "tokens": [
-            { "text": "Let's", "role": "neutral" },
-            { "text": "move", "role": "action" },
-            { "text": "this", "role": "neutral" },
-            { "text": "to", "role": "connector" },
-            { "text": "the", "role": "neutral" },
-            { "text": "roadmap.", "role": "ux" }
+            { "text": "The", "role": "neutral" },
+            { "text": "result", "role": "ux" },
+            { "text": "improved", "role": "action" },
+            { "text": "our", "role": "neutral" },
+            { "text": "conversion", "role": "ux" },
+            { "text": "rate.", "role": "ux" }
           ],
-          "phoneticEs": "lets muv dis tu de róud-map",
-          "spanishMeaning": "Pasemos esto al roadmap, para más adelante.",
+          "phoneticEs": "de ri-sált im-prúvd áu-er con-vér-shon réit",
+          "spanishMeaning": "El resultado mejoró nuestra tasa de conversión.",
           "quickCheck": {
             "type": "context",
-            "question": "¿Qué le estás diciendo al stakeholder?",
-            "options": [
-              { "text": "Que algo ya está terminado", "isCorrect": false },
-              { "text": "Que algo no es prioridad ahora", "isCorrect": true }
-            ],
-            "feedbackOk": "Exacto. Lo guardas para después sin decir que no.",
-            "feedbackRetry": "Piensa en roadmap: es el plan de lo que viene más adelante."
-          }
-        },
-        {
-          "id": "m3-c3",
-          "phrase": "Less scope means a faster release.",
-          "tokens": [
-            { "text": "Less", "role": "neutral" },
-            { "text": "scope", "role": "ux" },
-            { "text": "means", "role": "action" },
-            { "text": "a", "role": "neutral" },
-            { "text": "faster", "role": "neutral" },
-            { "text": "release.", "role": "ux" }
-          ],
-          "phoneticEs": "les scoup mins a fás-ter ri-lís",
-          "spanishMeaning": "Menos alcance significa un lanzamiento más rápido.",
-          "quickCheck": {
-            "type": "listen",
-            "question": "Escucha release. ¿Cómo suena la ea?",
-            "options": [
-              { "text": "Una i larga: «ri-lís»", "isCorrect": true },
-              { "text": "Dos vocales separadas: «re-le-ás»", "isCorrect": false }
-            ],
-            "feedbackOk": "Muy bien. La ea suena como una i larga, igual que en means.",
-            "feedbackRetry": "Escucha otra vez: la ea se une en un solo sonido, «i» larga."
-          }
-        }
-      ]
-    },
-    {
-      "id": "m4-handoff-producto",
-      "title": "Handoff & Producto",
-      "objective": "Alinear diseño con desarrollo y negocio.",
-      "soundFocus": "Combinaciones sh / ch / th y consonantes mudas",
-      "durationMinutes": 5,
-      "cards": [
-        {
-          "id": "m4-c1",
-          "phrase": "I share specs before the handoff.",
-          "tokens": [
-            { "text": "I", "role": "neutral" },
-            { "text": "share", "role": "action" },
-            { "text": "specs", "role": "ux" },
-            { "text": "before", "role": "connector" },
-            { "text": "the", "role": "neutral" },
-            { "text": "handoff.", "role": "ux" }
-          ],
-          "phoneticEs": "ái sher specs bi-fór de jánd-of",
-          "spanishMeaning": "Comparto las especificaciones antes de la entrega a desarrollo.",
-          "quickCheck": {
-            "type": "listen",
-            "question": "Escucha share. ¿Con qué sonido empieza?",
-            "options": [
-              { "text": "ch, como en chocolate", "isCorrect": false },
-              { "text": "sh, como cuando pides silencio", "isCorrect": true }
-            ],
-            "feedbackOk": "Perfecto. Share empieza con un shhh suave.",
-            "feedbackRetry": "Escucha de nuevo: es el sonido de pedir silencio, shhh."
-          }
-        },
-        {
-          "id": "m4-c2",
-          "phrase": "Let's check the design with engineering.",
-          "tokens": [
-            { "text": "Let's", "role": "neutral" },
-            { "text": "check", "role": "action" },
-            { "text": "the", "role": "neutral" },
-            { "text": "design", "role": "ux" },
-            { "text": "with", "role": "connector" },
-            { "text": "engineering.", "role": "ux" }
-          ],
-          "phoneticEs": "lets chec de di-sáin uid en-yi-ní-ring",
-          "spanishMeaning": "Revisemos el diseño con el equipo de ingeniería.",
-          "quickCheck": {
-            "type": "listen",
-            "question": "Escucha design. ¿Se pronuncia la g?",
-            "options": [
-              { "text": "No, es muda: «di-sáin»", "isCorrect": true },
-              { "text": "Sí: «di-sig-n»", "isCorrect": false }
-            ],
-            "feedbackOk": "Así es. La g de design no suena.",
-            "feedbackRetry": "Es una letra muda. Escucha: «di-sáin», sin g."
-          }
-        },
-        {
-          "id": "m4-c3",
-          "phrase": "Both teams think about the user.",
-          "tokens": [
-            { "text": "Both", "role": "neutral" },
-            { "text": "teams", "role": "neutral" },
-            { "text": "think", "role": "action" },
-            { "text": "about", "role": "connector" },
-            { "text": "the", "role": "neutral" },
-            { "text": "user.", "role": "ux" }
-          ],
-          "phoneticEs": "bóuz tims zink a-báut de iú-ser",
-          "spanishMeaning": "Los dos equipos piensan en el usuario.",
-          "quickCheck": {
-            "type": "listen",
-            "question": "Escucha think. ¿Dónde va la lengua en th?",
-            "options": [
-              { "text": "Detrás de los dientes, como una t", "isCorrect": false },
-              { "text": "Entre los dientes, soplando suave", "isCorrect": true }
-            ],
-            "feedbackOk": "Muy bien. La lengua asoma un poco entre los dientes.",
-            "feedbackRetry": "Prueba asomar la lengua entre los dientes y soplar suave: «zink»."
+            "question": "¿Qué parte de tu caso cuentas con esta frase?",
+            "correct": { "text": "El impacto que tuvo tu diseño" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "Tu horario de trabajo" },
+              "medio": { "text": "El problema que encontraste al inicio" },
+              "ligero": { "text": "La solución que diseñaste" }
+            },
+            "feedbackOk": "Exacto. Cierras el caso con un resultado.",
+            "feedbackRetry": "Fíjate en result e improved: hablas de lo que mejoró al final."
           }
         }
       ]
@@ -332,6 +227,12 @@
       "objective": "Ganar tiempo o pedir claridad en vivo.",
       "soundFocus": "Conectores breves de 2 a 4 palabras",
       "durationMinutes": 3,
+      "block": "entrevista",
+      "adaptations": {
+        "alto": { "suggestedRate": 0.75, "phonetics": "always", "distractor": "alto", "showGloss": true },
+        "medio": { "suggestedRate": 1, "phonetics": "lesson", "distractor": "medio", "showGloss": true },
+        "ligero": { "suggestedRate": 1, "phonetics": "onDemand", "distractor": "ligero", "showGloss": false }
+      },
       "cards": [
         {
           "id": "m5-c1",
@@ -347,13 +248,16 @@
           "spanishMeaning": "¿Podrías repetirlo, por favor?",
           "quickCheck": {
             "type": "context",
-            "question": "No entendiste la pregunta. ¿Qué dices?",
-            "options": [
-              { "text": "Could you repeat that, please?", "isCorrect": true },
-              { "text": "I lead design for digital products.", "isCorrect": false }
-            ],
+            "question": "¿Para qué sirve esta frase?",
+            "correct": { "text": "Para pedir que lo digan otra vez" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "Para presentarte" },
+              "medio": { "text": "Para terminar la llamada" },
+              "ligero": { "text": "Para pedir que hablen más bajo" }
+            },
             "feedbackOk": "Exacto. Pedir que repitan es normal y profesional.",
-            "feedbackRetry": "Esa frase es para presentarte. Aquí necesitas pedir que repitan."
+            "feedbackRetry": "Fíjate en repeat: pides que lo digan otra vez."
           }
         },
         {
@@ -372,10 +276,13 @@
           "quickCheck": {
             "type": "context",
             "question": "¿Para qué sirve esta frase?",
-            "options": [
-              { "text": "Para terminar la reunión", "isCorrect": false },
-              { "text": "Para ganar tiempo antes de responder", "isCorrect": true }
-            ],
+            "correct": { "text": "Para ganar tiempo antes de responder" },
+            "correctPosition": 1,
+            "distractors": {
+              "alto": { "text": "Para saludar al equipo" },
+              "medio": { "text": "Para terminar la reunión" },
+              "ligero": { "text": "Para pedir que repitan la pregunta" }
+            },
             "feedbackOk": "Muy bien. Te da unos segundos sin perder seguridad.",
             "feedbackRetry": "Fíjate en think: te da un momento para pensar tu respuesta."
           }
@@ -396,12 +303,495 @@
           "quickCheck": {
             "type": "listen",
             "question": "Escucha la frase. ¿Qué oíste al inicio?",
-            "options": [
-              { "text": "Just to confirm", "isCorrect": true },
-              { "text": "Just in time", "isCorrect": false }
-            ],
+            "correct": { "text": "Just to confirm", "gloss": "solo para confirmar", "say": "Just to confirm" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "Thank you all", "gloss": "gracias a todos", "say": "Thank you all" },
+              "medio": { "text": "Just in time", "gloss": "justo a tiempo", "say": "Just in time" },
+              "ligero": { "text": "Just to compare", "gloss": "solo para comparar", "say": "Just to compare" }
+            },
             "feedbackOk": "Perfecto. Just to confirm te ayuda a comprobar que entendiste.",
             "feedbackRetry": "Escucha otra vez el inicio: «yast tu con-férm»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m2-discovery-research",
+      "title": "Discovery & Research",
+      "objective": "Explicar cómo validas problemas con usuarios.",
+      "soundFocus": "Palabras con -y final y terminación -tion",
+      "durationMinutes": 5,
+      "block": "producto",
+      "adaptations": {
+        "alto": { "suggestedRate": 0.75, "phonetics": "always", "distractor": "alto", "showGloss": true },
+        "medio": { "suggestedRate": 1, "phonetics": "lesson", "distractor": "medio", "showGloss": true },
+        "ligero": { "suggestedRate": 1, "phonetics": "onDemand", "distractor": "ligero", "showGloss": false }
+      },
+      "cards": [
+        {
+          "id": "m2-c1",
+          "phrase": "We start every project with discovery.",
+          "tokens": [
+            { "text": "We", "role": "neutral" },
+            { "text": "start", "role": "action" },
+            { "text": "every", "role": "neutral" },
+            { "text": "project", "role": "ux" },
+            { "text": "with", "role": "connector" },
+            { "text": "discovery.", "role": "ux" }
+          ],
+          "phoneticEs": "uí start é-vri pró-yect uid dis-cá-ve-ri",
+          "spanishMeaning": "Empezamos cada proyecto con una fase de descubrimiento.",
+          "quickCheck": {
+            "type": "listen",
+            "question": "Escucha discovery. ¿Cómo suena la y del final?",
+            "correct": { "text": "Como una i: «dis-cá-ve-ri»" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "No suena: «dis-cá-ver»" },
+              "medio": { "text": "Como «ai»: «dis-cá-ve-rai»" },
+              "ligero": { "text": "Como «ei»: «dis-cá-ve-rei»" }
+            },
+            "feedbackOk": "Así es. La -y final suena «i», igual que en every.",
+            "feedbackRetry": "Escucha el final otra vez: la -y suena como una i corta."
+          }
+        },
+        {
+          "id": "m2-c2",
+          "phrase": "I validate problems before proposing solutions.",
+          "tokens": [
+            { "text": "I", "role": "neutral" },
+            { "text": "validate", "role": "action" },
+            { "text": "problems", "role": "neutral" },
+            { "text": "before", "role": "connector" },
+            { "text": "proposing", "role": "action" },
+            { "text": "solutions.", "role": "ux" }
+          ],
+          "phoneticEs": "ái vá-li-deit pró-blems bi-fór pro-póu-sing so-lú-shons",
+          "spanishMeaning": "Valido los problemas antes de proponer soluciones.",
+          "quickCheck": {
+            "type": "listen",
+            "question": "Escucha solutions. ¿Cómo suena el final -tion?",
+            "correct": { "text": "«shon», como un shhh suave" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "«tion», letra por letra" },
+              "medio": { "text": "«sión», como en español" },
+              "ligero": { "text": "«chon», con una ch fuerte" }
+            },
+            "feedbackOk": "Perfecto. El final -tion casi siempre suena «shon».",
+            "feedbackRetry": "Escucha el final otra vez. En inglés, -tion suena «shon»."
+          }
+        },
+        {
+          "id": "m2-c3",
+          "phrase": "Users showed us a real opportunity.",
+          "tokens": [
+            { "text": "Users", "role": "ux" },
+            { "text": "showed", "role": "action" },
+            { "text": "us", "role": "neutral" },
+            { "text": "a", "role": "neutral" },
+            { "text": "real", "role": "neutral" },
+            { "text": "opportunity.", "role": "ux" }
+          ],
+          "phoneticEs": "iú-sers shoud as a ríal o-por-tiú-ni-ti",
+          "spanishMeaning": "Los usuarios nos mostraron una oportunidad real.",
+          "quickCheck": {
+            "type": "context",
+            "question": "¿Cuándo usarías esta frase?",
+            "correct": { "text": "Al contar un hallazgo de una entrevista" },
+            "correctPosition": 1,
+            "distractors": {
+              "alto": { "text": "Al despedirte de una reunión" },
+              "medio": { "text": "Al pedir más presupuesto" },
+              "ligero": { "text": "Al mostrar una solución ya diseñada" }
+            },
+            "feedbackOk": "Muy bien. Es ideal para contar lo que descubriste con usuarios.",
+            "feedbackRetry": "Fíjate en Users showed us: habla de algo que te mostraron los usuarios."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7-critica-diseno",
+      "title": "Crítica de diseño",
+      "objective": "Preguntar y opinar en una revisión de diseño.",
+      "soundFocus": "Preguntas con what y how, y la h soplada",
+      "durationMinutes": 4,
+      "block": "producto",
+      "adaptations": {
+        "alto": { "suggestedRate": 0.75, "phonetics": "always", "distractor": "alto", "showGloss": true },
+        "medio": { "suggestedRate": 1, "phonetics": "lesson", "distractor": "medio", "showGloss": true },
+        "ligero": { "suggestedRate": 1, "phonetics": "onDemand", "distractor": "ligero", "showGloss": false }
+      },
+      "cards": [
+        {
+          "id": "m7-c1",
+          "phrase": "What problem does this screen solve?",
+          "tokens": [
+            { "text": "What", "role": "connector" },
+            { "text": "problem", "role": "ux" },
+            { "text": "does", "role": "neutral" },
+            { "text": "this", "role": "neutral" },
+            { "text": "screen", "role": "ux" },
+            { "text": "solve?", "role": "action" }
+          ],
+          "phoneticEs": "uát pró-blem das dis scrin solv",
+          "spanishMeaning": "¿Qué problema resuelve esta pantalla?",
+          "quickCheck": {
+            "type": "listen",
+            "question": "Escucha what. ¿Cómo empieza?",
+            "correct": { "text": "«ua», como en agua: «uát»" },
+            "correctPosition": 1,
+            "distractors": {
+              "alto": { "text": "«cha»: «chat»" },
+              "medio": { "text": "«fa»: «fat»" },
+              "ligero": { "text": "«ja», con j fuerte: «jat»" }
+            },
+            "feedbackOk": "Muy bien. What empieza con «ua», como agua.",
+            "feedbackRetry": "Escucha el inicio otra vez: suena «ua», como en agua."
+          }
+        },
+        {
+          "id": "m7-c2",
+          "phrase": "How does this help the user?",
+          "tokens": [
+            { "text": "How", "role": "connector" },
+            { "text": "does", "role": "neutral" },
+            { "text": "this", "role": "neutral" },
+            { "text": "help", "role": "action" },
+            { "text": "the", "role": "neutral" },
+            { "text": "user?", "role": "ux" }
+          ],
+          "phoneticEs": "jáu das dis jelp de iú-ser",
+          "spanishMeaning": "¿Cómo ayuda esto al usuario?",
+          "quickCheck": {
+            "type": "listen",
+            "question": "Escucha how. ¿Cómo suena la h?",
+            "correct": { "text": "Se sopla, como una j suave: «jáu»" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "Como una ch: «cháu»" },
+              "medio": { "text": "No suena: «áu»" },
+              "ligero": { "text": "Como una g: «gáu»" }
+            },
+            "feedbackOk": "Eso es. La h de how y help se sopla suave.",
+            "feedbackRetry": "Prueba soplar suave antes de «áu»: «jáu»."
+          }
+        },
+        {
+          "id": "m7-c3",
+          "phrase": "Can we try a simpler version?",
+          "tokens": [
+            { "text": "Can", "role": "connector" },
+            { "text": "we", "role": "neutral" },
+            { "text": "try", "role": "action" },
+            { "text": "a", "role": "neutral" },
+            { "text": "simpler", "role": "neutral" },
+            { "text": "version?", "role": "ux" }
+          ],
+          "phoneticEs": "can uí trái a sím-pler vér-shon",
+          "spanishMeaning": "¿Podemos probar una versión más simple?",
+          "quickCheck": {
+            "type": "context",
+            "question": "¿Para qué sirve esta frase?",
+            "correct": { "text": "Para proponer un cambio con respeto" },
+            "correctPosition": 1,
+            "distractors": {
+              "alto": { "text": "Para despedirte" },
+              "medio": { "text": "Para aprobar el diseño tal como está" },
+              "ligero": { "text": "Para pedir más tiempo" }
+            },
+            "feedbackOk": "Muy bien. Propones algo sin rechazar lo anterior.",
+            "feedbackRetry": "Fíjate en try a simpler version: propones probar algo más simple."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m4-handoff-producto",
+      "title": "Handoff & Producto",
+      "objective": "Alinear diseño con desarrollo y negocio.",
+      "soundFocus": "Combinaciones sh / ch / th y consonantes mudas",
+      "durationMinutes": 5,
+      "block": "producto",
+      "adaptations": {
+        "alto": { "suggestedRate": 0.75, "phonetics": "always", "distractor": "alto", "showGloss": true },
+        "medio": { "suggestedRate": 0.75, "phonetics": "lesson", "distractor": "medio", "showGloss": true },
+        "ligero": { "suggestedRate": 1, "phonetics": "onDemand", "distractor": "ligero", "showGloss": false }
+      },
+      "cards": [
+        {
+          "id": "m4-c1",
+          "phrase": "I share specs before the handoff.",
+          "tokens": [
+            { "text": "I", "role": "neutral" },
+            { "text": "share", "role": "action" },
+            { "text": "specs", "role": "ux" },
+            { "text": "before", "role": "connector" },
+            { "text": "the", "role": "neutral" },
+            { "text": "handoff.", "role": "ux" }
+          ],
+          "phoneticEs": "ái sher specs bi-fór de jánd-of",
+          "spanishMeaning": "Comparto las especificaciones antes de la entrega a desarrollo.",
+          "quickCheck": {
+            "type": "listen",
+            "question": "Escucha share. ¿Con qué sonido empieza?",
+            "correct": { "text": "sh, como cuando pides silencio" },
+            "correctPosition": 1,
+            "distractors": {
+              "alto": { "text": "m, como en mesa" },
+              "medio": { "text": "ch, como en chocolate" },
+              "ligero": { "text": "s, como en sol" }
+            },
+            "feedbackOk": "Perfecto. Share empieza con un shhh suave.",
+            "feedbackRetry": "Escucha de nuevo: es el sonido de pedir silencio, shhh."
+          }
+        },
+        {
+          "id": "m4-c2",
+          "phrase": "Let's check the design with engineering.",
+          "tokens": [
+            { "text": "Let's", "role": "neutral" },
+            { "text": "check", "role": "action" },
+            { "text": "the", "role": "neutral" },
+            { "text": "design", "role": "ux" },
+            { "text": "with", "role": "connector" },
+            { "text": "engineering.", "role": "ux" }
+          ],
+          "phoneticEs": "lets chec de di-sáin uid en-yi-ní-ring",
+          "spanishMeaning": "Revisemos el diseño con el equipo de ingeniería.",
+          "quickCheck": {
+            "type": "listen",
+            "question": "Escucha design. ¿Se pronuncia la g?",
+            "correct": { "text": "No, es muda: «di-sáin»" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "Sí, muy fuerte: «di-gui-sáin»" },
+              "medio": { "text": "Sí: «di-sig-n»" },
+              "ligero": { "text": "Sí, muy suave: «di-sáig-n»" }
+            },
+            "feedbackOk": "Así es. La g de design no suena.",
+            "feedbackRetry": "Es una letra muda. Escucha: «di-sáin», sin g."
+          }
+        },
+        {
+          "id": "m4-c3",
+          "phrase": "Both teams think about the user.",
+          "tokens": [
+            { "text": "Both", "role": "neutral" },
+            { "text": "teams", "role": "neutral" },
+            { "text": "think", "role": "action" },
+            { "text": "about", "role": "connector" },
+            { "text": "the", "role": "neutral" },
+            { "text": "user.", "role": "ux" }
+          ],
+          "phoneticEs": "bóuz tims zink a-báut de iú-ser",
+          "spanishMeaning": "Los dos equipos piensan en el usuario.",
+          "quickCheck": {
+            "type": "listen",
+            "question": "Escucha think. ¿Dónde va la lengua en th?",
+            "correct": { "text": "Entre los dientes, soplando suave" },
+            "correctPosition": 1,
+            "distractors": {
+              "alto": { "text": "Quieta, con los labios cerrados" },
+              "medio": { "text": "Detrás de los dientes, como una t" },
+              "ligero": { "text": "Detrás de los dientes, como una s" }
+            },
+            "feedbackOk": "Muy bien. La lengua asoma un poco entre los dientes.",
+            "feedbackRetry": "Prueba asomar la lengua entre los dientes y soplar suave: «zink»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3-tradeoffs-roadmap",
+      "title": "Trade-offs & Roadmap",
+      "objective": "Defender prioridades frente a stakeholders.",
+      "soundFocus": "Vocales largas y pares de contraste (more / less)",
+      "durationMinutes": 4,
+      "block": "liderazgo",
+      "adaptations": {
+        "alto": { "suggestedRate": 0.75, "phonetics": "always", "distractor": "alto", "showGloss": true },
+        "medio": { "suggestedRate": 1, "phonetics": "lesson", "distractor": "medio", "showGloss": true },
+        "ligero": { "suggestedRate": 1.25, "phonetics": "onDemand", "distractor": "ligero", "showGloss": false }
+      },
+      "cards": [
+        {
+          "id": "m3-c1",
+          "phrase": "We chose speed over more features.",
+          "tokens": [
+            { "text": "We", "role": "neutral" },
+            { "text": "chose", "role": "action" },
+            { "text": "speed", "role": "neutral" },
+            { "text": "over", "role": "connector" },
+            { "text": "more", "role": "neutral" },
+            { "text": "features.", "role": "ux" }
+          ],
+          "phoneticEs": "uí chous spid óu-ver mor fí-chers",
+          "spanishMeaning": "Elegimos la rapidez en lugar de más funciones.",
+          "quickCheck": {
+            "type": "listen",
+            "question": "Escucha la frase. ¿Qué palabra oíste antes de features?",
+            "correct": { "text": "more", "gloss": "más", "say": "more" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "new", "gloss": "nuevas", "say": "new" },
+              "medio": { "text": "less", "gloss": "menos", "say": "less" },
+              "ligero": { "text": "core", "gloss": "centrales", "say": "core" }
+            },
+            "feedbackOk": "Bien. More suena «mor»: elegiste no sumar más funciones.",
+            "feedbackRetry": "Vuelve a escuchar: suena «mor», que significa más."
+          }
+        },
+        {
+          "id": "m3-c2",
+          "phrase": "Let's move this to the roadmap.",
+          "tokens": [
+            { "text": "Let's", "role": "neutral" },
+            { "text": "move", "role": "action" },
+            { "text": "this", "role": "neutral" },
+            { "text": "to", "role": "connector" },
+            { "text": "the", "role": "neutral" },
+            { "text": "roadmap.", "role": "ux" }
+          ],
+          "phoneticEs": "lets muv dis tu de róud-map",
+          "spanishMeaning": "Pasemos esto al roadmap, para más adelante.",
+          "quickCheck": {
+            "type": "context",
+            "question": "¿Qué le estás diciendo al stakeholder?",
+            "correct": { "text": "Que algo no es prioridad ahora" },
+            "correctPosition": 1,
+            "distractors": {
+              "alto": { "text": "Que la reunión se canceló" },
+              "medio": { "text": "Que algo ya está terminado" },
+              "ligero": { "text": "Que algo se hará esta semana" }
+            },
+            "feedbackOk": "Exacto. Lo guardas para después sin decir que no.",
+            "feedbackRetry": "Piensa en roadmap: es el plan de lo que viene más adelante."
+          }
+        },
+        {
+          "id": "m3-c3",
+          "phrase": "Less scope means a faster release.",
+          "tokens": [
+            { "text": "Less", "role": "neutral" },
+            { "text": "scope", "role": "ux" },
+            { "text": "means", "role": "action" },
+            { "text": "a", "role": "neutral" },
+            { "text": "faster", "role": "neutral" },
+            { "text": "release.", "role": "ux" }
+          ],
+          "phoneticEs": "les scoup mins a fás-ter ri-lís",
+          "spanishMeaning": "Menos alcance significa un lanzamiento más rápido.",
+          "quickCheck": {
+            "type": "listen",
+            "question": "Escucha release. ¿Cómo suena la ea?",
+            "correct": { "text": "Una i larga: «ri-lís»" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "Una o: «ri-lós»" },
+              "medio": { "text": "Dos vocales separadas: «re-le-ás»" },
+              "ligero": { "text": "Una e abierta: «ri-lés»" }
+            },
+            "feedbackOk": "Muy bien. La ea suena como una i larga, igual que en means.",
+            "feedbackRetry": "Escucha otra vez: la ea se une en un solo sonido, «i» larga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m8-stakeholders",
+      "title": "Presentar a stakeholders",
+      "objective": "Explicar metas y decisiones a líderes de negocio.",
+      "soundFocus": "La sílaba fuerte en palabras largas",
+      "durationMinutes": 5,
+      "block": "liderazgo",
+      "adaptations": {
+        "alto": { "suggestedRate": 0.75, "phonetics": "always", "distractor": "alto", "showGloss": true },
+        "medio": { "suggestedRate": 1, "phonetics": "lesson", "distractor": "medio", "showGloss": true },
+        "ligero": { "suggestedRate": 1.25, "phonetics": "onDemand", "distractor": "ligero", "showGloss": false }
+      },
+      "cards": [
+        {
+          "id": "m8-c1",
+          "phrase": "Our goal is to increase retention.",
+          "tokens": [
+            { "text": "Our", "role": "neutral" },
+            { "text": "goal", "role": "ux" },
+            { "text": "is", "role": "neutral" },
+            { "text": "to", "role": "connector" },
+            { "text": "increase", "role": "action" },
+            { "text": "retention.", "role": "ux" }
+          ],
+          "phoneticEs": "áu-er góul is tu in-crís ri-tén-shon",
+          "spanishMeaning": "Nuestra meta es aumentar la retención.",
+          "quickCheck": {
+            "type": "listen",
+            "question": "Escucha retention. ¿Qué parte suena más fuerte?",
+            "correct": { "text": "«tén», la del medio" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "Ninguna, todas suenan igual" },
+              "medio": { "text": "«shon», la última" },
+              "ligero": { "text": "«ri», la primera" }
+            },
+            "feedbackOk": "Perfecto. La fuerza va en «tén».",
+            "feedbackRetry": "Escucha dónde sube la voz: «ri-tén-shon»."
+          }
+        },
+        {
+          "id": "m8-c2",
+          "phrase": "The data supports this design decision.",
+          "tokens": [
+            { "text": "The", "role": "neutral" },
+            { "text": "data", "role": "ux" },
+            { "text": "supports", "role": "action" },
+            { "text": "this", "role": "neutral" },
+            { "text": "design", "role": "ux" },
+            { "text": "decision.", "role": "ux" }
+          ],
+          "phoneticEs": "de déi-ta su-pórts dis di-sáin di-sí-shon",
+          "spanishMeaning": "Los datos respaldan esta decisión de diseño.",
+          "quickCheck": {
+            "type": "context",
+            "question": "¿Cuándo usarías esta frase?",
+            "correct": { "text": "Al defender una propuesta con evidencia" },
+            "correctPosition": 1,
+            "distractors": {
+              "alto": { "text": "Al saludar al equipo" },
+              "medio": { "text": "Al pedir más investigación" },
+              "ligero": { "text": "Al reconocer que faltan datos" }
+            },
+            "feedbackOk": "Exacto. Muestras que tu decisión tiene respaldo.",
+            "feedbackRetry": "Fíjate en data supports: los datos respaldan lo que propones."
+          }
+        },
+        {
+          "id": "m8-c3",
+          "phrase": "I recommend we launch in phases.",
+          "tokens": [
+            { "text": "I", "role": "neutral" },
+            { "text": "recommend", "role": "action" },
+            { "text": "we", "role": "neutral" },
+            { "text": "launch", "role": "action" },
+            { "text": "in", "role": "connector" },
+            { "text": "phases.", "role": "ux" }
+          ],
+          "phoneticEs": "ái re-co-ménd uí lonch in féi-ses",
+          "spanishMeaning": "Recomiendo que lancemos por fases.",
+          "quickCheck": {
+            "type": "listen",
+            "question": "Escucha la frase. ¿Qué oíste al final?",
+            "correct": { "text": "in phases", "gloss": "por fases", "say": "in phases" },
+            "correctPosition": 0,
+            "distractors": {
+              "alto": { "text": "next year", "gloss": "el próximo año", "say": "next year" },
+              "medio": { "text": "in March", "gloss": "en marzo", "say": "in March" },
+              "ligero": { "text": "in places", "gloss": "en lugares", "say": "in places" }
+            },
+            "feedbackOk": "Muy bien. In phases significa por etapas.",
+            "feedbackRetry": "Escucha el final otra vez: suena «in féi-ses»."
           }
         }
       ]

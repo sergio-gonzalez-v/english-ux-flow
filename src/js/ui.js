@@ -1,5 +1,5 @@
 // Piezas compartidas de interfaz. Todo se crea con nodos del DOM (sin innerHTML con datos).
-import { getPrefs, setPref, RATES, FONTS, THEMES } from './store.js';
+import { getPrefs, setPref, activeRate, RATES, FONTS, THEMES } from './store.js';
 import * as speech from './speech.js';
 
 /** Crea un elemento: h('p', { class: 'x', onClick: fn }, 'texto', otroNodo) */
@@ -27,6 +27,12 @@ const ICONS = {
     ['rect', { x: 14, y: 4, width: 4, height: 16, rx: 1, fill: 'currentColor' }],
   ],
   back: [['path', { d: 'M15 5 8 12l7 7', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
+  close: [['path', { d: 'M6 6l12 12M18 6 6 18', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round' }]],
+  sound: [
+    ['path', { d: 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5Z', fill: 'currentColor' }],
+    ['path', { d: 'M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11', fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linecap': 'round' }],
+  ],
+  text: [['path', { d: 'M5 7h14M5 12h14M5 17h8', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round' }]],
   check: [['path', { d: 'm5 12.5 5 4.5 9-10', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
 };
 
@@ -58,20 +64,26 @@ let groupCount = 0;
 
 /**
  * Grupo de opciones tipo chip con radios nativos (flechas del teclado incluidas).
- * @param {{legend:string, options:{value:string,label:string,lang?:string}[], value:string, onChange:(v:string)=>void, compact?:boolean}} cfg
+ * @param {{legend:string, kind:'font'|'theme'|'rate', options:{value:string,label:string}[], value:string, onChange:(v:string)=>void, compact?:boolean}} cfg
  */
-export function chipGroup({ legend, options, value, onChange, compact = false }) {
+export function chipGroup({ legend, kind, options, value, onChange, compact = false }) {
   const name = `chips-${++groupCount}`;
-  return h('fieldset', { class: `chip-group${compact ? ' chip-group--compact' : ''}` },
+  return h('fieldset', {
+    class: `chip-group chip-group--${kind}${compact ? ' chip-group--compact' : ''}`,
+    style: `--chip-columns: ${options.length}`,
+    dataset: { kind },
+  },
     h('legend', { class: 'chip-group__legend' }, legend),
     h('div', { class: 'chip-group__options' },
-      options.map((o) => h('label', { class: 'chip' },
+      options.map((o) => h('label', { class: 'chip', 'data-font': kind === 'font' ? o.value : null },
         h('input', {
           class: 'chip__input', type: 'radio', name, value: o.value,
           checked: String(o.value) === String(value),
           onChange: (e) => onChange(e.target.value),
         }),
-        h('span', { class: 'chip__box' }, icon('check'), h('span', { lang: o.lang || null }, o.label)),
+        h('span', { class: 'chip__box' },
+          kind === 'theme' ? h('span', { class: 'swatch', dataset: { theme: o.value } }, icon('check')) : icon('check'),
+          h('span', {}, o.label)),
       )),
     ),
   );
@@ -79,47 +91,95 @@ export function chipGroup({ legend, options, value, onChange, compact = false })
 
 export const FONT_LABELS = { lexend: 'Lexend', atkinson: 'Atkinson' };
 export const THEME_LABELS = { cream: 'Crema', peach: 'Melocotón', dark: 'Oscuro' };
+export const PROFILE_LABELS = { alto: 'Apoyo alto', medio: 'Apoyo medio', ligero: 'Apoyo ligero' };
 export const rateLabel = (r) => `${r}x`;
 
-/** Selector de velocidad. Todos los selectores de la página quedan sincronizados. */
-export function rateSelector({ compact = false } = {}) {
-  const group = chipGroup({
-    legend: compact ? 'Velocidad' : 'Velocidad del audio',
-    compact,
-    options: RATES.map((r) => ({ value: String(r), label: rateLabel(r) })),
-    value: String(getPrefs().rate),
-    onChange: (v) => {
-      setPref('rate', Number(v));
-      document.querySelectorAll(`.chip__input[value="${v}"]`).forEach((input) => {
-        if (input.closest('[data-rate]')) input.checked = true;
-      });
-      announce(`Velocidad ${rateLabel(Number(v))}`);
-    },
-  });
-  group.dataset.rate = '';
-  return group;
+/** Un mismo ajuste puede estar dos veces en pantalla (panel y página): se sincronizan. */
+function syncChips(kind, value) {
+  document.querySelectorAll(`[data-kind="${kind}"] .chip__input`).forEach((i) => { i.checked = i.value === String(value); });
 }
 
-/** AccessibilityBar: fuente, tema y velocidad. Cambios inmediatos y guardados. */
-export function accessibilityBar() {
-  const prefs = getPrefs();
-  const rate = rateSelector();
-  return h('section', { class: 'a11y-bar', 'aria-labelledby': 'a11y-title' },
-    h('h2', { id: 'a11y-title', class: 'visually-hidden' }, 'Preferencias de lectura y audio'),
-    chipGroup({
-      legend: 'Fuente',
-      options: FONTS.map((f) => ({ value: f, label: FONT_LABELS[f] })),
-      value: prefs.font,
-      onChange: (v) => { setPref('font', v); announce(`Fuente ${FONT_LABELS[v]}`); },
-    }),
-    chipGroup({
-      legend: 'Fondo',
-      options: THEMES.map((t) => ({ value: t, label: THEME_LABELS[t] })),
-      value: prefs.theme,
-      onChange: (v) => { setPref('theme', v); announce(`Fondo ${THEME_LABELS[v]}`); },
-    }),
-    rate,
+export function fontSelector() {
+  return chipGroup({
+    legend: 'Tipo de letra', kind: 'font',
+    options: FONTS.map((f) => ({ value: f, label: FONT_LABELS[f] })),
+    value: getPrefs().font,
+    onChange: (v) => { setPref('font', v); syncChips('font', v); announce(`Letra ${FONT_LABELS[v]}`); },
+  });
+}
+
+export function themeSelector() {
+  return chipGroup({
+    legend: 'Fondo', kind: 'theme',
+    options: THEMES.map((t) => ({ value: t, label: THEME_LABELS[t] })),
+    value: getPrefs().theme,
+    onChange: (v) => { setPref('theme', v); syncChips('theme', v); announce(`Fondo ${THEME_LABELS[v]}`); },
+  });
+}
+
+export function rateSelector({ compact = false } = {}) {
+  return chipGroup({
+    legend: 'Velocidad del audio', kind: 'rate', compact,
+    options: RATES.map((r) => ({ value: String(r), label: rateLabel(r) })),
+    value: String(activeRate()),
+    onChange: (v) => { setPref('rate', Number(v)); syncChips('rate', v); announce(`Velocidad ${rateLabel(v)}`); },
+  });
+}
+
+/** AccessibilityQuickDrawer: panel dentro de la página (no modal), con AccessibilityBar. */
+function quickDrawer() {
+  const drawer = h('section', { class: 'drawer', id: 'quick-drawer', 'aria-label': 'Ajustes de lectura y audio', hidden: true },
+    h('div', { class: 'a11y-bar' }, fontSelector(), themeSelector(), rateSelector()));
+  const slot = h('span', { class: 'play__icon' }, icon('text'));
+  const btn = h('button', {
+    type: 'button', class: 'icon-btn icon-btn--text', 'aria-expanded': 'false', 'aria-controls': 'quick-drawer',
+  }, slot, h('span', {}, 'Ajustes'));
+  const toggle = (open) => {
+    drawer.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+    slot.replaceChildren(icon(open ? 'close' : 'text'));
+  };
+  btn.addEventListener('click', () => toggle(drawer.hidden));
+  drawer.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    toggle(false);
+    btn.focus();
+  });
+  return { btn, drawer };
+}
+
+/**
+ * ProgressHeader: cabecera de todas las pantallas, con volver y acceso directo a los ajustes.
+ * @param {{title:string, subtitle?:string, back?:{href:string,label:string}, settings?:boolean}} cfg
+ */
+export function progressHeader({ title, subtitle, back, settings = true }) {
+  const { btn, drawer } = quickDrawer();
+  return h('header', { class: 'app-header' },
+    h('div', { class: 'progress-header' },
+      back ? h('a', { class: 'icon-btn', href: back.href, 'aria-label': back.label }, icon('back')) : null,
+      h('div', { class: 'progress-header__text' },
+        h('p', { class: 'progress-header__step' }, title),
+        subtitle ? h('p', { class: 'progress-header__module' }, subtitle) : null),
+      settings ? btn : null,
+    ),
+    settings ? drawer : null,
   );
+}
+
+/** Reiniciar curso con confirmación en la misma página (sin ventanas emergentes). */
+export function resetControl(onReset) {
+  const ask = h('button', { type: 'button', class: 'button' }, 'Reiniciar curso');
+  const yes = h('button', { type: 'button', class: 'button', onClick: onReset }, 'Sí, reiniciar');
+  const no = h('button', { type: 'button', class: 'button button--primary' }, 'No, seguir con mi curso');
+  const title = h('h2', { class: 'section-title', tabindex: '-1' }, '¿Reiniciar el curso?');
+  const panel = h('div', { class: 'step-card', role: 'group', 'aria-label': 'Confirmar reinicio', hidden: true },
+    title,
+    h('p', {}, 'Se borran tu progreso, tu resultado del test y tus ajustes en este dispositivo.'),
+    h('div', { class: 'actions' }, no, yes));
+  const toggle = (open) => { panel.hidden = !open; ask.hidden = open; };
+  ask.addEventListener('click', () => { toggle(true); title.focus(); });
+  no.addEventListener('click', () => { toggle(false); ask.focus(); });
+  return h('div', { class: 'actions' }, ask, panel);
 }
 
 /** Frase coloreada por función. Cada palabra guarda su posición para resaltarla al hablar. */

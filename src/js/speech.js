@@ -1,5 +1,5 @@
 // Audio-First con Web Speech API (RN-08 a RN-10). Sin servicios externos.
-import { getPrefs } from './store.js';
+import { activeRate } from './store.js';
 
 const synth = typeof window !== 'undefined' ? window.speechSynthesis : undefined;
 export const isSupported = Boolean(synth && 'SpeechSynthesisUtterance' in window);
@@ -45,7 +45,7 @@ function speakRaw(text, handlers) {
   const u = new SpeechSynthesisUtterance(text);
   u.lang = voice?.lang || 'en-US';
   if (voice) u.voice = voice;
-  u.rate = getPrefs().rate;
+  u.rate = activeRate();
   // Un audio interrumpido por otro no debe tocar la interfaz del nuevo.
   const g = generation;
   const live = (fn) => (...args) => { if (g === generation) fn?.(...args); };

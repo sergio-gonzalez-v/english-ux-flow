@@ -1,10 +1,11 @@
 /* ==========================================================================
-   English UX Flow · Design tokens
-   Fuente de reglas: /CLAUDE.md · curso-ingles/00-fuentes/arquitectura.md §3
+   English UX Flow · Design tokens v2
+   Documentación: curso-ingles/design.md · Reglas: /CLAUDE.md §3 y §6
    Arquitectura en 3 niveles (skill 03-ui-design-system-wcag):
-     1. Primitivos   → valores crudos. No se usan directo en componentes.
+     1. Primitivos   → valores crudos. Los de color y familia no se usan directo
+                       en componentes; las escalas (espacio, radio, tamaño) sí.
      2. Semánticos   → significado. Cambian por tema (crema / melocotón / oscuro).
-     3. Componente   → decisiones de cada uno de los 5 componentes base.
+     3. Componente   → decisiones de cada componente.
    Tema:   <html data-theme="cream | peach | dark">   (default: cream)
    Fuente: <html data-font="lexend | atkinson">       (default: lexend)
    Prohibido: #FFFFFF, #000000, height fijo en contenedores de texto,
@@ -18,14 +19,17 @@
   /* Neutros cálidos (sin blanco ni negro puros) */
   --color-cream-50: #FBF8F2;
   --color-cream-100: #F6F1E7;
+  --color-cream-300: #DDD3C2;    /* borde sutil */
   --color-peach-100: #F5E2CA;
   --color-peach-200: #EDD1B0;
+  --color-peach-400: #CFAE86;    /* borde sutil */
   --color-charcoal-900: #222222;
   --color-charcoal-700: #4A4540;
   --color-stone-500: #6B635A;
   --color-stone-400: #9A9186;
   --color-night-900: #1E1C1A;
   --color-night-800: #2A2724;
+  --color-night-600: #47413B;    /* borde sutil */
   --color-paper-100: #ECE6DA;
   --color-paper-300: #C9C1B4;
 
@@ -86,16 +90,30 @@
 
   /* Tamaños mínimos (nunca alturas fijas) */
   --size-touch-min: 3rem;        /* 48px · ≥ 44px mobile WCAG 2.5.8 */
-  --size-play-min: 4.5rem;       /* 72px · botón Play grande */
+  --size-play-min: 5rem;         /* 80px · botón Play grande */
+  --size-icon-md: 1.5rem;        /* 24px */
+  --size-icon-lg: 2.25rem;       /* 36px */
+  --size-swatch: 1.75rem;        /* 28px · muestra de color */
+  --size-page-max: 40rem;
   --size-progress-min: 0.5rem;   /* 8px · barra de progreso */
   --size-reading-max: 65ch;
 
-  /* Motion */
-  --motion-duration-fast: 120ms;
-  --motion-duration-base: 200ms;
-  --motion-duration-slow: 320ms;
+  /* Elevación sutil (carbón translúcido, nunca negro puro) */
+  --shadow-1: 0 1px 2px rgb(34 34 34 / 0.06), 0 2px 8px rgb(34 34 34 / 0.05);
+  --shadow-2: 0 2px 4px rgb(34 34 34 / 0.08), 0 8px 24px rgb(34 34 34 / 0.10);
+  --shadow-none: 0 0 0 0 transparent;
+
+  /* Motion: micro-interacciones de 150 a 220 ms */
+  --motion-duration-fast: 150ms;    /* tap, hover */
+  --motion-duration-base: 180ms;    /* check, cambios de estado */
+  --motion-duration-slow: 220ms;    /* entrada de pantalla y panel */
+  --motion-duration-pulse: 1600ms;  /* ciclo del pulso, solo mientras suena el audio */
   --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
   --motion-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --motion-scale-tap: 0.98;
+  --motion-scale-pulse: 1.18;
+  --motion-scale-check: 0.6;
+  --motion-shift-enter: 0.375rem;   /* 6px */
 }
 
 /* --------------------------------------------------------------------------
@@ -115,7 +133,8 @@
   --bg-surface: var(--color-cream-50);
   --text-primary: var(--color-charcoal-900);
   --text-secondary: var(--color-charcoal-700);
-  --border-control: var(--color-stone-500);
+  --border-control: var(--color-stone-500);   /* controles, ≥ 3:1 */
+  --border-subtle: var(--color-cream-300);    /* solo decorativo */
 
   --role-action: var(--color-petrol-700);
   --role-connector: var(--color-violet-700);
@@ -128,6 +147,8 @@
   --bg-interactive: var(--role-action);
   --text-on-interactive: var(--color-cream-50);   /* 7.94 sobre petrol-700 */
   --focus-ring: var(--color-petrol-700);
+  --elevation-card: var(--shadow-1);
+  --elevation-panel: var(--shadow-2);
 }
 
 /* Tema Melocotón (alternativa BDA cálida, modo claro)
@@ -137,6 +158,7 @@
   color-scheme: light;
   --bg-page: var(--bg-peach);
   --bg-surface: var(--color-peach-100);
+  --border-subtle: var(--color-peach-400);
 }
 
 /* Tema Oscuro mate (modo dual obligatorio; sin negro ni blanco puros)
@@ -149,6 +171,7 @@
   --text-primary: var(--color-paper-100);
   --text-secondary: var(--color-paper-300);
   --border-control: var(--color-stone-400);
+  --border-subtle: var(--color-night-600);
 
   --role-action: var(--color-petrol-300);
   --role-connector: var(--color-violet-300);
@@ -159,6 +182,8 @@
   --bg-feedback-ok: var(--color-sage-950);
   --text-on-interactive: var(--color-night-900);
   --focus-ring: var(--color-petrol-300);
+  --elevation-card: var(--shadow-none);   /* en oscuro separa el borde, no la sombra */
+  --elevation-panel: var(--shadow-none);
 }
 
 /* Tipografía semántica (selector de fuente) */
@@ -180,7 +205,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   3. COMPONENTE · 5 componentes base (arquitectura.md §3)
+   3. COMPONENTE (anatomía y estados en design.md §5)
    -------------------------------------------------------------------------- */
 :root {
   /* Comunes */
@@ -189,35 +214,46 @@
   --control-padding-block: var(--space-3);
   --control-radius: var(--radius-md);
   --control-border: var(--border-width-2) solid var(--border-control);
+  --card-border: var(--border-width-1) solid var(--border-subtle);
+  --card-radius: var(--radius-lg);
+  --card-padding: var(--space-5);
   --focus-outline: var(--border-width-3) solid var(--focus-ring);
   --focus-offset: var(--border-width-2);
 
-  /* AccessibilityBar */
-  --a11y-bar-gap: var(--space-3);
-  --a11y-bar-padding: var(--space-3) var(--space-4);
-  --a11y-bar-bg: var(--bg-surface);
-  --a11y-segment-radius: var(--radius-pill);
-  --a11y-segment-selected-bg: var(--bg-interactive);
-  --a11y-segment-selected-text: var(--text-on-interactive);
+  /* Button */
+  --button-radius: var(--radius-pill);
+  --button-padding-inline: var(--space-5);
+  --button-primary-bg: var(--bg-interactive);
+  --button-primary-text: var(--text-on-interactive);
+
+  /* AccessibilityBar y AccessibilityQuickDrawer */
+  --a11y-bar-gap: var(--space-5);
+  --a11y-chip-radius: var(--radius-md);
+  --a11y-chip-padding: var(--space-2);
+  --a11y-chip-selected-bg: var(--bg-selected);
+  --a11y-chip-selected-border: var(--role-action);
+  --drawer-bg: var(--bg-surface);
+  --drawer-padding: var(--space-4);
+  --drawer-elevation: var(--elevation-panel);
 
   /* ModuleCard */
-  --module-card-padding: var(--space-5);
+  --module-card-padding: var(--card-padding);
   --module-card-gap: var(--space-3);
-  --module-card-radius: var(--radius-lg);
+  --module-card-radius: var(--card-radius);
   --module-card-bg: var(--bg-surface);
   --module-progress-min-height: var(--size-progress-min);
-  --module-progress-track: var(--border-control);
+  --module-progress-track: var(--border-subtle);
   --module-progress-fill: var(--role-action);
 
   /* AudioFirstCard */
-  --audio-card-padding: var(--space-5);
-  --audio-card-gap: var(--space-4);
-  --audio-card-radius: var(--radius-lg);
+  --audio-card-padding: var(--card-padding);
+  --audio-card-gap: var(--space-5);
+  --audio-card-radius: var(--card-radius);
   --audio-card-bg: var(--bg-surface);
   --audio-play-min-size: var(--size-play-min);
   --audio-play-bg: var(--bg-interactive);
   --audio-play-icon: var(--text-on-interactive);
-  --audio-token-gap: var(--space-2);
+  --audio-pulse-color: var(--role-action);
 
   /* QuickCheckOption */
   --option-min-height: var(--size-touch-min);
@@ -226,14 +262,24 @@
   --option-bg: var(--bg-surface);
   --option-border: var(--control-border);
   --option-selected-bg: var(--bg-selected);
-  --option-selected-border: var(--border-width-3) solid var(--role-action);
+  --option-selected-border: var(--role-action);
   --option-ok-bg: var(--bg-feedback-ok);
-  --option-ok-border: var(--border-width-3) solid var(--role-feedback-ok);
+  --option-ok-border: var(--role-feedback-ok);
 
   /* ProgressHeader */
-  --progress-header-padding: var(--space-3) var(--space-4);
+  --progress-header-padding: var(--space-2) var(--space-4);
   --progress-header-gap: var(--space-3);
   --progress-back-min-size: var(--size-touch-min);
+
+  /* DashboardHero */
+  --hero-gap: var(--space-4);
+  --hero-title-size: var(--font-size-500);
+
+  /* ProfileStepCard */
+  --step-card-padding: var(--card-padding);
+  --step-card-gap: var(--space-4);
+  --step-card-radius: var(--card-radius);
+  --step-card-bg: var(--bg-surface);
 }
 
 /* --------------------------------------------------------------------------
@@ -244,5 +290,8 @@
     --motion-duration-fast: 0ms;
     --motion-duration-base: 0ms;
     --motion-duration-slow: 0ms;
+    --motion-duration-pulse: 0ms;
+    --motion-scale-tap: 1;
+    --motion-shift-enter: 0;
   }
 }

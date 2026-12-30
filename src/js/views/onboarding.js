@@ -1,0 +1,122 @@
+// Vistas 02 y 03 · Configuración visual y test de comodidad de lectura.
+import { h, icon, announce, fontSelector, themeSelector, progressHeader, PROFILE_LABELS } from '../ui.js';
+import { getProfile, setProfile, DEFAULT_PROFILE } from '../store.js';
+
+// Cada respuesta suma apoyo: 0 (poco) a 2 (mucho). No mide inglés ni diagnostica.
+export const QUESTIONS = [
+  {
+    text: 'Al leer un texto largo, ¿cómo te sientes?',
+    answers: ['Con comodidad', 'Me canso después de un rato', 'Me canso muy pronto'],
+  },
+  {
+    text: 'Con una palabra nueva en inglés, ¿qué te ayuda más?',
+    answers: ['Oírla una vez y seguir', 'Oírla y ver cómo suena', 'Oírla despacio varias veces'],
+  },
+  {
+    text: 'Cuando dos palabras se parecen mucho, ¿qué te pasa?',
+    answers: ['Las distingo rápido', 'A veces las confundo', 'Las confundo a menudo'],
+  },
+  {
+    text: 'Para entender a alguien en inglés, ¿qué prefieres?',
+    answers: ['Su velocidad normal', 'Un poco de tiempo extra', 'Que hable más lento'],
+  },
+];
+
+export const levelFor = (score) => (score >= 6 ? 'alto' : score >= 3 ? 'medio' : 'ligero');
+
+const CHANGES = {
+  alto: ['Audio más lento al empezar', 'Guía de cómo suena siempre visible', 'Opciones fáciles de distinguir'],
+  medio: ['Audio a velocidad normal, más lento en sonidos difíciles', 'Guía de cómo suena en cada lección', 'Opciones un poco parecidas'],
+  ligero: ['Audio normal, más rápido en el último bloque', 'Guía de cómo suena cuando la pidas', 'Opciones muy parecidas, para afinar el oído'],
+};
+
+export function renderConfig() {
+  return [
+    progressHeader({ title: 'Paso 1 de 2', subtitle: 'Tu lectura', back: { href: '#/', label: 'Volver al inicio' }, settings: false }),
+    h('main', { class: 'screen' },
+      h('div', { class: 'stack' },
+        h('h1', { class: 'page-title', tabindex: '-1' }, 'Elige cómo quieres leer'),
+        h('p', {}, 'Lo ves al instante. Puedes cambiarlo cuando quieras en Ajustes.')),
+      h('div', { class: 'a11y-bar' }, fontSelector(), themeSelector()),
+      h('section', { class: 'step-card', 'aria-label': 'Ejemplo de lectura' },
+        h('p', { class: 'label' }, 'Así se verá el texto'),
+        h('p', {}, 'Escucha primero, lee después. Una idea por pantalla.')),
+      h('nav', { class: 'actions', 'aria-label': 'Siguiente paso' },
+        h('a', { class: 'button button--primary', href: getProfile() ? '#/modulos' : '#/test/1' }, 'Continuar')),
+    ),
+  ];
+}
+
+// Respuestas en curso. Se guardan en la caché solo al terminar el test.
+let answers = [];
+export const resetAnswers = () => { answers = []; };
+
+/** Primera pregunta sin responder, para no saltarse pasos con un enlace directo. */
+export const firstPending = () => {
+  const i = QUESTIONS.findIndex((_, n) => answers[n] === undefined);
+  return i === -1 ? QUESTIONS.length : i;
+};
+
+export function renderQuestion(index, data) {
+  const q = QUESTIONS[index];
+  const isLast = index === QUESTIONS.length - 1;
+  const next = h('button', { type: 'button', class: 'button button--primary', hidden: answers[index] === undefined },
+    isLast ? 'Ver mi resultado' : 'Siguiente');
+  next.addEventListener('click', () => {
+    if (!isLast) { location.hash = `#/test/${index + 2}`; return; }
+    const score = answers.reduce((a, b) => a + b, 0);
+    setProfile({ level: levelFor(score), score, answers: [...answers] }, data.modules);
+    location.hash = '#/test/resultado';
+  });
+
+  const group = h('div', { class: 'options', role: 'group', 'aria-labelledby': 'question' });
+  const paint = () => group.querySelectorAll('.option').forEach((b, i) => {
+    const on = answers[index] === i;
+    b.setAttribute('aria-pressed', String(on));
+    if (on) b.dataset.state = 'selected'; else delete b.dataset.state;
+    b.querySelector('.option__indicator').replaceChildren(...(on ? [icon('check')] : []));
+  });
+  q.answers.forEach((text, i) => group.append(
+    h('button', { type: 'button', class: 'option', onClick: () => { answers[index] = i; paint(); next.hidden = false; } },
+      h('span', { class: 'option__indicator', 'aria-hidden': 'true' }), h('span', {}, text))));
+  paint();
+
+  return [
+    progressHeader({
+      title: 'Paso 2 de 2', subtitle: `Pregunta ${index + 1} de ${QUESTIONS.length}`,
+      back: index ? { href: `#/test/${index}`, label: 'Volver a la pregunta anterior' } : { href: '#/config', label: 'Volver al paso 1' },
+    }),
+    h('main', { class: 'screen' },
+      index === 0 ? h('p', {}, 'Tus respuestas adaptan el curso a ti. No es un diagnóstico médico ni hay respuestas malas.') : null,
+      h('section', { class: 'step-card', 'aria-labelledby': 'question' },
+        h('h1', { id: 'question', class: 'page-title', tabindex: '-1' }, q.text), group),
+      h('nav', { class: 'actions', 'aria-label': 'Siguiente paso' },
+        next,
+        h('button', {
+          type: 'button', class: 'button button--quiet', onClick: () => {
+            setProfile({ level: DEFAULT_PROFILE, score: null, answers: [] }, data.modules);
+            announce('Usarás el apoyo medio');
+            location.hash = '#/modulos';
+          },
+        }, 'Saltar el test')),
+    ),
+  ];
+}
+
+export function renderResult() {
+  const { level } = getProfile();
+  return [
+    progressHeader({ title: 'Paso 2 de 2', subtitle: 'Tu resultado', back: { href: '#/test/1', label: 'Volver a hacer el test' } }),
+    h('main', { class: 'screen' },
+      h('section', { class: 'step-card', 'aria-labelledby': 'result-title' },
+        h('div', { class: 'stack' },
+          h('p', { class: 'label' }, 'Tu curso está listo'),
+          h('h1', { id: 'result-title', class: 'page-title', tabindex: '-1' }, PROFILE_LABELS[level])),
+        h('ul', { class: 'bullets', role: 'list' },
+          CHANGES[level].map((t) => h('li', { class: 'bullets__item' }, icon('check'), h('span', {}, t)))),
+        h('p', { class: 'muted' }, 'Es una adaptación, no un diagnóstico. Puedes repetir el test cuando quieras.')),
+      h('nav', { class: 'actions', 'aria-label': 'Siguiente paso' },
+        h('a', { class: 'button button--primary', href: '#/modulos' }, 'Ver mis módulos')),
+    ),
+  ];
+}

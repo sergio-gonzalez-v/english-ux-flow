@@ -8,11 +8,12 @@
   <script>
     // Aplica fuente y tema antes de pintar, para que no haya parpadeo.
     try {
-      var p = (JSON.parse(localStorage.getItem('english-ux-flow:v1') || '{}').prefs) || {};
+      var p = (JSON.parse(localStorage.getItem('english-ux-flow:v2') || localStorage.getItem('english-ux-flow:v1') || '{}').prefs) || {};
       if (['cream', 'peach', 'dark'].indexOf(p.theme) > -1) document.documentElement.dataset.theme = p.theme;
       if (['lexend', 'atkinson'].indexOf(p.font) > -1) document.documentElement.dataset.font = p.font;
     } catch (e) {}
   </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%230B5563'/%3E%3Cpath d='M9.5 7 17 12l-7.5 5Z' fill='%23FBF8F2'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@400;700&display=swap">
@@ -21,9 +22,9 @@
   <script type="module" src="src/js/main.js"></script>
 </head>
 <body>
-  <main id="app" class="app">
-    <p>Cargando el curso…</p>
-  </main>
+  <div id="app" class="app">
+    <main class="screen"><p>Cargando el curso…</p></main>
+  </div>
   <div id="live-region" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
   <noscript>
     <p class="app">Esta app necesita JavaScript para reproducir el audio y guardar tu progreso.</p>

@@ -1,8 +1,7 @@
-// Vista 3 · Cierre de módulo: frases desbloqueadas + repaso.
-import { h, icon, announce, phrase, playButton, speechNotice } from '../ui.js';
+// Vista 06 · Cierre de módulo: frases desbloqueadas + repaso.
+import { h, icon, announce, phrase, playButton, progressHeader, speechNotice } from '../ui.js';
 import { completedCards } from '../store.js';
 import * as speech from '../speech.js';
-import { progressHeader } from './lesson.js';
 
 function listenAllButton(cards, list) {
   let playing = false;
@@ -29,33 +28,37 @@ function listenAllButton(cards, list) {
   return btn;
 }
 
-export function renderClosing(mod) {
+export function renderClosing(mod, nextModule) {
   const done = completedCards(mod.id);
   const cards = mod.cards.filter((c) => done.has(c.id));
   const complete = cards.length === mod.cards.length;
   const missing = mod.cards.length - cards.length;
 
-  const list = h('ol', { class: 'summary', role: 'list' },
+  const list = h('ul', { class: 'summary', role: 'list' },
     cards.map((c) => h('li', { class: 'summary__item' },
       playButton({ text: c.phrase, label: `Escuchar frase: ${c.phrase}`, size: 'small', caption: false }),
-      h('div', { class: 'summary__texts' }, phrase(c), h('p', { class: 'summary__meaning' }, c.spanishMeaning)),
+      h('div', { class: 'summary__texts' }, phrase(c), h('p', { class: 'muted' }, c.spanishMeaning)),
     )),
   );
 
   return [
-    progressHeader({ step: 'Cierre', moduleTitle: mod.title }),
-    speechNotice(),
-    h('section', { class: 'closing', 'aria-labelledby': 'closing-title' },
-      h('h1', { id: 'closing-title', class: 'page-title', tabindex: '-1' },
-        complete ? 'Módulo completado' : 'Resumen del módulo'),
-      h('p', {}, cards.length === 1 ? 'Desbloqueaste 1 frase.' : `Desbloqueaste ${cards.length} frases.`),
-      missing > 0 ? h('p', {}, missing === 1 ? 'Te queda 1 tarjeta por practicar.' : `Te quedan ${missing} tarjetas por practicar.`) : null,
-      cards.length ? list : null,
-    ),
-    h('nav', { class: 'actions', 'aria-label': 'Repaso' },
-      cards.length ? listenAllButton(cards, list) : null,
-      h('a', { class: 'button button--primary', href: `#/m/${mod.id}/1` }, 'Repasar el módulo'),
-      h('a', { class: 'button', href: '#/' }, 'Volver a los módulos'),
+    progressHeader({ title: 'Cierre', subtitle: mod.title, back: { href: '#/modulos', label: 'Volver a los módulos' } }),
+    h('main', { class: 'screen' },
+      speechNotice(),
+      h('section', { class: 'closing', 'aria-labelledby': 'closing-title' },
+        h('div', { class: 'stack' },
+          h('h1', { id: 'closing-title', class: 'page-title', tabindex: '-1' },
+            complete ? 'Módulo completado' : 'Resumen del módulo'),
+          h('p', {}, cards.length === 1 ? 'Ya tienes 1 frase lista para usar.' : `Ya tienes ${cards.length} frases listas para usar.`),
+          missing > 0 ? h('p', {}, missing === 1 ? 'Te queda 1 tarjeta por practicar.' : `Te quedan ${missing} tarjetas por practicar.`) : null),
+        cards.length ? list : null,
+        cards.length ? listenAllButton(cards, list) : null,
+      ),
+      h('nav', { class: 'actions', 'aria-label': 'Siguiente paso' },
+        nextModule ? h('a', { class: 'button button--primary', href: nextModule.href }, `Seguir: ${nextModule.title}`) : null,
+        h('a', { class: 'button', href: `#/m/${mod.id}/1` }, 'Repasar el módulo'),
+        h('a', { class: 'button', href: '#/modulos' }, 'Volver a los módulos'),
+      ),
     ),
   ];
 }
