@@ -423,6 +423,16 @@ button {
 }
 
 /* ---------- DashboardHero ---------- */
+/* Dashboard: el hero es una franja de borde a borde y el contenido va sobre un fondo más claro. */
+body:has(.hero-banner) {
+  background: var(--hero-content-bg);
+}
+
+.hero-banner {
+  padding-block-end: var(--space-6);
+  background: var(--hero-banner-bg);
+}
+
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr);

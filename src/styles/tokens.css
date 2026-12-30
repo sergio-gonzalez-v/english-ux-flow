@@ -17,6 +17,7 @@
    -------------------------------------------------------------------------- */
 :root {
   /* Neutros cálidos (sin blanco ni negro puros) */
+  --color-cream-25: #FEFDFB;     /* blanco roto: se ve blanco sin ser #FFFFFF */
   --color-cream-50: #FBF8F2;
   --color-cream-100: #F6F1E7;
   --color-cream-300: #DDD3C2;    /* borde sutil */
@@ -136,6 +137,7 @@
   --bg-peach: var(--color-peach-200);
 
   --bg-page: var(--bg-cream);
+  --bg-content: var(--color-cream-25);    /* contenido bajo el hero del Dashboard */
   --bg-surface: var(--color-cream-50);
   --text-primary: var(--color-charcoal-900);
   --text-secondary: var(--color-charcoal-700);
@@ -165,6 +167,7 @@
 [data-theme="peach"] {
   color-scheme: light;
   --bg-page: var(--bg-peach);
+  --bg-content: var(--color-peach-100);
   --bg-surface: var(--color-peach-100);
   --border-subtle: var(--color-peach-400);
 }
@@ -175,6 +178,7 @@
 [data-theme="dark"] {
   color-scheme: dark;
   --bg-page: var(--color-night-900);
+  --bg-content: var(--color-night-800);
   --bg-surface: var(--color-night-800);
   --text-primary: var(--color-paper-100);
   --text-secondary: var(--color-paper-300);
@@ -304,6 +308,8 @@
 
   /* DashboardHero */
   --hero-gap: var(--space-4);
+  --hero-banner-bg: var(--bg-page);
+  --hero-content-bg: var(--bg-content);
   --hero-title-size: var(--font-size-600);
   --hero-title-accent: var(--text-accent);
   --hero-halo: var(--bg-halo);

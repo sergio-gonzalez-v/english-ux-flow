@@ -24,7 +24,8 @@ export function renderDashboard(data, { onReset, justReset = false }) {
 
   return [
     progressHeader(),
-    h('main', { class: 'screen screen--wide' },
+    h('main', {},
+      h('div', { class: 'hero-banner' }, h('div', { class: 'screen screen--wide' },
       justReset ? h('p', { class: 'notice' }, 'Listo, el curso se reinició. Todo empieza de cero.') : null,
       h('section', { class: 'hero', 'aria-labelledby': 'hero-title' },
         h('div', { class: 'hero__text' },
@@ -38,7 +39,8 @@ export function renderDashboard(data, { onReset, justReset = false }) {
               ? h('a', { class: 'button', href: '#/config' }, 'Ajustar mi lectura')
               : h('a', { class: 'button', href: '#/modulos' }, 'Ver los módulos')),
           routeSummary(data, Boolean(getRole()))),
-        flowArt()),
+        flowArt()))),
+      h('div', { class: 'screen screen--wide' },
       speechNotice(),
       h('section', { class: 'section', 'aria-labelledby': 'method-title' },
         h('div', { class: 'stack' },
@@ -62,7 +64,7 @@ export function renderDashboard(data, { onReset, justReset = false }) {
           ? { title: '¿Seguimos?', text: 'Tu progreso está guardado. Puedes parar cuando quieras.' }
           : { title: '¿Empezamos?', text: 'Son unos 4 minutos por módulo. Puedes parar cuando quieras.' },
         h('div', { class: 'button-row' }, mainAction()),
-        hasSavedData() ? resetControl(onReset) : null),
+        hasSavedData() ? resetControl(onReset) : null)),
     ),
   ];
 }
