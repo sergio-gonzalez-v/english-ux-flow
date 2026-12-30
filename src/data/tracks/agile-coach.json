@@ -1,0 +1,1260 @@
+{
+  "version": 3,
+  "profile": "agile-coach",
+  "blocks": [
+    {
+      "id": "dia-a-dia",
+      "title": "Día a día del rol",
+      "shortTitle": "Día a día",
+      "summary": "Facilita ceremonias y quita bloqueos."
+    },
+    {
+      "id": "influencia",
+      "title": "Influencia y entrevistas",
+      "shortTitle": "Influencia",
+      "summary": "Resuelve conflictos y acompaña equipos."
+    }
+  ],
+  "modules": [
+    {
+      "id": "agile-coach-facilitacion-ceremonias",
+      "block": "dia-a-dia",
+      "title": "Facilitación de ceremonias",
+      "objective": "Abrir una reunión y cuidar el tiempo.",
+      "soundFocus": "La i larga de ee y ea",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "agile-coach-facilitacion-ceremonias-1",
+          "phrase": "Let's start with a quick check-in.",
+          "audio": "Let's start with a quick check-in.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "start",
+              "role": "action"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "quick",
+              "role": "neutral"
+            },
+            {
+              "text": "check-in.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "lets start uid a cuík chék-in",
+          "meaning": "Empecemos con una ronda rápida.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "quick",
+              "gloss": "rápida",
+              "say": "quick"
+            },
+            "distractors": {
+              "alto": {
+                "text": "long",
+                "gloss": "larga",
+                "say": "long"
+              },
+              "medio": {
+                "text": "thick",
+                "gloss": "gruesa",
+                "say": "thick"
+              },
+              "ligero": {
+                "text": "quiet",
+                "gloss": "tranquila",
+                "say": "quiet"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Quick suena «cuík».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «cuík»."
+        },
+        {
+          "id": "agile-coach-facilitacion-ceremonias-2",
+          "phrase": "We have fifteen minutes for this.",
+          "audio": "We have fifteen minutes for this.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "have",
+              "role": "action"
+            },
+            {
+              "text": "fifteen",
+              "role": "neutral"
+            },
+            {
+              "text": "minutes",
+              "role": "ux"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "this.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uí jav fif-tín mí-nits for dis",
+          "meaning": "Tenemos quince minutos para esto.",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para cuidar el tiempo de todos"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para contar un chiste"
+              },
+              "medio": {
+                "text": "Para alargar la reunión"
+              },
+              "ligero": {
+                "text": "Para cambiar de tema"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Pones un límite de tiempo.",
+          "feedbackRetry": "Fíjate en fifteen minutes: pones un límite de tiempo."
+        },
+        {
+          "id": "agile-coach-facilitacion-ceremonias-3",
+          "phrase": "Let's hear from someone new.",
+          "audio": "Let's hear from someone new.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "hear",
+              "role": "action"
+            },
+            {
+              "text": "from",
+              "role": "connector"
+            },
+            {
+              "text": "someone",
+              "role": "neutral"
+            },
+            {
+              "text": "new.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "lets jir from sám-uan niú",
+          "meaning": "Escuchemos a alguien nuevo.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "new",
+              "gloss": "nuevo",
+              "say": "new"
+            },
+            "distractors": {
+              "alto": {
+                "text": "old",
+                "gloss": "antiguo",
+                "say": "old"
+              },
+              "medio": {
+                "text": "near",
+                "gloss": "cerca",
+                "say": "near"
+              },
+              "ligero": {
+                "text": "now",
+                "gloss": "ahora",
+                "say": "now"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. New suena «niú».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «niú»."
+        }
+      ]
+    },
+    {
+      "id": "agile-coach-retrospectivas",
+      "block": "dia-a-dia",
+      "title": "Retrospectivas efectivas",
+      "objective": "Hablar de lo bueno y elegir una mejora.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "agile-coach-retrospectivas-1",
+          "phrase": "What went well this sprint?",
+          "audio": "What went well this sprint?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "went",
+              "role": "action"
+            },
+            {
+              "text": "well",
+              "role": "neutral"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "sprint?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uát uént uél dis sprint",
+          "meaning": "¿Qué salió bien en este sprint?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "well",
+              "gloss": "bien",
+              "say": "well"
+            },
+            "distractors": {
+              "alto": {
+                "text": "late",
+                "gloss": "tarde",
+                "say": "late"
+              },
+              "medio": {
+                "text": "fast",
+                "gloss": "rápido",
+                "say": "fast"
+              },
+              "ligero": {
+                "text": "wall",
+                "gloss": "pared",
+                "say": "wall"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Well suena «uél».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «uél»."
+        },
+        {
+          "id": "agile-coach-retrospectivas-2",
+          "phrase": "Let's pick one thing to improve.",
+          "audio": "Let's pick one thing to improve.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "pick",
+              "role": "action"
+            },
+            {
+              "text": "one",
+              "role": "neutral"
+            },
+            {
+              "text": "thing",
+              "role": "ux"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "improve.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "lets pik uán zing tu im-prúv",
+          "meaning": "Elijamos una cosa para mejorar.",
+          "practice": "context",
+          "question": "¿Qué propones con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Enfocarse en una sola mejora"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Terminar el proyecto"
+              },
+              "medio": {
+                "text": "Mejorar todo a la vez"
+              },
+              "ligero": {
+                "text": "Celebrar lo que salió bien"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Es una sola cosa.",
+          "feedbackRetry": "Fíjate en one thing: es una sola cosa."
+        },
+        {
+          "id": "agile-coach-retrospectivas-3",
+          "phrase": "Everyone writes two short notes.",
+          "audio": "Everyone writes two short notes.",
+          "tokens": [
+            {
+              "text": "Everyone",
+              "role": "neutral"
+            },
+            {
+              "text": "writes",
+              "role": "action"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "short",
+              "role": "neutral"
+            },
+            {
+              "text": "notes.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "é-vri-uan ráits tu short nóuts",
+          "meaning": "Cada persona escribe dos notas cortas.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "writes",
+              "gloss": "escribe",
+              "say": "writes"
+            },
+            "distractors": {
+              "alto": {
+                "text": "reads",
+                "gloss": "lee",
+                "say": "reads"
+              },
+              "medio": {
+                "text": "sends",
+                "gloss": "envía",
+                "say": "sends"
+              },
+              "ligero": {
+                "text": "rides",
+                "gloss": "monta",
+                "say": "rides"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Writes suena «ráits».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ráits»."
+        }
+      ]
+    },
+    {
+      "id": "agile-coach-gestion-impedimentos",
+      "block": "dia-a-dia",
+      "title": "Gestión de impedimentos",
+      "objective": "Detectar bloqueos y ayudar a quitarlos.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "agile-coach-gestion-impedimentos-1",
+          "phrase": "What is slowing you down today?",
+          "audio": "What is slowing you down today?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "slowing",
+              "role": "action"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "down",
+              "role": "neutral"
+            },
+            {
+              "text": "today?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uát is slóu-ing iu dáun tu-déi",
+          "meaning": "¿Qué te está frenando hoy?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "slowing",
+              "gloss": "frenando",
+              "say": "slowing"
+            },
+            "distractors": {
+              "alto": {
+                "text": "helping",
+                "gloss": "ayudando",
+                "say": "helping"
+              },
+              "medio": {
+                "text": "snowing",
+                "gloss": "nevando",
+                "say": "snowing"
+              },
+              "ligero": {
+                "text": "showing",
+                "gloss": "mostrando",
+                "say": "showing"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Slowing suena «slóu-ing».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «slóu-ing»."
+        },
+        {
+          "id": "agile-coach-gestion-impedimentos-2",
+          "phrase": "I'll talk to them for you.",
+          "audio": "I'll talk to them for you.",
+          "tokens": [
+            {
+              "text": "I'll",
+              "role": "neutral"
+            },
+            {
+              "text": "talk",
+              "role": "action"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "them",
+              "role": "neutral"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "you.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "áil tok tu dem for iu",
+          "meaning": "Hablaré con ellos por ti.",
+          "practice": "context",
+          "question": "¿Qué ofreces con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Ayudar a quitar un bloqueo"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Invitar a cenar"
+              },
+              "medio": {
+                "text": "Explicar cómo hacerlo"
+              },
+              "ligero": {
+                "text": "Hacer la tarea en su lugar"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Hablas con otros para ayudar.",
+          "feedbackRetry": "Fíjate en for you: hablas con otros para ayudar."
+        },
+        {
+          "id": "agile-coach-gestion-impedimentos-3",
+          "phrase": "We solved this blocker in one day.",
+          "audio": "We solved this blocker in one day.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "solved",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "blocker",
+              "role": "ux"
+            },
+            {
+              "text": "in",
+              "role": "connector"
+            },
+            {
+              "text": "one",
+              "role": "neutral"
+            },
+            {
+              "text": "day.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí solvd dis bló-ker in uán déi",
+          "meaning": "Resolvimos este bloqueo en un día.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "solved",
+              "gloss": "resolvimos",
+              "say": "solved"
+            },
+            "distractors": {
+              "alto": {
+                "text": "created",
+                "gloss": "creamos",
+                "say": "created"
+              },
+              "medio": {
+                "text": "saved",
+                "gloss": "guardamos",
+                "say": "saved"
+              },
+              "ligero": {
+                "text": "sold",
+                "gloss": "vendimos",
+                "say": "sold"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Solved suena «solvd».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «solvd»."
+        }
+      ]
+    },
+    {
+      "id": "agile-coach-resolucion-conflictos",
+      "block": "influencia",
+      "title": "Resolución de conflictos",
+      "objective": "Escuchar a las dos partes y buscar acuerdo.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "agile-coach-resolucion-conflictos-1",
+          "phrase": "Let's listen to both sides first.",
+          "audio": "Let's listen to both sides first.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "listen",
+              "role": "action"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "both",
+              "role": "neutral"
+            },
+            {
+              "text": "sides",
+              "role": "ux"
+            },
+            {
+              "text": "first.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "lets lí-sen tu bóuz sáids ferst",
+          "meaning": "Escuchemos primero a las dos partes.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "sides",
+              "gloss": "partes",
+              "say": "sides"
+            },
+            "distractors": {
+              "alto": {
+                "text": "songs",
+                "gloss": "canciones",
+                "say": "songs"
+              },
+              "medio": {
+                "text": "sizes",
+                "gloss": "tamaños",
+                "say": "sizes"
+              },
+              "ligero": {
+                "text": "sites",
+                "gloss": "sitios",
+                "say": "sites"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Sides suena «sáids».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «sáids»."
+        },
+        {
+          "id": "agile-coach-resolucion-conflictos-2",
+          "phrase": "I understand why this is frustrating.",
+          "audio": "I understand why this is frustrating.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "understand",
+              "role": "action"
+            },
+            {
+              "text": "why",
+              "role": "neutral"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "frustrating.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "ái an-der-stánd uái dis is frás-trei-ting",
+          "meaning": "Entiendo por qué esto es frustrante.",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para mostrar que comprendes"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para pedir un informe"
+              },
+              "medio": {
+                "text": "Para decir quién tiene razón"
+              },
+              "ligero": {
+                "text": "Para dar una solución"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Reconoces lo que siente la otra persona.",
+          "feedbackRetry": "Fíjate en understand: reconoces lo que siente la otra persona."
+        },
+        {
+          "id": "agile-coach-resolucion-conflictos-3",
+          "phrase": "What do we already agree on?",
+          "audio": "What do we already agree on?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "do",
+              "role": "neutral"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "already",
+              "role": "neutral"
+            },
+            {
+              "text": "agree",
+              "role": "action"
+            },
+            {
+              "text": "on?",
+              "role": "connector"
+            }
+          ],
+          "phonetic": "uát du uí ol-ré-di a-grí on",
+          "meaning": "¿En qué ya estamos de acuerdo?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "agree",
+              "gloss": "estar de acuerdo",
+              "say": "agree"
+            },
+            "distractors": {
+              "alto": {
+                "text": "pay",
+                "gloss": "pagar",
+                "say": "pay"
+              },
+              "medio": {
+                "text": "argue",
+                "gloss": "discutir",
+                "say": "argue"
+              },
+              "ligero": {
+                "text": "degree",
+                "gloss": "grado",
+                "say": "degree"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Agree suena «a-grí».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «a-grí»."
+        }
+      ]
+    },
+    {
+      "id": "agile-coach-metricas-agiles",
+      "block": "influencia",
+      "title": "Métricas ágiles",
+      "objective": "Usar métricas para aprender como equipo.",
+      "soundFocus": "La sh y la ch, dos sonidos distintos",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "agile-coach-metricas-agiles-1",
+          "phrase": "Our cycle time is getting shorter.",
+          "audio": "Our cycle time is getting shorter.",
+          "tokens": [
+            {
+              "text": "Our",
+              "role": "neutral"
+            },
+            {
+              "text": "cycle",
+              "role": "ux"
+            },
+            {
+              "text": "time",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "getting",
+              "role": "neutral"
+            },
+            {
+              "text": "shorter.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "áu-er sái-kol táim is gué-ting shór-ter",
+          "meaning": "Nuestro tiempo de ciclo es cada vez más corto.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "shorter",
+              "gloss": "más corto",
+              "say": "shorter"
+            },
+            "distractors": {
+              "alto": {
+                "text": "longer",
+                "gloss": "más largo",
+                "say": "longer"
+              },
+              "medio": {
+                "text": "smarter",
+                "gloss": "más inteligente",
+                "say": "smarter"
+              },
+              "ligero": {
+                "text": "sharper",
+                "gloss": "más afilado",
+                "say": "sharper"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Shorter suena «shór-ter».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «shór-ter»."
+        },
+        {
+          "id": "agile-coach-metricas-agiles-2",
+          "phrase": "This metric is for learning, not blaming.",
+          "audio": "This metric is for learning, not blaming.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "metric",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "learning,",
+              "role": "ux"
+            },
+            {
+              "text": "not",
+              "role": "connector"
+            },
+            {
+              "text": "blaming.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis mé-trik is for lér-ning not bléi-ming",
+          "meaning": "Esta métrica es para aprender, no para culpar.",
+          "practice": "context",
+          "question": "¿Qué aclaras con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Que se mide para mejorar"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que ya no habrá métricas"
+              },
+              "medio": {
+                "text": "Que se mide para premiar"
+              },
+              "ligero": {
+                "text": "Que se mide a cada persona"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Sirve para aprender.",
+          "feedbackRetry": "Fíjate en for learning: sirve para aprender."
+        },
+        {
+          "id": "agile-coach-metricas-agiles-3",
+          "phrase": "The team finished eight items.",
+          "audio": "The team finished eight items.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "team",
+              "role": "ux"
+            },
+            {
+              "text": "finished",
+              "role": "action"
+            },
+            {
+              "text": "eight",
+              "role": "neutral"
+            },
+            {
+              "text": "items.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de tim fí-nisht éit ái-tems",
+          "meaning": "El equipo terminó ocho elementos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "eight",
+              "gloss": "ocho",
+              "say": "eight"
+            },
+            "distractors": {
+              "alto": {
+                "text": "two",
+                "gloss": "dos",
+                "say": "two"
+              },
+              "medio": {
+                "text": "nine",
+                "gloss": "nueve",
+                "say": "nine"
+              },
+              "ligero": {
+                "text": "eighty",
+                "gloss": "ochenta",
+                "say": "eighty"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Eight suena «éit».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «éit»."
+        }
+      ]
+    },
+    {
+      "id": "agile-coach-coaching-equipos",
+      "block": "influencia",
+      "title": "Coaching de equipos",
+      "objective": "Hacer preguntas que ayudan a pensar.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "agile-coach-coaching-equipos-1",
+          "phrase": "What would you try next time?",
+          "audio": "What would you try next time?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "would",
+              "role": "neutral"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "try",
+              "role": "action"
+            },
+            {
+              "text": "next",
+              "role": "neutral"
+            },
+            {
+              "text": "time?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uát uúd iu trái nekst táim",
+          "meaning": "¿Qué probarías la próxima vez?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "try",
+              "gloss": "probar",
+              "say": "try"
+            },
+            "distractors": {
+              "alto": {
+                "text": "say",
+                "gloss": "decir",
+                "say": "say"
+              },
+              "medio": {
+                "text": "buy",
+                "gloss": "comprar",
+                "say": "buy"
+              },
+              "ligero": {
+                "text": "dry",
+                "gloss": "secar",
+                "say": "dry"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Try suena «trái».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «trái»."
+        },
+        {
+          "id": "agile-coach-coaching-equipos-2",
+          "phrase": "What options do you have now?",
+          "audio": "What options do you have now?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "options",
+              "role": "ux"
+            },
+            {
+              "text": "do",
+              "role": "neutral"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "have",
+              "role": "action"
+            },
+            {
+              "text": "now?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uát óp-shons du iu jav náu",
+          "meaning": "¿Qué opciones tienes ahora?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para ayudar a pensar alternativas"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para pedir el menú"
+              },
+              "medio": {
+                "text": "Para decirle qué hacer"
+              },
+              "ligero": {
+                "text": "Para evaluar su trabajo"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. La persona busca sus propias respuestas.",
+          "feedbackRetry": "Fíjate en what options: la persona busca sus propias respuestas."
+        },
+        {
+          "id": "agile-coach-coaching-equipos-3",
+          "phrase": "You led that meeting very well.",
+          "audio": "You led that meeting very well.",
+          "tokens": [
+            {
+              "text": "You",
+              "role": "neutral"
+            },
+            {
+              "text": "led",
+              "role": "action"
+            },
+            {
+              "text": "that",
+              "role": "neutral"
+            },
+            {
+              "text": "meeting",
+              "role": "ux"
+            },
+            {
+              "text": "very",
+              "role": "neutral"
+            },
+            {
+              "text": "well.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "iu led dat mí-ting vé-ri uél",
+          "meaning": "Dirigiste muy bien esa reunión.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "led",
+              "gloss": "dirigiste",
+              "say": "led"
+            },
+            "distractors": {
+              "alto": {
+                "text": "missed",
+                "gloss": "te perdiste",
+                "say": "missed"
+              },
+              "medio": {
+                "text": "left",
+                "gloss": "te fuiste de",
+                "say": "left"
+              },
+              "ligero": {
+                "text": "let",
+                "gloss": "permitiste",
+                "say": "let"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Led suena «led».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «led»."
+        }
+      ]
+    }
+  ]
+}

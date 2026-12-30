@@ -1,0 +1,1252 @@
+{
+  "version": 3,
+  "profile": "tech",
+  "blocks": [
+    {
+      "id": "dia-a-dia",
+      "title": "Día a día del rol",
+      "shortTitle": "Día a día",
+      "summary": "Decide, revisa código y resuelve incidentes."
+    },
+    {
+      "id": "influencia",
+      "title": "Influencia y entrevistas",
+      "shortTitle": "Influencia",
+      "summary": "Explica deuda, esfuerzo y alternativas."
+    }
+  ],
+  "modules": [
+    {
+      "id": "tech-arquitectura-decisiones",
+      "block": "dia-a-dia",
+      "title": "Arquitectura y decisiones técnicas",
+      "objective": "Explicar por qué elegiste una solución.",
+      "soundFocus": "Terminación -tion / -sion, que suena «shon»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "tech-arquitectura-decisiones-1",
+          "phrase": "We chose a simpler solution.",
+          "audio": "We chose a simpler solution.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "chose",
+              "role": "action"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "simpler",
+              "role": "neutral"
+            },
+            {
+              "text": "solution.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí chous a sím-pler so-lú-shon",
+          "meaning": "Elegimos una solución más simple.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "simpler",
+              "gloss": "más simple",
+              "say": "simpler"
+            },
+            "distractors": {
+              "alto": {
+                "text": "bigger",
+                "gloss": "más grande",
+                "say": "bigger"
+              },
+              "medio": {
+                "text": "cheaper",
+                "gloss": "más barata",
+                "say": "cheaper"
+              },
+              "ligero": {
+                "text": "similar",
+                "gloss": "parecida",
+                "say": "similar"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Simpler suena «sím-pler».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «sím-pler»."
+        },
+        {
+          "id": "tech-arquitectura-decisiones-2",
+          "phrase": "This option scales better over time.",
+          "audio": "This option scales better over time.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "option",
+              "role": "ux"
+            },
+            {
+              "text": "scales",
+              "role": "action"
+            },
+            {
+              "text": "better",
+              "role": "neutral"
+            },
+            {
+              "text": "over",
+              "role": "connector"
+            },
+            {
+              "text": "time.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "dis óp-shon skéils bé-ter óu-ver táim",
+          "meaning": "Esta opción crece mejor con el tiempo.",
+          "practice": "context",
+          "question": "¿Qué explicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Por qué conviene a largo plazo"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Quién la programó"
+              },
+              "medio": {
+                "text": "Por qué es más barata hoy"
+              },
+              "ligero": {
+                "text": "Cuándo estará lista"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Piensas en el futuro, no solo en hoy.",
+          "feedbackRetry": "Fíjate en over time: piensas en el futuro, no solo en hoy."
+        },
+        {
+          "id": "tech-arquitectura-decisiones-3",
+          "phrase": "The service reads from one database.",
+          "audio": "The service reads from one database.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "service",
+              "role": "ux"
+            },
+            {
+              "text": "reads",
+              "role": "action"
+            },
+            {
+              "text": "from",
+              "role": "connector"
+            },
+            {
+              "text": "one",
+              "role": "neutral"
+            },
+            {
+              "text": "database.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de sér-vis rids from uán déi-ta-beis",
+          "meaning": "El servicio lee de una sola base de datos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "reads",
+              "gloss": "lee",
+              "say": "reads"
+            },
+            "distractors": {
+              "alto": {
+                "text": "writes",
+                "gloss": "escribe",
+                "say": "writes"
+              },
+              "medio": {
+                "text": "needs",
+                "gloss": "necesita",
+                "say": "needs"
+              },
+              "ligero": {
+                "text": "leads",
+                "gloss": "dirige",
+                "say": "leads"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Reads suena «rids».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «rids»."
+        }
+      ]
+    },
+    {
+      "id": "tech-code-review",
+      "block": "dia-a-dia",
+      "title": "Code review y pull requests",
+      "objective": "Comentar código con claridad y respeto.",
+      "soundFocus": "La c fuerte al inicio, como una k con aire",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "tech-code-review-1",
+          "phrase": "I left two small comments.",
+          "audio": "I left two small comments.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "left",
+              "role": "action"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "small",
+              "role": "neutral"
+            },
+            {
+              "text": "comments.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ái left tu smol có-ments",
+          "meaning": "Dejé dos comentarios pequeños.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "small",
+              "gloss": "pequeños",
+              "say": "small"
+            },
+            "distractors": {
+              "alto": {
+                "text": "angry",
+                "gloss": "enojados",
+                "say": "angry"
+              },
+              "medio": {
+                "text": "short",
+                "gloss": "cortos",
+                "say": "short"
+              },
+              "ligero": {
+                "text": "smart",
+                "gloss": "inteligentes",
+                "say": "smart"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Small suena «smol».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «smol»."
+        },
+        {
+          "id": "tech-code-review-2",
+          "phrase": "Could you explain this function?",
+          "audio": "Could you explain this function?",
+          "tokens": [
+            {
+              "text": "Could",
+              "role": "connector"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "explain",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "function?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "cud iu ek-spléin dis fánk-shon",
+          "meaning": "¿Podrías explicar esta función?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para entender mejor el código"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para pedir vacaciones"
+              },
+              "medio": {
+                "text": "Para pedir que borren el código"
+              },
+              "ligero": {
+                "text": "Para aprobar el código"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Pides una explicación.",
+          "feedbackRetry": "Fíjate en explain: pides una explicación."
+        },
+        {
+          "id": "tech-code-review-3",
+          "phrase": "The code is ready to merge.",
+          "audio": "The code is ready to merge.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "code",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "ready",
+              "role": "neutral"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "merge.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "de cóud is ré-di tu merch",
+          "meaning": "El código está listo para fusionar.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "merge",
+              "gloss": "fusionar",
+              "say": "merge"
+            },
+            "distractors": {
+              "alto": {
+                "text": "delete",
+                "gloss": "borrar",
+                "say": "delete"
+              },
+              "medio": {
+                "text": "measure",
+                "gloss": "medir",
+                "say": "measure"
+              },
+              "ligero": {
+                "text": "emerge",
+                "gloss": "surgir",
+                "say": "emerge"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Merge suena «merch».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «merch»."
+        }
+      ]
+    },
+    {
+      "id": "tech-incidentes-debugging",
+      "block": "dia-a-dia",
+      "title": "Incidentes y debugging",
+      "objective": "Informar qué falló y cómo va el arreglo.",
+      "soundFocus": "La c fuerte al inicio, como una k con aire",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "tech-incidentes-debugging-1",
+          "phrase": "The server is down right now.",
+          "audio": "The server is down right now.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "server",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "down",
+              "role": "neutral"
+            },
+            {
+              "text": "right",
+              "role": "connector"
+            },
+            {
+              "text": "now.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "de sér-ver is dáun ráit náu",
+          "meaning": "El servidor está caído en este momento.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "down",
+              "gloss": "caído",
+              "say": "down"
+            },
+            "distractors": {
+              "alto": {
+                "text": "fast",
+                "gloss": "rápido",
+                "say": "fast"
+              },
+              "medio": {
+                "text": "done",
+                "gloss": "terminado",
+                "say": "done"
+              },
+              "ligero": {
+                "text": "town",
+                "gloss": "pueblo",
+                "say": "town"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Down suena «dáun».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «dáun»."
+        },
+        {
+          "id": "tech-incidentes-debugging-2",
+          "phrase": "We found the cause of the bug.",
+          "audio": "We found the cause of the bug.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "found",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "cause",
+              "role": "ux"
+            },
+            {
+              "text": "of",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "bug.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí fáund de cos ov de bag",
+          "meaning": "Encontramos la causa del error.",
+          "practice": "context",
+          "question": "¿Qué comunicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Que ya saben por qué pasaba"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que es hora de almorzar"
+              },
+              "medio": {
+                "text": "Que ya está arreglado"
+              },
+              "ligero": {
+                "text": "Que apareció otro error"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Saben el origen, pero falta arreglarlo.",
+          "feedbackRetry": "Fíjate en cause: saben el origen, pero falta arreglarlo."
+        },
+        {
+          "id": "tech-incidentes-debugging-3",
+          "phrase": "Users can log in again.",
+          "audio": "Users can log in again.",
+          "tokens": [
+            {
+              "text": "Users",
+              "role": "ux"
+            },
+            {
+              "text": "can",
+              "role": "neutral"
+            },
+            {
+              "text": "log",
+              "role": "action"
+            },
+            {
+              "text": "in",
+              "role": "connector"
+            },
+            {
+              "text": "again.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "iú-sers can log in a-guén",
+          "meaning": "Los usuarios pueden volver a entrar.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "again",
+              "gloss": "otra vez",
+              "say": "again"
+            },
+            "distractors": {
+              "alto": {
+                "text": "today",
+                "gloss": "hoy",
+                "say": "today"
+              },
+              "medio": {
+                "text": "ahead",
+                "gloss": "adelante",
+                "say": "ahead"
+              },
+              "ligero": {
+                "text": "against",
+                "gloss": "en contra",
+                "say": "against"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Again suena «a-guén».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «a-guén»."
+        }
+      ]
+    },
+    {
+      "id": "tech-deuda-tecnica",
+      "block": "influencia",
+      "title": "Deuda técnica",
+      "objective": "Explicar por qué conviene arreglar código viejo.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "tech-deuda-tecnica-1",
+          "phrase": "This old code slows us down.",
+          "audio": "This old code slows us down.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "old",
+              "role": "neutral"
+            },
+            {
+              "text": "code",
+              "role": "ux"
+            },
+            {
+              "text": "slows",
+              "role": "action"
+            },
+            {
+              "text": "us",
+              "role": "neutral"
+            },
+            {
+              "text": "down.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "dis óuld cóud slóus as dáun",
+          "meaning": "Este código viejo nos frena.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "slows",
+              "gloss": "frena",
+              "say": "slows"
+            },
+            "distractors": {
+              "alto": {
+                "text": "helps",
+                "gloss": "ayuda",
+                "say": "helps"
+              },
+              "medio": {
+                "text": "flows",
+                "gloss": "fluye",
+                "say": "flows"
+              },
+              "ligero": {
+                "text": "shows",
+                "gloss": "muestra",
+                "say": "shows"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Slows suena «slóus».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «slóus»."
+        },
+        {
+          "id": "tech-deuda-tecnica-2",
+          "phrase": "Let's fix this before we grow.",
+          "audio": "Let's fix this before we grow.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "fix",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "before",
+              "role": "connector"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "grow.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "lets fiks dis bi-fór uí gróu",
+          "meaning": "Arreglemos esto antes de crecer.",
+          "practice": "context",
+          "question": "¿Qué propones con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Resolverlo pronto"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Cambiar de oficina"
+              },
+              "medio": {
+                "text": "Dejarlo como está"
+              },
+              "ligero": {
+                "text": "Arreglarlo después de crecer"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Primero se arregla y después se crece.",
+          "feedbackRetry": "Fíjate en before we grow: primero se arregla y después se crece."
+        },
+        {
+          "id": "tech-deuda-tecnica-3",
+          "phrase": "We should clean it step by step.",
+          "audio": "We should clean it step by step.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "should",
+              "role": "neutral"
+            },
+            {
+              "text": "clean",
+              "role": "action"
+            },
+            {
+              "text": "it",
+              "role": "neutral"
+            },
+            {
+              "text": "step",
+              "role": "ux"
+            },
+            {
+              "text": "by",
+              "role": "connector"
+            },
+            {
+              "text": "step.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí shud clin it step bai step",
+          "meaning": "Deberíamos limpiarlo paso a paso.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "clean",
+              "gloss": "limpiar",
+              "say": "clean"
+            },
+            "distractors": {
+              "alto": {
+                "text": "break",
+                "gloss": "romper",
+                "say": "break"
+              },
+              "medio": {
+                "text": "climb",
+                "gloss": "escalar",
+                "say": "climb"
+              },
+              "ligero": {
+                "text": "clear",
+                "gloss": "despejar",
+                "say": "clear"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Clean suena «clin».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «clin»."
+        }
+      ]
+    },
+    {
+      "id": "tech-estimacion-esfuerzo",
+      "block": "influencia",
+      "title": "Estimación y esfuerzo",
+      "objective": "Decir cuánto toma algo y qué falta saber.",
+      "soundFocus": "La th, con la lengua entre los dientes",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 0.75,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "tech-estimacion-esfuerzo-1",
+          "phrase": "This task takes about three days.",
+          "audio": "This task takes about three days.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "task",
+              "role": "ux"
+            },
+            {
+              "text": "takes",
+              "role": "action"
+            },
+            {
+              "text": "about",
+              "role": "neutral"
+            },
+            {
+              "text": "three",
+              "role": "neutral"
+            },
+            {
+              "text": "days.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis task téiks a-báut zri déis",
+          "meaning": "Esta tarea toma unos tres días.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "three",
+              "gloss": "tres",
+              "say": "three"
+            },
+            "distractors": {
+              "alto": {
+                "text": "ten",
+                "gloss": "diez",
+                "say": "ten"
+              },
+              "medio": {
+                "text": "free",
+                "gloss": "libre",
+                "say": "free"
+              },
+              "ligero": {
+                "text": "tree",
+                "gloss": "árbol",
+                "say": "tree"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Three suena «zri».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «zri»."
+        },
+        {
+          "id": "tech-estimacion-esfuerzo-2",
+          "phrase": "I need more information to estimate.",
+          "audio": "I need more information to estimate.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "need",
+              "role": "action"
+            },
+            {
+              "text": "more",
+              "role": "neutral"
+            },
+            {
+              "text": "information",
+              "role": "ux"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "estimate.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "ái nid mor in-for-méi-shon tu és-ti-met",
+          "meaning": "Necesito más información para estimar.",
+          "practice": "context",
+          "question": "¿Qué explicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Por qué aún no das una fecha"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Por qué llegaste tarde"
+              },
+              "medio": {
+                "text": "Que ya tienes la fecha"
+              },
+              "ligero": {
+                "text": "Que la tarea es muy grande"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Faltan datos para calcular.",
+          "feedbackRetry": "Fíjate en need more information: faltan datos para calcular."
+        },
+        {
+          "id": "tech-estimacion-esfuerzo-3",
+          "phrase": "It's harder than it looks.",
+          "audio": "It's harder than it looks.",
+          "tokens": [
+            {
+              "text": "It's",
+              "role": "neutral"
+            },
+            {
+              "text": "harder",
+              "role": "neutral"
+            },
+            {
+              "text": "than",
+              "role": "connector"
+            },
+            {
+              "text": "it",
+              "role": "neutral"
+            },
+            {
+              "text": "looks.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "its jár-der dan it luks",
+          "meaning": "Es más difícil de lo que parece.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "harder",
+              "gloss": "más difícil",
+              "say": "harder"
+            },
+            "distractors": {
+              "alto": {
+                "text": "nicer",
+                "gloss": "más lindo",
+                "say": "nicer"
+              },
+              "medio": {
+                "text": "faster",
+                "gloss": "más rápido",
+                "say": "faster"
+              },
+              "ligero": {
+                "text": "larger",
+                "gloss": "más grande",
+                "say": "larger"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Harder suena «jár-der».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «jár-der»."
+        }
+      ]
+    },
+    {
+      "id": "tech-colaboracion-producto-diseno",
+      "block": "influencia",
+      "title": "Colaboración con Producto y Diseño",
+      "objective": "Decir qué es posible y buscar alternativas.",
+      "soundFocus": "La r suave, sin vibrar",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "tech-colaboracion-producto-diseno-1",
+          "phrase": "This design is possible, but slow.",
+          "audio": "This design is possible, but slow.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "design",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "possible,",
+              "role": "neutral"
+            },
+            {
+              "text": "but",
+              "role": "connector"
+            },
+            {
+              "text": "slow.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "dis di-sáin is pó-si-bol bat slóu",
+          "meaning": "Este diseño es posible, pero lento.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "possible",
+              "gloss": "posible",
+              "say": "possible"
+            },
+            "distractors": {
+              "alto": {
+                "text": "beautiful",
+                "gloss": "hermoso",
+                "say": "beautiful"
+              },
+              "medio": {
+                "text": "public",
+                "gloss": "público",
+                "say": "public"
+              },
+              "ligero": {
+                "text": "popular",
+                "gloss": "popular",
+                "say": "popular"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Possible suena «pó-si-bol».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «pó-si-bol»."
+        },
+        {
+          "id": "tech-colaboracion-producto-diseno-2",
+          "phrase": "Is there a simpler way?",
+          "audio": "Is there a simpler way?",
+          "tokens": [
+            {
+              "text": "Is",
+              "role": "connector"
+            },
+            {
+              "text": "there",
+              "role": "neutral"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "simpler",
+              "role": "neutral"
+            },
+            {
+              "text": "way?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "is der a sím-pler uéi",
+          "meaning": "¿Hay una forma más simple?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para buscar una alternativa"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para pedir la dirección"
+              },
+              "medio": {
+                "text": "Para decir que no"
+              },
+              "ligero": {
+                "text": "Para pedir más tiempo"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Buscas otra forma, más fácil.",
+          "feedbackRetry": "Fíjate en simpler way: buscas otra forma, más fácil."
+        },
+        {
+          "id": "tech-colaboracion-producto-diseno-3",
+          "phrase": "Let's talk before you finish it.",
+          "audio": "Let's talk before you finish it.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "talk",
+              "role": "action"
+            },
+            {
+              "text": "before",
+              "role": "connector"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "finish",
+              "role": "action"
+            },
+            {
+              "text": "it.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "lets tok bi-fór iu fí-nish it",
+          "meaning": "Hablemos antes de que lo termines.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "talk",
+              "gloss": "hablar",
+              "say": "talk"
+            },
+            "distractors": {
+              "alto": {
+                "text": "eat",
+                "gloss": "comer",
+                "say": "eat"
+              },
+              "medio": {
+                "text": "take",
+                "gloss": "tomar",
+                "say": "take"
+              },
+              "ligero": {
+                "text": "walk",
+                "gloss": "caminar",
+                "say": "walk"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Talk suena «tok».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «tok»."
+        }
+      ]
+    }
+  ]
+}

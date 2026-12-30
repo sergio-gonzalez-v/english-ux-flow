@@ -1,0 +1,1264 @@
+{
+  "version": 3,
+  "profile": "qa",
+  "blocks": [
+    {
+      "id": "dia-a-dia",
+      "title": "Día a día del rol",
+      "shortTitle": "Día a día",
+      "summary": "Reporta fallos y prueba casos difíciles."
+    },
+    {
+      "id": "influencia",
+      "title": "Influencia y entrevistas",
+      "shortTitle": "Influencia",
+      "summary": "Defiende la calidad antes de cada release."
+    }
+  ],
+  "modules": [
+    {
+      "id": "qa-reporte-bugs",
+      "block": "dia-a-dia",
+      "title": "Reporte de bugs",
+      "objective": "Explicar un fallo paso a paso.",
+      "soundFocus": "La r suave, sin vibrar",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "qa-reporte-bugs-1",
+          "phrase": "The button doesn't work on Android.",
+          "audio": "The button doesn't work on Android.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "button",
+              "role": "ux"
+            },
+            {
+              "text": "doesn't",
+              "role": "connector"
+            },
+            {
+              "text": "work",
+              "role": "action"
+            },
+            {
+              "text": "on",
+              "role": "connector"
+            },
+            {
+              "text": "Android.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de bá-ton dá-sent uérk on án-droid",
+          "meaning": "El botón no funciona en Android.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "button",
+              "gloss": "botón",
+              "say": "button"
+            },
+            "distractors": {
+              "alto": {
+                "text": "camera",
+                "gloss": "cámara",
+                "say": "camera"
+              },
+              "medio": {
+                "text": "bottle",
+                "gloss": "botella",
+                "say": "bottle"
+              },
+              "ligero": {
+                "text": "bottom",
+                "gloss": "parte de abajo",
+                "say": "bottom"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Button suena «bá-ton».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «bá-ton»."
+        },
+        {
+          "id": "qa-reporte-bugs-2",
+          "phrase": "Open the app and tap Save.",
+          "audio": "Open the app and tap Save.",
+          "tokens": [
+            {
+              "text": "Open",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "app",
+              "role": "ux"
+            },
+            {
+              "text": "and",
+              "role": "connector"
+            },
+            {
+              "text": "tap",
+              "role": "action"
+            },
+            {
+              "text": "Save.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "óu-pen de ap and tap séiv",
+          "meaning": "Abre la app y toca Guardar.",
+          "practice": "context",
+          "question": "¿Qué explicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Los pasos para ver el fallo"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Tu horario"
+              },
+              "medio": {
+                "text": "El resultado esperado"
+              },
+              "ligero": {
+                "text": "Quién encontró el fallo"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Son acciones, paso a paso.",
+          "feedbackRetry": "Fíjate en open y tap: son acciones, paso a paso."
+        },
+        {
+          "id": "qa-reporte-bugs-3",
+          "phrase": "It happens every time I try.",
+          "audio": "It happens every time I try.",
+          "tokens": [
+            {
+              "text": "It",
+              "role": "neutral"
+            },
+            {
+              "text": "happens",
+              "role": "action"
+            },
+            {
+              "text": "every",
+              "role": "neutral"
+            },
+            {
+              "text": "time",
+              "role": "ux"
+            },
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "try.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "it já-pens é-vri táim ái trái",
+          "meaning": "Pasa cada vez que lo intento.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "every",
+              "gloss": "cada",
+              "say": "every"
+            },
+            "distractors": {
+              "alto": {
+                "text": "last",
+                "gloss": "última",
+                "say": "last"
+              },
+              "medio": {
+                "text": "never",
+                "gloss": "nunca",
+                "say": "never"
+              },
+              "ligero": {
+                "text": "very",
+                "gloss": "muy",
+                "say": "very"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Every suena «é-vri».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «é-vri»."
+        }
+      ]
+    },
+    {
+      "id": "qa-casos-prueba-regresion",
+      "block": "dia-a-dia",
+      "title": "Casos de prueba y regresión",
+      "objective": "Contar qué probaste y qué falta repetir.",
+      "soundFocus": "La c fuerte al inicio, como una k con aire",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "qa-casos-prueba-regresion-1",
+          "phrase": "All the tests passed last night.",
+          "audio": "All the tests passed last night.",
+          "tokens": [
+            {
+              "text": "All",
+              "role": "neutral"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "tests",
+              "role": "ux"
+            },
+            {
+              "text": "passed",
+              "role": "action"
+            },
+            {
+              "text": "last",
+              "role": "neutral"
+            },
+            {
+              "text": "night.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "ol de tests past last náit",
+          "meaning": "Todas las pruebas pasaron anoche.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "passed",
+              "gloss": "pasaron",
+              "say": "passed"
+            },
+            "distractors": {
+              "alto": {
+                "text": "failed",
+                "gloss": "fallaron",
+                "say": "failed"
+              },
+              "medio": {
+                "text": "posted",
+                "gloss": "se publicaron",
+                "say": "posted"
+              },
+              "ligero": {
+                "text": "paused",
+                "gloss": "se pausaron",
+                "say": "paused"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Passed suena «past».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «past»."
+        },
+        {
+          "id": "qa-casos-prueba-regresion-2",
+          "phrase": "We need to test the login again.",
+          "audio": "We need to test the login again.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "need",
+              "role": "action"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "test",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "login",
+              "role": "ux"
+            },
+            {
+              "text": "again.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uí nid tu test de lóg-in a-guén",
+          "meaning": "Hay que volver a probar el inicio de sesión.",
+          "practice": "context",
+          "question": "¿Qué pides con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Repetir una prueba"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Cambiar la contraseña"
+              },
+              "medio": {
+                "text": "Hacer una prueba nueva"
+              },
+              "ligero": {
+                "text": "Quitar una prueba"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Se hace otra vez.",
+          "feedbackRetry": "Fíjate en again: se hace otra vez."
+        },
+        {
+          "id": "qa-casos-prueba-regresion-3",
+          "phrase": "This case covers the main flow.",
+          "audio": "This case covers the main flow.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "case",
+              "role": "ux"
+            },
+            {
+              "text": "covers",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "main",
+              "role": "neutral"
+            },
+            {
+              "text": "flow.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis kéis có-vers de méin flóu",
+          "meaning": "Este caso cubre el flujo principal.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "covers",
+              "gloss": "cubre",
+              "say": "covers"
+            },
+            "distractors": {
+              "alto": {
+                "text": "breaks",
+                "gloss": "rompe",
+                "say": "breaks"
+              },
+              "medio": {
+                "text": "closes",
+                "gloss": "cierra",
+                "say": "closes"
+              },
+              "ligero": {
+                "text": "colors",
+                "gloss": "colorea",
+                "say": "colors"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Covers suena «có-vers».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «có-vers»."
+        }
+      ]
+    },
+    {
+      "id": "qa-edge-cases",
+      "block": "dia-a-dia",
+      "title": "Validación de edge cases",
+      "objective": "Pensar en lo que casi nunca pasa.",
+      "soundFocus": "La -y final, que suena «i»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "qa-edge-cases-1",
+          "phrase": "What if the name is empty?",
+          "audio": "What if the name is empty?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "if",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "name",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "empty?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uát if de néim is émp-ti",
+          "meaning": "¿Y si el nombre está vacío?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "name",
+              "gloss": "nombre",
+              "say": "name"
+            },
+            "distractors": {
+              "alto": {
+                "text": "price",
+                "gloss": "precio",
+                "say": "price"
+              },
+              "medio": {
+                "text": "page",
+                "gloss": "página",
+                "say": "page"
+              },
+              "ligero": {
+                "text": "game",
+                "gloss": "juego",
+                "say": "game"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Name suena «néim».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «néim»."
+        },
+        {
+          "id": "qa-edge-cases-2",
+          "phrase": "I tried it with no internet.",
+          "audio": "I tried it with no internet.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "tried",
+              "role": "action"
+            },
+            {
+              "text": "it",
+              "role": "neutral"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "no",
+              "role": "neutral"
+            },
+            {
+              "text": "internet.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ái tráid it uid nóu ín-ter-net",
+          "meaning": "Lo probé sin internet.",
+          "practice": "context",
+          "question": "¿Qué cuentas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Un caso poco común que probaste"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Dónde vives"
+              },
+              "medio": {
+                "text": "El caso más común"
+              },
+              "ligero": {
+                "text": "Un fallo que arreglaste"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Pruebas qué pasa sin conexión.",
+          "feedbackRetry": "Fíjate en no internet: pruebas qué pasa sin conexión."
+        },
+        {
+          "id": "qa-edge-cases-3",
+          "phrase": "Very long names break the page.",
+          "audio": "Very long names break the page.",
+          "tokens": [
+            {
+              "text": "Very",
+              "role": "neutral"
+            },
+            {
+              "text": "long",
+              "role": "neutral"
+            },
+            {
+              "text": "names",
+              "role": "ux"
+            },
+            {
+              "text": "break",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "page.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "vé-ri long néims bréik de péich",
+          "meaning": "Los nombres muy largos rompen la página.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "long",
+              "gloss": "largos",
+              "say": "long"
+            },
+            "distractors": {
+              "alto": {
+                "text": "short",
+                "gloss": "cortos",
+                "say": "short"
+              },
+              "medio": {
+                "text": "strong",
+                "gloss": "fuertes",
+                "say": "strong"
+              },
+              "ligero": {
+                "text": "wrong",
+                "gloss": "equivocados",
+                "say": "wrong"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Long suena «long».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «long»."
+        }
+      ]
+    },
+    {
+      "id": "qa-criterios-calidad",
+      "block": "influencia",
+      "title": "Criterios de calidad",
+      "objective": "Decidir qué es grave y qué puede esperar.",
+      "soundFocus": "La r suave, sin vibrar",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "qa-criterios-calidad-1",
+          "phrase": "This is a blocker for release.",
+          "audio": "This is a blocker for release.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "blocker",
+              "role": "ux"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "release.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis is a bló-ker for ri-lís",
+          "meaning": "Esto bloquea el lanzamiento.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "blocker",
+              "gloss": "bloqueo",
+              "say": "blocker"
+            },
+            "distractors": {
+              "alto": {
+                "text": "gift",
+                "gloss": "regalo",
+                "say": "gift"
+              },
+              "medio": {
+                "text": "broker",
+                "gloss": "intermediario",
+                "say": "broker"
+              },
+              "ligero": {
+                "text": "locker",
+                "gloss": "casillero",
+                "say": "locker"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Blocker suena «bló-ker».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «bló-ker»."
+        },
+        {
+          "id": "qa-criterios-calidad-2",
+          "phrase": "It's minor. It can wait.",
+          "audio": "It's minor. It can wait.",
+          "tokens": [
+            {
+              "text": "It's",
+              "role": "neutral"
+            },
+            {
+              "text": "minor.",
+              "role": "neutral"
+            },
+            {
+              "text": "It",
+              "role": "neutral"
+            },
+            {
+              "text": "can",
+              "role": "neutral"
+            },
+            {
+              "text": "wait.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "its mái-nor it can uéit",
+          "meaning": "Es menor. Puede esperar.",
+          "practice": "context",
+          "question": "¿Qué decides con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Que no es urgente"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que hay que reunirse"
+              },
+              "medio": {
+                "text": "Que hay que arreglarlo hoy"
+              },
+              "ligero": {
+                "text": "Que no se arreglará nunca"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Se puede hacer más tarde.",
+          "feedbackRetry": "Fíjate en can wait: se puede hacer más tarde."
+        },
+        {
+          "id": "qa-criterios-calidad-3",
+          "phrase": "The page must load in two seconds.",
+          "audio": "The page must load in two seconds.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "page",
+              "role": "ux"
+            },
+            {
+              "text": "must",
+              "role": "neutral"
+            },
+            {
+              "text": "load",
+              "role": "action"
+            },
+            {
+              "text": "in",
+              "role": "connector"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "seconds.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de péich mast lóud in tu sé-conds",
+          "meaning": "La página debe cargar en dos segundos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "load",
+              "gloss": "cargar",
+              "say": "load"
+            },
+            "distractors": {
+              "alto": {
+                "text": "close",
+                "gloss": "cerrar",
+                "say": "close"
+              },
+              "medio": {
+                "text": "look",
+                "gloss": "verse",
+                "say": "look"
+              },
+              "ligero": {
+                "text": "loud",
+                "gloss": "ruidoso",
+                "say": "loud"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Load suena «lóud».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «lóud»."
+        }
+      ]
+    },
+    {
+      "id": "qa-signoff-release",
+      "block": "influencia",
+      "title": "Sign-off de release",
+      "objective": "Dar el visto bueno o avisar lo que falta.",
+      "soundFocus": "Terminación -tion / -sion, que suena «shon»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "qa-signoff-release-1",
+          "phrase": "We're ready to release version two.",
+          "audio": "We're ready to release version two.",
+          "tokens": [
+            {
+              "text": "We're",
+              "role": "neutral"
+            },
+            {
+              "text": "ready",
+              "role": "neutral"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "release",
+              "role": "action"
+            },
+            {
+              "text": "version",
+              "role": "ux"
+            },
+            {
+              "text": "two.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uír ré-di tu ri-lís vér-shon tu",
+          "meaning": "Estamos listos para lanzar la versión dos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "release",
+              "gloss": "lanzar",
+              "say": "release"
+            },
+            "distractors": {
+              "alto": {
+                "text": "sleep",
+                "gloss": "dormir",
+                "say": "sleep"
+              },
+              "medio": {
+                "text": "relax",
+                "gloss": "relajarse",
+                "say": "relax"
+              },
+              "ligero": {
+                "text": "realize",
+                "gloss": "darse cuenta",
+                "say": "realize"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Release suena «ri-lís».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ri-lís»."
+        },
+        {
+          "id": "qa-signoff-release-2",
+          "phrase": "I approve this version for launch.",
+          "audio": "I approve this version for launch.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "approve",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "version",
+              "role": "ux"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "launch.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ái a-prúv dis vér-shon for lonch",
+          "meaning": "Apruebo esta versión para el lanzamiento.",
+          "practice": "context",
+          "question": "¿Qué comunicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Que das tu visto bueno"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que te vas de vacaciones"
+              },
+              "medio": {
+                "text": "Que faltan pruebas"
+              },
+              "ligero": {
+                "text": "Que ya se lanzó"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Dices que sí, que puede salir.",
+          "feedbackRetry": "Fíjate en approve: dices que sí, que puede salir."
+        },
+        {
+          "id": "qa-signoff-release-3",
+          "phrase": "Two small issues are still open.",
+          "audio": "Two small issues are still open.",
+          "tokens": [
+            {
+              "text": "Two",
+              "role": "neutral"
+            },
+            {
+              "text": "small",
+              "role": "neutral"
+            },
+            {
+              "text": "issues",
+              "role": "ux"
+            },
+            {
+              "text": "are",
+              "role": "neutral"
+            },
+            {
+              "text": "still",
+              "role": "neutral"
+            },
+            {
+              "text": "open.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "tu smol í-shus ar stil óu-pen",
+          "meaning": "Dos problemas pequeños siguen abiertos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "open",
+              "gloss": "abiertos",
+              "say": "open"
+            },
+            "distractors": {
+              "alto": {
+                "text": "blue",
+                "gloss": "azules",
+                "say": "blue"
+              },
+              "medio": {
+                "text": "over",
+                "gloss": "terminados",
+                "say": "over"
+              },
+              "ligero": {
+                "text": "often",
+                "gloss": "a menudo",
+                "say": "often"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Open suena «óu-pen».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «óu-pen»."
+        }
+      ]
+    },
+    {
+      "id": "qa-automatizacion-cobertura",
+      "block": "influencia",
+      "title": "Automatización y cobertura",
+      "objective": "Explicar qué se prueba solo y qué no.",
+      "soundFocus": "La s del final, siempre clara",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "qa-automatizacion-cobertura-1",
+          "phrase": "This test runs every night.",
+          "audio": "This test runs every night.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "test",
+              "role": "ux"
+            },
+            {
+              "text": "runs",
+              "role": "action"
+            },
+            {
+              "text": "every",
+              "role": "neutral"
+            },
+            {
+              "text": "night.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis test rans é-vri náit",
+          "meaning": "Esta prueba se ejecuta cada noche.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "night",
+              "gloss": "noche",
+              "say": "night"
+            },
+            "distractors": {
+              "alto": {
+                "text": "month",
+                "gloss": "mes",
+                "say": "month"
+              },
+              "medio": {
+                "text": "week",
+                "gloss": "semana",
+                "say": "week"
+              },
+              "ligero": {
+                "text": "light",
+                "gloss": "luz",
+                "say": "light"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Night suena «náit».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «náit»."
+        },
+        {
+          "id": "qa-automatizacion-cobertura-2",
+          "phrase": "Automation saves us two days.",
+          "audio": "Automation saves us two days.",
+          "tokens": [
+            {
+              "text": "Automation",
+              "role": "ux"
+            },
+            {
+              "text": "saves",
+              "role": "action"
+            },
+            {
+              "text": "us",
+              "role": "neutral"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "days.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "o-to-méi-shon séivs as tu déis",
+          "meaning": "La automatización nos ahorra dos días.",
+          "practice": "context",
+          "question": "¿Qué destacas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "El tiempo que ganan"
+            },
+            "distractors": {
+              "alto": {
+                "text": "El color de la pantalla"
+              },
+              "medio": {
+                "text": "El tiempo que falta"
+              },
+              "ligero": {
+                "text": "El dinero que cuesta"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Hablas de tiempo ahorrado.",
+          "feedbackRetry": "Fíjate en saves us two days: hablas de tiempo ahorrado."
+        },
+        {
+          "id": "qa-automatizacion-cobertura-3",
+          "phrase": "Coverage is low in this area.",
+          "audio": "Coverage is low in this area.",
+          "tokens": [
+            {
+              "text": "Coverage",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "low",
+              "role": "neutral"
+            },
+            {
+              "text": "in",
+              "role": "connector"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "area.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "có-ve-rech is lóu in dis é-ri-a",
+          "meaning": "La cobertura es baja en esta área.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "low",
+              "gloss": "baja",
+              "say": "low"
+            },
+            "distractors": {
+              "alto": {
+                "text": "high",
+                "gloss": "alta",
+                "say": "high"
+              },
+              "medio": {
+                "text": "new",
+                "gloss": "nueva",
+                "say": "new"
+              },
+              "ligero": {
+                "text": "slow",
+                "gloss": "lenta",
+                "say": "slow"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Low suena «lóu».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «lóu»."
+        }
+      ]
+    }
+  ]
+}

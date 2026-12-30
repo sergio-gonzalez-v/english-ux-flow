@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "defaultProfile": "general",
+  "categories": [
+    { "id": "general", "title": "General", "profiles": [
+      { "id": "general", "name": "Sin perfil / General", "label": "General", "description": "Reuniones, acuerdos y seguimiento." }
+    ] },
+    { "id": "producto-negocio", "title": "Producto y Negocio", "profiles": [
+      { "id": "product-manager", "name": "Product Manager", "label": "Product Manager", "description": "Visión, roadmap y resultados." },
+      { "id": "product-owner", "name": "Product Owner", "label": "Product Owner", "description": "Historias, backlog y sprints." },
+      { "id": "business-analyst", "name": "Business Analyst", "label": "Business Analyst", "description": "Procesos, reglas y requerimientos." }
+    ] },
+    { "id": "diseno-experiencia", "title": "Diseño y Experiencia", "profiles": [
+      { "id": "product-design", "name": "Product Design", "label": "Product Design", "description": "Discovery, handoff y accesibilidad." },
+      { "id": "ux-research", "name": "UX Research", "label": "UX Research", "description": "Estudios, entrevistas e insights." },
+      { "id": "content-design", "name": "Content Design", "label": "Content Design", "description": "Microcopy, tono y navegación." }
+    ] },
+    { "id": "tecnologia-calidad", "title": "Tecnología y Calidad", "profiles": [
+      { "id": "tech", "name": "Desarrollo y tecnología", "label": "Tech", "description": "Código, arquitectura e incidentes." },
+      { "id": "qa", "name": "Quality Assurance", "label": "QA", "description": "Bugs, pruebas y releases." },
+      { "id": "data", "name": "Data y analítica", "label": "Data", "description": "Tracking, dashboards y pruebas A/B." }
+    ] },
+    { "id": "agilidad-crecimiento", "title": "Agilidad y Crecimiento", "profiles": [
+      { "id": "agile-coach", "name": "Agile Coach", "label": "Agile Coach", "description": "Ceremonias, retros y equipos." },
+      { "id": "marketing-growth", "name": "Marketing y Growth", "label": "Marketing y Growth", "description": "Campañas, conversión y retención." }
+    ] }
+  ]
+}

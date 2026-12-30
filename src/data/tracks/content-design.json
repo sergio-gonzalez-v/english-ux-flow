@@ -1,0 +1,1280 @@
+{
+  "version": 3,
+  "profile": "content-design",
+  "blocks": [
+    {
+      "id": "dia-a-dia",
+      "title": "Día a día del rol",
+      "shortTitle": "Día a día",
+      "summary": "Escribe textos claros para cada momento."
+    },
+    {
+      "id": "influencia",
+      "title": "Influencia y entrevistas",
+      "shortTitle": "Influencia",
+      "summary": "Defiende tus textos y prepáralos para otros idiomas."
+    }
+  ],
+  "modules": [
+    {
+      "id": "content-design-microcopy-tono",
+      "block": "dia-a-dia",
+      "title": "Microcopy y tono",
+      "objective": "Pedir textos claros con el tono de la marca.",
+      "soundFocus": "La c fuerte al inicio, como una k con aire",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "content-design-microcopy-tono-1",
+          "phrase": "This button needs a clear verb.",
+          "audio": "This button needs a clear verb.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "button",
+              "role": "ux"
+            },
+            {
+              "text": "needs",
+              "role": "action"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "clear",
+              "role": "neutral"
+            },
+            {
+              "text": "verb.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis bá-ton nids a clir verb",
+          "meaning": "Este botón necesita un verbo claro.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "clear",
+              "gloss": "claro",
+              "say": "clear"
+            },
+            "distractors": {
+              "alto": {
+                "text": "red",
+                "gloss": "rojo",
+                "say": "red"
+              },
+              "medio": {
+                "text": "clever",
+                "gloss": "ingenioso",
+                "say": "clever"
+              },
+              "ligero": {
+                "text": "clean",
+                "gloss": "limpio",
+                "say": "clean"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Clear suena «clir».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «clir»."
+        },
+        {
+          "id": "content-design-microcopy-tono-2",
+          "phrase": "Our tone is calm and friendly.",
+          "audio": "Our tone is calm and friendly.",
+          "tokens": [
+            {
+              "text": "Our",
+              "role": "neutral"
+            },
+            {
+              "text": "tone",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "calm",
+              "role": "neutral"
+            },
+            {
+              "text": "and",
+              "role": "connector"
+            },
+            {
+              "text": "friendly.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "áu-er tóun is cam and frénd-li",
+          "meaning": "Nuestro tono es tranquilo y cercano.",
+          "practice": "context",
+          "question": "¿Qué describes con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Cómo habla la marca"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Qué hora es"
+              },
+              "medio": {
+                "text": "Cómo se ve la marca"
+              },
+              "ligero": {
+                "text": "Qué vende la marca"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Hablas de la voz de los textos.",
+          "feedbackRetry": "Fíjate en tone: hablas de la voz de los textos."
+        },
+        {
+          "id": "content-design-microcopy-tono-3",
+          "phrase": "Can we say this with fewer words?",
+          "audio": "Can we say this with fewer words?",
+          "tokens": [
+            {
+              "text": "Can",
+              "role": "connector"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "say",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "fewer",
+              "role": "neutral"
+            },
+            {
+              "text": "words?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "can uí séi dis uid fiú-er uérds",
+          "meaning": "¿Podemos decir esto con menos palabras?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "words",
+              "gloss": "palabras",
+              "say": "words"
+            },
+            "distractors": {
+              "alto": {
+                "text": "colors",
+                "gloss": "colores",
+                "say": "colors"
+              },
+              "medio": {
+                "text": "weeks",
+                "gloss": "semanas",
+                "say": "weeks"
+              },
+              "ligero": {
+                "text": "worlds",
+                "gloss": "mundos",
+                "say": "worlds"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Words suena «uérds».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «uérds»."
+        }
+      ]
+    },
+    {
+      "id": "content-design-mensajes-error-ayuda",
+      "block": "dia-a-dia",
+      "title": "Mensajes de error y ayuda",
+      "objective": "Explicar un problema y cómo resolverlo.",
+      "soundFocus": "La h soplada, como una j suave",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "content-design-mensajes-error-ayuda-1",
+          "phrase": "Tell users how to fix it.",
+          "audio": "Tell users how to fix it.",
+          "tokens": [
+            {
+              "text": "Tell",
+              "role": "action"
+            },
+            {
+              "text": "users",
+              "role": "ux"
+            },
+            {
+              "text": "how",
+              "role": "neutral"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "fix",
+              "role": "action"
+            },
+            {
+              "text": "it.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "tel iú-sers jáu tu fiks it",
+          "meaning": "Dile a los usuarios cómo resolverlo.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "fix",
+              "gloss": "resolver",
+              "say": "fix"
+            },
+            "distractors": {
+              "alto": {
+                "text": "close",
+                "gloss": "cerrar",
+                "say": "close"
+              },
+              "medio": {
+                "text": "find",
+                "gloss": "encontrar",
+                "say": "find"
+              },
+              "ligero": {
+                "text": "fit",
+                "gloss": "encajar",
+                "say": "fit"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Fix suena «fiks».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «fiks»."
+        },
+        {
+          "id": "content-design-mensajes-error-ayuda-2",
+          "phrase": "This message doesn't blame the user.",
+          "audio": "This message doesn't blame the user.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "message",
+              "role": "ux"
+            },
+            {
+              "text": "doesn't",
+              "role": "connector"
+            },
+            {
+              "text": "blame",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "user.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis mé-sech dá-sent bléim de iú-ser",
+          "meaning": "Este mensaje no culpa al usuario.",
+          "practice": "context",
+          "question": "¿Qué destacas del mensaje?",
+          "options": {
+            "correct": {
+              "text": "Que trata bien a la persona"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que tiene un color bonito"
+              },
+              "medio": {
+                "text": "Que es muy corto"
+              },
+              "ligero": {
+                "text": "Que explica todos los detalles"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. No le echa la culpa a nadie.",
+          "feedbackRetry": "Fíjate en doesn't blame: no le echa la culpa a nadie."
+        },
+        {
+          "id": "content-design-mensajes-error-ayuda-3",
+          "phrase": "The link opens the help page.",
+          "audio": "The link opens the help page.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "link",
+              "role": "ux"
+            },
+            {
+              "text": "opens",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "help",
+              "role": "ux"
+            },
+            {
+              "text": "page.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de link óu-pens de jelp péich",
+          "meaning": "El enlace abre la página de ayuda.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "opens",
+              "gloss": "abre",
+              "say": "opens"
+            },
+            "distractors": {
+              "alto": {
+                "text": "closes",
+                "gloss": "cierra",
+                "say": "closes"
+              },
+              "medio": {
+                "text": "offers",
+                "gloss": "ofrece",
+                "say": "offers"
+              },
+              "ligero": {
+                "text": "owns",
+                "gloss": "posee",
+                "say": "owns"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Opens suena «óu-pens».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «óu-pens»."
+        }
+      ]
+    },
+    {
+      "id": "content-design-flujos-vacios-onboarding",
+      "block": "dia-a-dia",
+      "title": "Flujos vacíos y onboarding",
+      "objective": "Guiar a la persona en sus primeros pasos.",
+      "soundFocus": "La s al inicio, sin decir «es»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "content-design-flujos-vacios-onboarding-1",
+          "phrase": "The empty screen shows the first step.",
+          "audio": "The empty screen shows the first step.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "empty",
+              "role": "ux"
+            },
+            {
+              "text": "screen",
+              "role": "ux"
+            },
+            {
+              "text": "shows",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "first",
+              "role": "neutral"
+            },
+            {
+              "text": "step.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de émp-ti scrin shóus de ferst step",
+          "meaning": "La pantalla vacía muestra el primer paso.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "first",
+              "gloss": "primer",
+              "say": "first"
+            },
+            "distractors": {
+              "alto": {
+                "text": "last",
+                "gloss": "último",
+                "say": "last"
+              },
+              "medio": {
+                "text": "fast",
+                "gloss": "rápido",
+                "say": "fast"
+              },
+              "ligero": {
+                "text": "fist",
+                "gloss": "puño",
+                "say": "fist"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. First suena «ferst».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ferst»."
+        },
+        {
+          "id": "content-design-flujos-vacios-onboarding-2",
+          "phrase": "Let's welcome new users with one tip.",
+          "audio": "Let's welcome new users with one tip.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "welcome",
+              "role": "action"
+            },
+            {
+              "text": "new",
+              "role": "neutral"
+            },
+            {
+              "text": "users",
+              "role": "ux"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "one",
+              "role": "neutral"
+            },
+            {
+              "text": "tip.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "lets uél-com niú iú-sers uid uán tip",
+          "meaning": "Recibamos a los usuarios nuevos con un consejo.",
+          "practice": "context",
+          "question": "¿Qué propones con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Recibir con un solo consejo"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Cerrar la aplicación"
+              },
+              "medio": {
+                "text": "Explicar todo al inicio"
+              },
+              "ligero": {
+                "text": "Dar un consejo al final"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Es un solo consejo, al llegar.",
+          "feedbackRetry": "Fíjate en one tip: es un solo consejo, al llegar."
+        },
+        {
+          "id": "content-design-flujos-vacios-onboarding-3",
+          "phrase": "Users can skip this tour anytime.",
+          "audio": "Users can skip this tour anytime.",
+          "tokens": [
+            {
+              "text": "Users",
+              "role": "ux"
+            },
+            {
+              "text": "can",
+              "role": "neutral"
+            },
+            {
+              "text": "skip",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "tour",
+              "role": "ux"
+            },
+            {
+              "text": "anytime.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "iú-sers can skip dis tur é-ni-taim",
+          "meaning": "Los usuarios pueden saltarse este recorrido cuando quieran.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "skip",
+              "gloss": "saltarse",
+              "say": "skip"
+            },
+            "distractors": {
+              "alto": {
+                "text": "repeat",
+                "gloss": "repetir",
+                "say": "repeat"
+              },
+              "medio": {
+                "text": "keep",
+                "gloss": "conservar",
+                "say": "keep"
+              },
+              "ligero": {
+                "text": "ship",
+                "gloss": "enviar",
+                "say": "ship"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Skip suena «skip».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «skip»."
+        }
+      ]
+    },
+    {
+      "id": "content-design-taxonomia-navegacion",
+      "block": "influencia",
+      "title": "Taxonomía y navegación",
+      "objective": "Ordenar nombres y menús con lógica.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "content-design-taxonomia-navegacion-1",
+          "phrase": "These two names mean the same.",
+          "audio": "These two names mean the same.",
+          "tokens": [
+            {
+              "text": "These",
+              "role": "neutral"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "names",
+              "role": "ux"
+            },
+            {
+              "text": "mean",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "same.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "dis tu néims min de séim",
+          "meaning": "Estos dos nombres significan lo mismo.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "same",
+              "gloss": "mismo",
+              "say": "same"
+            },
+            "distractors": {
+              "alto": {
+                "text": "different",
+                "gloss": "diferente",
+                "say": "different"
+              },
+              "medio": {
+                "text": "most",
+                "gloss": "la mayoría",
+                "say": "most"
+              },
+              "ligero": {
+                "text": "some",
+                "gloss": "algunos",
+                "say": "some"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Same suena «séim».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «séim»."
+        },
+        {
+          "id": "content-design-taxonomia-navegacion-2",
+          "phrase": "Where would you look for this?",
+          "audio": "Where would you look for this?",
+          "tokens": [
+            {
+              "text": "Where",
+              "role": "neutral"
+            },
+            {
+              "text": "would",
+              "role": "neutral"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "look",
+              "role": "action"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "this?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uér uúd iu luk for dis",
+          "meaning": "¿Dónde buscarías esto?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para saber dónde lo buscaría la persona"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para dar las gracias"
+              },
+              "medio": {
+                "text": "Para saber si le gusta"
+              },
+              "ligero": {
+                "text": "Para saber cuánto tarda en encontrarlo"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Preguntas por un lugar.",
+          "feedbackRetry": "Fíjate en where: preguntas por un lugar."
+        },
+        {
+          "id": "content-design-taxonomia-navegacion-3",
+          "phrase": "The menu has too many levels.",
+          "audio": "The menu has too many levels.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "menu",
+              "role": "ux"
+            },
+            {
+              "text": "has",
+              "role": "action"
+            },
+            {
+              "text": "too",
+              "role": "neutral"
+            },
+            {
+              "text": "many",
+              "role": "neutral"
+            },
+            {
+              "text": "levels.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de mé-niu jas tu mé-ni lé-vels",
+          "meaning": "El menú tiene demasiados niveles.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "many",
+              "gloss": "muchos",
+              "say": "many"
+            },
+            "distractors": {
+              "alto": {
+                "text": "few",
+                "gloss": "pocos",
+                "say": "few"
+              },
+              "medio": {
+                "text": "new",
+                "gloss": "nuevos",
+                "say": "new"
+              },
+              "ligero": {
+                "text": "money",
+                "gloss": "dinero",
+                "say": "money"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Many suena «mé-ni».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «mé-ni»."
+        }
+      ]
+    },
+    {
+      "id": "content-design-revision-stakeholders",
+      "block": "influencia",
+      "title": "Revisión con stakeholders",
+      "objective": "Presentar opciones y pedir una revisión.",
+      "soundFocus": "Terminación -tion / -sion, que suena «shon»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "content-design-revision-stakeholders-1",
+          "phrase": "I wrote two versions for you.",
+          "audio": "I wrote two versions for you.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "wrote",
+              "role": "action"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "versions",
+              "role": "ux"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "you.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "ái róut tu vér-shons for iu",
+          "meaning": "Escribí dos versiones para ti.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "two",
+              "gloss": "dos",
+              "say": "two"
+            },
+            "distractors": {
+              "alto": {
+                "text": "five",
+                "gloss": "cinco",
+                "say": "five"
+              },
+              "medio": {
+                "text": "three",
+                "gloss": "tres",
+                "say": "three"
+              },
+              "ligero": {
+                "text": "new",
+                "gloss": "nuevas",
+                "say": "new"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Two suena «tu».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «tu»."
+        },
+        {
+          "id": "content-design-revision-stakeholders-2",
+          "phrase": "Does this text answer their question?",
+          "audio": "Does this text answer their question?",
+          "tokens": [
+            {
+              "text": "Does",
+              "role": "connector"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "text",
+              "role": "ux"
+            },
+            {
+              "text": "answer",
+              "role": "action"
+            },
+            {
+              "text": "their",
+              "role": "neutral"
+            },
+            {
+              "text": "question?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "das dis tekst án-ser der cués-chon",
+          "meaning": "¿Este texto responde su pregunta?",
+          "practice": "context",
+          "question": "¿Qué quieres comprobar?",
+          "options": {
+            "correct": {
+              "text": "Si el texto resuelve la duda"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Si la imagen es grande"
+              },
+              "medio": {
+                "text": "Si el texto es corto"
+              },
+              "ligero": {
+                "text": "Si el texto tiene buen tono"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Preguntas si resuelve la duda.",
+          "feedbackRetry": "Fíjate en answer their question: preguntas si resuelve la duda."
+        },
+        {
+          "id": "content-design-revision-stakeholders-3",
+          "phrase": "Could legal review this copy today?",
+          "audio": "Could legal review this copy today?",
+          "tokens": [
+            {
+              "text": "Could",
+              "role": "connector"
+            },
+            {
+              "text": "legal",
+              "role": "ux"
+            },
+            {
+              "text": "review",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "copy",
+              "role": "ux"
+            },
+            {
+              "text": "today?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "cud lí-gal ri-viú dis có-pi tu-déi",
+          "meaning": "¿Puede el equipo legal revisar este texto hoy?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "legal",
+              "gloss": "legal",
+              "say": "legal"
+            },
+            "distractors": {
+              "alto": {
+                "text": "sales",
+                "gloss": "ventas",
+                "say": "sales"
+              },
+              "medio": {
+                "text": "level",
+                "gloss": "nivel",
+                "say": "level"
+              },
+              "ligero": {
+                "text": "local",
+                "gloss": "local",
+                "say": "local"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Legal suena «lí-gal».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «lí-gal»."
+        }
+      ]
+    },
+    {
+      "id": "content-design-localizacion-claridad",
+      "block": "influencia",
+      "title": "Localización y claridad",
+      "objective": "Preparar textos para otros idiomas.",
+      "soundFocus": "La i larga de ee y ea",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "content-design-localizacion-claridad-1",
+          "phrase": "This joke doesn't work in Spanish.",
+          "audio": "This joke doesn't work in Spanish.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "joke",
+              "role": "ux"
+            },
+            {
+              "text": "doesn't",
+              "role": "connector"
+            },
+            {
+              "text": "work",
+              "role": "action"
+            },
+            {
+              "text": "in",
+              "role": "connector"
+            },
+            {
+              "text": "Spanish.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "dis yóuk dá-sent uérk in spá-nish",
+          "meaning": "Esta broma no funciona en español.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "joke",
+              "gloss": "broma",
+              "say": "joke"
+            },
+            "distractors": {
+              "alto": {
+                "text": "page",
+                "gloss": "página",
+                "say": "page"
+              },
+              "medio": {
+                "text": "job",
+                "gloss": "trabajo",
+                "say": "job"
+              },
+              "ligero": {
+                "text": "choke",
+                "gloss": "atragantarse",
+                "say": "choke"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Joke suena «yóuk».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «yóuk»."
+        },
+        {
+          "id": "content-design-localizacion-claridad-2",
+          "phrase": "Please leave space for longer words.",
+          "audio": "Please leave space for longer words.",
+          "tokens": [
+            {
+              "text": "Please",
+              "role": "neutral"
+            },
+            {
+              "text": "leave",
+              "role": "action"
+            },
+            {
+              "text": "space",
+              "role": "ux"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "longer",
+              "role": "neutral"
+            },
+            {
+              "text": "words.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "plis liv spéis for lón-guer uérds",
+          "meaning": "Deja espacio para palabras más largas, por favor.",
+          "practice": "context",
+          "question": "¿Por qué pides esto?",
+          "options": {
+            "correct": {
+              "text": "Porque al traducir el texto crece"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Porque la reunión es larga"
+              },
+              "medio": {
+                "text": "Porque el texto es aburrido"
+              },
+              "ligero": {
+                "text": "Porque las letras son pequeñas"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Otros idiomas usan palabras más largas.",
+          "feedbackRetry": "Fíjate en longer words: otros idiomas usan palabras más largas."
+        },
+        {
+          "id": "content-design-localizacion-claridad-3",
+          "phrase": "Simple sentences are easier to translate.",
+          "audio": "Simple sentences are easier to translate.",
+          "tokens": [
+            {
+              "text": "Simple",
+              "role": "neutral"
+            },
+            {
+              "text": "sentences",
+              "role": "ux"
+            },
+            {
+              "text": "are",
+              "role": "neutral"
+            },
+            {
+              "text": "easier",
+              "role": "neutral"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "translate.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "sím-pol sén-ten-ses ar í-si-er tu trans-léit",
+          "meaning": "Las frases simples son más fáciles de traducir.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "easier",
+              "gloss": "más fáciles",
+              "say": "easier"
+            },
+            "distractors": {
+              "alto": {
+                "text": "slower",
+                "gloss": "más lentas",
+                "say": "slower"
+              },
+              "medio": {
+                "text": "busier",
+                "gloss": "más ocupadas",
+                "say": "busier"
+              },
+              "ligero": {
+                "text": "earlier",
+                "gloss": "más temprano",
+                "say": "earlier"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Easier suena «í-si-er».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «í-si-er»."
+        }
+      ]
+    }
+  ]
+}

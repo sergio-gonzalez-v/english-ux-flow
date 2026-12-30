@@ -19,7 +19,7 @@ function listenAllButton(cards, list) {
     if (!speech.isSupported) return announce('Este navegador no puede leer en voz alta.');
     if (playing) { speech.stop(); set(false); return announce('Audio detenido'); }
     document.querySelectorAll('.play.is-playing').forEach((b) => b.dispatchEvent(new CustomEvent('audio:reset')));
-    speech.speakSequence(cards.map((c) => c.phrase), {
+    speech.speakSequence(cards.map((c) => c.audio), {
       onStart: () => { set(true); announce('Reproduciendo todas las frases'); },
       onItem: mark,
       onEnd: () => set(false),
@@ -36,8 +36,8 @@ export function renderClosing(mod, nextModule, courseBlock) {
 
   const list = h('ul', { class: 'summary', role: 'list' },
     cards.map((c) => h('li', { class: 'summary__item' },
-      playButton({ text: c.phrase, label: `Escuchar frase: ${c.phrase}`, size: 'small', caption: false }),
-      h('div', { class: 'summary__texts' }, phrase(c), h('p', { class: 'muted' }, c.spanishMeaning)),
+      playButton({ text: c.audio, label: `Escuchar frase: ${c.phrase}`, size: 'small', caption: false }),
+      h('div', { class: 'summary__texts' }, phrase(c), h('p', { class: 'muted' }, c.meaning)),
     )),
   );
 
@@ -58,7 +58,7 @@ export function renderClosing(mod, nextModule, courseBlock) {
       calmClosing(
         nextModule
           ? { title: '¿Seguimos?', text: 'Puedes continuar ahora o volver otro día. Tu progreso está guardado.' }
-          : { title: 'Terminaste el curso', text: 'Puedes repasar tus frases cuando quieras.' },
+          : { title: 'Terminaste tu ruta', text: 'Puedes repasar tus frases cuando quieras.' },
         h('nav', { class: 'actions', 'aria-label': 'Siguiente paso' },
           nextModule ? h('a', { class: 'button button--primary', href: nextModule.href }, `Seguir: ${nextModule.title}`) : null,
           h('a', { class: 'button', href: `#/m/${mod.id}/1` }, 'Repasar el módulo'),

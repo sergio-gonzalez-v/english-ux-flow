@@ -1,0 +1,1260 @@
+{
+  "version": 3,
+  "profile": "product-owner",
+  "blocks": [
+    {
+      "id": "dia-a-dia",
+      "title": "Día a día del rol",
+      "shortTitle": "Día a día",
+      "summary": "Escribe, aclara y ordena el trabajo."
+    },
+    {
+      "id": "influencia",
+      "title": "Influencia y entrevistas",
+      "shortTitle": "Influencia",
+      "summary": "Planifica, muestra y negocia el alcance."
+    }
+  ],
+  "modules": [
+    {
+      "id": "product-owner-historias-usuario",
+      "block": "dia-a-dia",
+      "title": "Historias de usuario",
+      "objective": "Escribir y dividir historias claras.",
+      "soundFocus": "La s al inicio, sin decir «es»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-owner-historias-usuario-1",
+          "phrase": "This story is too big.",
+          "audio": "This story is too big.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "story",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "too",
+              "role": "neutral"
+            },
+            {
+              "text": "big.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "dis stó-ri is tu big",
+          "meaning": "Esta historia es demasiado grande.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "big",
+              "gloss": "grande",
+              "say": "big"
+            },
+            "distractors": {
+              "alto": {
+                "text": "old",
+                "gloss": "antigua",
+                "say": "old"
+              },
+              "medio": {
+                "text": "thick",
+                "gloss": "gruesa",
+                "say": "thick"
+              },
+              "ligero": {
+                "text": "bag",
+                "gloss": "bolsa",
+                "say": "bag"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Big suena «big».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «big»."
+        },
+        {
+          "id": "product-owner-historias-usuario-2",
+          "phrase": "As a user, I want alerts.",
+          "audio": "As a user, I want alerts.",
+          "tokens": [
+            {
+              "text": "As",
+              "role": "connector"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "user,",
+              "role": "ux"
+            },
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "want",
+              "role": "action"
+            },
+            {
+              "text": "alerts.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "as a iú-ser ái uánt a-lérts",
+          "meaning": "Como usuario, quiero alertas.",
+          "practice": "context",
+          "question": "¿Qué escribes con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Una necesidad del usuario"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Un correo de despedida"
+              },
+              "medio": {
+                "text": "Una tarea técnica"
+              },
+              "ligero": {
+                "text": "El reporte de un problema"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Dice quién lo pide y qué necesita.",
+          "feedbackRetry": "Fíjate en As a user, I want: dice quién lo pide y qué necesita."
+        },
+        {
+          "id": "product-owner-historias-usuario-3",
+          "phrase": "Let's split it into two stories.",
+          "audio": "Let's split it into two stories.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "split",
+              "role": "action"
+            },
+            {
+              "text": "it",
+              "role": "neutral"
+            },
+            {
+              "text": "into",
+              "role": "connector"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "stories.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "lets split it ín-tu tu stó-ris",
+          "meaning": "Dividámosla en dos historias.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "split",
+              "gloss": "dividir",
+              "say": "split"
+            },
+            "distractors": {
+              "alto": {
+                "text": "join",
+                "gloss": "unir",
+                "say": "join"
+              },
+              "medio": {
+                "text": "spill",
+                "gloss": "derramar",
+                "say": "spill"
+              },
+              "ligero": {
+                "text": "slip",
+                "gloss": "resbalar",
+                "say": "slip"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Split suena «split».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «split»."
+        }
+      ]
+    },
+    {
+      "id": "product-owner-criterios-aceptacion",
+      "block": "dia-a-dia",
+      "title": "Criterios de aceptación",
+      "objective": "Acordar cuándo una historia está terminada.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-owner-criterios-aceptacion-1",
+          "phrase": "What makes this story done?",
+          "audio": "What makes this story done?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "makes",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "story",
+              "role": "ux"
+            },
+            {
+              "text": "done?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uát méiks dis stó-ri dan",
+          "meaning": "¿Qué hace que esta historia esté terminada?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "done",
+              "gloss": "terminada",
+              "say": "done"
+            },
+            "distractors": {
+              "alto": {
+                "text": "new",
+                "gloss": "nueva",
+                "say": "new"
+              },
+              "medio": {
+                "text": "down",
+                "gloss": "abajo",
+                "say": "down"
+              },
+              "ligero": {
+                "text": "gone",
+                "gloss": "ida",
+                "say": "gone"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Done suena «dan».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «dan»."
+        },
+        {
+          "id": "product-owner-criterios-aceptacion-2",
+          "phrase": "The user gets an email within minutes.",
+          "audio": "The user gets an email within minutes.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "user",
+              "role": "ux"
+            },
+            {
+              "text": "gets",
+              "role": "action"
+            },
+            {
+              "text": "an",
+              "role": "neutral"
+            },
+            {
+              "text": "email",
+              "role": "ux"
+            },
+            {
+              "text": "within",
+              "role": "connector"
+            },
+            {
+              "text": "minutes.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "de iú-ser guets an í-meil ui-dín mí-nits",
+          "meaning": "El usuario recibe un correo en pocos minutos.",
+          "practice": "context",
+          "question": "¿Qué describes con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Un resultado que se puede comprobar"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Tu horario"
+              },
+              "medio": {
+                "text": "Una idea para el futuro"
+              },
+              "ligero": {
+                "text": "Cómo se programa el correo"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Es algo que puedes ver y comprobar.",
+          "feedbackRetry": "Fíjate en gets an email: es algo que puedes ver y comprobar."
+        },
+        {
+          "id": "product-owner-criterios-aceptacion-3",
+          "phrase": "Let's add one more example here.",
+          "audio": "Let's add one more example here.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "add",
+              "role": "action"
+            },
+            {
+              "text": "one",
+              "role": "neutral"
+            },
+            {
+              "text": "more",
+              "role": "neutral"
+            },
+            {
+              "text": "example",
+              "role": "ux"
+            },
+            {
+              "text": "here.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "lets ad uán mor ek-sám-pol jir",
+          "meaning": "Agreguemos un ejemplo más aquí.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "add",
+              "gloss": "agregar",
+              "say": "add"
+            },
+            "distractors": {
+              "alto": {
+                "text": "cut",
+                "gloss": "quitar",
+                "say": "cut"
+              },
+              "medio": {
+                "text": "ask",
+                "gloss": "preguntar",
+                "say": "ask"
+              },
+              "ligero": {
+                "text": "act",
+                "gloss": "actuar",
+                "say": "act"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Add suena «ad».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ad»."
+        }
+      ]
+    },
+    {
+      "id": "product-owner-refinamiento-backlog",
+      "block": "dia-a-dia",
+      "title": "Refinamiento de backlog",
+      "objective": "Aclarar, ordenar y limpiar la lista de trabajo.",
+      "soundFocus": "La s del final, siempre clara",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-owner-refinamiento-backlog-1",
+          "phrase": "This item needs more details.",
+          "audio": "This item needs more details.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "item",
+              "role": "ux"
+            },
+            {
+              "text": "needs",
+              "role": "action"
+            },
+            {
+              "text": "more",
+              "role": "neutral"
+            },
+            {
+              "text": "details.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis ái-tem nids mor dí-teils",
+          "meaning": "Este elemento necesita más detalles.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "details",
+              "gloss": "detalles",
+              "say": "details"
+            },
+            "distractors": {
+              "alto": {
+                "text": "people",
+                "gloss": "personas",
+                "say": "people"
+              },
+              "medio": {
+                "text": "designs",
+                "gloss": "diseños",
+                "say": "designs"
+              },
+              "ligero": {
+                "text": "deals",
+                "gloss": "acuerdos",
+                "say": "deals"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Details suena «dí-teils».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «dí-teils»."
+        },
+        {
+          "id": "product-owner-refinamiento-backlog-2",
+          "phrase": "Is this still a priority?",
+          "audio": "Is this still a priority?",
+          "tokens": [
+            {
+              "text": "Is",
+              "role": "neutral"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "still",
+              "role": "connector"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "priority?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "is dis stil a prai-ó-ri-ti",
+          "meaning": "¿Esto sigue siendo una prioridad?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para saber si aún importa"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para presentarte"
+              },
+              "medio": {
+                "text": "Para saber quién lo hace"
+              },
+              "ligero": {
+                "text": "Para saber si ya está listo"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Preguntas si todavía es así.",
+          "feedbackRetry": "Fíjate en still: preguntas si todavía es así."
+        },
+        {
+          "id": "product-owner-refinamiento-backlog-3",
+          "phrase": "Let's remove old items from the list.",
+          "audio": "Let's remove old items from the list.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "remove",
+              "role": "action"
+            },
+            {
+              "text": "old",
+              "role": "neutral"
+            },
+            {
+              "text": "items",
+              "role": "ux"
+            },
+            {
+              "text": "from",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "list.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "lets ri-múv óuld ái-tems from de list",
+          "meaning": "Quitemos elementos antiguos de la lista.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "remove",
+              "gloss": "quitar",
+              "say": "remove"
+            },
+            "distractors": {
+              "alto": {
+                "text": "add",
+                "gloss": "agregar",
+                "say": "add"
+              },
+              "medio": {
+                "text": "improve",
+                "gloss": "mejorar",
+                "say": "improve"
+              },
+              "ligero": {
+                "text": "review",
+                "gloss": "revisar",
+                "say": "review"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Remove suena «ri-múv».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ri-múv»."
+        }
+      ]
+    },
+    {
+      "id": "product-owner-sprint-planning",
+      "block": "influencia",
+      "title": "Sprint Planning",
+      "objective": "Elegir la meta y el trabajo del sprint.",
+      "soundFocus": "La c fuerte al inicio, como una k con aire",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-owner-sprint-planning-1",
+          "phrase": "Our sprint has one clear goal.",
+          "audio": "Our sprint has one clear goal.",
+          "tokens": [
+            {
+              "text": "Our",
+              "role": "neutral"
+            },
+            {
+              "text": "sprint",
+              "role": "ux"
+            },
+            {
+              "text": "has",
+              "role": "action"
+            },
+            {
+              "text": "one",
+              "role": "neutral"
+            },
+            {
+              "text": "clear",
+              "role": "neutral"
+            },
+            {
+              "text": "goal.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "áu-er sprint jas uán clir góul",
+          "meaning": "Nuestro sprint tiene una meta clara.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "sprint",
+              "gloss": "sprint",
+              "say": "sprint"
+            },
+            "distractors": {
+              "alto": {
+                "text": "team",
+                "gloss": "equipo",
+                "say": "team"
+              },
+              "medio": {
+                "text": "print",
+                "gloss": "imprimir",
+                "say": "print"
+              },
+              "ligero": {
+                "text": "spring",
+                "gloss": "primavera",
+                "say": "spring"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Sprint suena «sprint».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «sprint»."
+        },
+        {
+          "id": "product-owner-sprint-planning-2",
+          "phrase": "How much can we take on?",
+          "audio": "How much can we take on?",
+          "tokens": [
+            {
+              "text": "How",
+              "role": "neutral"
+            },
+            {
+              "text": "much",
+              "role": "neutral"
+            },
+            {
+              "text": "can",
+              "role": "neutral"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "take",
+              "role": "action"
+            },
+            {
+              "text": "on?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "jáu mach can uí téik on",
+          "meaning": "¿Cuánto trabajo podemos asumir?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para saber la capacidad del equipo"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para pedir un precio"
+              },
+              "medio": {
+                "text": "Para saber cuánto falta"
+              },
+              "ligero": {
+                "text": "Para repartir las tareas"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Preguntas por una cantidad de trabajo.",
+          "feedbackRetry": "Fíjate en how much: preguntas por una cantidad de trabajo."
+        },
+        {
+          "id": "product-owner-sprint-planning-3",
+          "phrase": "We commit to these five stories.",
+          "audio": "We commit to these five stories.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "commit",
+              "role": "action"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "these",
+              "role": "neutral"
+            },
+            {
+              "text": "five",
+              "role": "neutral"
+            },
+            {
+              "text": "stories.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí co-mít tu dis fáiv stó-ris",
+          "meaning": "Nos comprometemos con estas cinco historias.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "five",
+              "gloss": "cinco",
+              "say": "five"
+            },
+            "distractors": {
+              "alto": {
+                "text": "ten",
+                "gloss": "diez",
+                "say": "ten"
+              },
+              "medio": {
+                "text": "nine",
+                "gloss": "nueve",
+                "say": "nine"
+              },
+              "ligero": {
+                "text": "fine",
+                "gloss": "bien",
+                "say": "fine"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Five suena «fáiv».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «fáiv»."
+        }
+      ]
+    },
+    {
+      "id": "product-owner-sprint-review",
+      "block": "influencia",
+      "title": "Sprint Review",
+      "objective": "Mostrar lo construido y pedir opiniones.",
+      "soundFocus": "La i larga de ee y ea",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-owner-sprint-review-1",
+          "phrase": "Here's what we built this week.",
+          "audio": "Here's what we built this week.",
+          "tokens": [
+            {
+              "text": "Here's",
+              "role": "neutral"
+            },
+            {
+              "text": "what",
+              "role": "neutral"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "built",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "week.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "jirs uát uí bilt dis uík",
+          "meaning": "Esto es lo que construimos esta semana.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "built",
+              "gloss": "construimos",
+              "say": "built"
+            },
+            "distractors": {
+              "alto": {
+                "text": "lost",
+                "gloss": "perdimos",
+                "say": "lost"
+              },
+              "medio": {
+                "text": "bought",
+                "gloss": "compramos",
+                "say": "bought"
+              },
+              "ligero": {
+                "text": "filled",
+                "gloss": "llenamos",
+                "say": "filled"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Built suena «bilt».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «bilt»."
+        },
+        {
+          "id": "product-owner-sprint-review-2",
+          "phrase": "Please try it and share feedback.",
+          "audio": "Please try it and share feedback.",
+          "tokens": [
+            {
+              "text": "Please",
+              "role": "neutral"
+            },
+            {
+              "text": "try",
+              "role": "action"
+            },
+            {
+              "text": "it",
+              "role": "neutral"
+            },
+            {
+              "text": "and",
+              "role": "connector"
+            },
+            {
+              "text": "share",
+              "role": "action"
+            },
+            {
+              "text": "feedback.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "plis trái it and sher fíd-bak",
+          "meaning": "Pruébalo y comparte tu opinión, por favor.",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para pedir opiniones"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para cerrar el proyecto"
+              },
+              "medio": {
+                "text": "Para dar tu opinión"
+              },
+              "ligero": {
+                "text": "Para pedir que lo arreglen"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Pides que digan qué les parece.",
+          "feedbackRetry": "Fíjate en share feedback: pides que digan qué les parece."
+        },
+        {
+          "id": "product-owner-sprint-review-3",
+          "phrase": "This part isn't ready yet.",
+          "audio": "This part isn't ready yet.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "part",
+              "role": "ux"
+            },
+            {
+              "text": "isn't",
+              "role": "neutral"
+            },
+            {
+              "text": "ready",
+              "role": "neutral"
+            },
+            {
+              "text": "yet.",
+              "role": "connector"
+            }
+          ],
+          "phonetic": "dis part í-sent ré-di iét",
+          "meaning": "Esta parte todavía no está lista.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "ready",
+              "gloss": "lista",
+              "say": "ready"
+            },
+            "distractors": {
+              "alto": {
+                "text": "pretty",
+                "gloss": "bonita",
+                "say": "pretty"
+              },
+              "medio": {
+                "text": "heavy",
+                "gloss": "pesada",
+                "say": "heavy"
+              },
+              "ligero": {
+                "text": "steady",
+                "gloss": "estable",
+                "say": "steady"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Ready suena «ré-di».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ré-di»."
+        }
+      ]
+    },
+    {
+      "id": "product-owner-negociacion-alcance",
+      "block": "influencia",
+      "title": "Negociación de alcance",
+      "objective": "Proponer menos alcance sin cerrar la puerta.",
+      "soundFocus": "La s al inicio, sin decir «es»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-owner-negociacion-alcance-1",
+          "phrase": "If we add this, something leaves.",
+          "audio": "If we add this, something leaves.",
+          "tokens": [
+            {
+              "text": "If",
+              "role": "connector"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "add",
+              "role": "action"
+            },
+            {
+              "text": "this,",
+              "role": "neutral"
+            },
+            {
+              "text": "something",
+              "role": "neutral"
+            },
+            {
+              "text": "leaves.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "if uí ad dis sám-zing livs",
+          "meaning": "Si agregamos esto, algo sale.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "leaves",
+              "gloss": "sale",
+              "say": "leaves"
+            },
+            "distractors": {
+              "alto": {
+                "text": "stays",
+                "gloss": "se queda",
+                "say": "stays"
+              },
+              "medio": {
+                "text": "loves",
+                "gloss": "ama",
+                "say": "loves"
+              },
+              "ligero": {
+                "text": "lives",
+                "gloss": "vive",
+                "say": "lives"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Leaves suena «livs».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «livs»."
+        },
+        {
+          "id": "product-owner-negociacion-alcance-2",
+          "phrase": "Can we start with a smaller version?",
+          "audio": "Can we start with a smaller version?",
+          "tokens": [
+            {
+              "text": "Can",
+              "role": "connector"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "start",
+              "role": "action"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "smaller",
+              "role": "neutral"
+            },
+            {
+              "text": "version?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "can uí start uid a smó-ler vér-shon",
+          "meaning": "¿Podemos empezar con una versión más pequeña?",
+          "practice": "context",
+          "question": "¿Qué propones con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Hacer menos al principio"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Terminar la reunión"
+              },
+              "medio": {
+                "text": "Hacer todo de una vez"
+              },
+              "ligero": {
+                "text": "Dejarlo para otro año"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Propones algo más pequeño.",
+          "feedbackRetry": "Fíjate en smaller: propones algo más pequeño."
+        },
+        {
+          "id": "product-owner-negociacion-alcance-3",
+          "phrase": "The date is fixed, scope isn't.",
+          "audio": "The date is fixed, scope isn't.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "date",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "fixed,",
+              "role": "neutral"
+            },
+            {
+              "text": "scope",
+              "role": "ux"
+            },
+            {
+              "text": "isn't.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "de déit is fikst scoup í-sent",
+          "meaning": "La fecha es fija, el alcance no.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "fixed",
+              "gloss": "fija",
+              "say": "fixed"
+            },
+            "distractors": {
+              "alto": {
+                "text": "free",
+                "gloss": "libre",
+                "say": "free"
+              },
+              "medio": {
+                "text": "fast",
+                "gloss": "rápida",
+                "say": "fast"
+              },
+              "ligero": {
+                "text": "mixed",
+                "gloss": "mezclada",
+                "say": "mixed"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Fixed suena «fikst».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «fikst»."
+        }
+      ]
+    }
+  ]
+}

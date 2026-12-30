@@ -1,0 +1,1673 @@
+{
+  "version": 3,
+  "blocks": [
+    {
+      "id": "comun",
+      "title": "Fundamentos",
+      "shortTitle": "Fundamentos",
+      "summary": "La base para trabajar en inglés en cualquier rol."
+    }
+  ],
+  "modules": [
+    {
+      "id": "comun-presentacion-impacto",
+      "block": "comun",
+      "title": "Presentación e impacto",
+      "objective": "Presentarte y contar qué aportas.",
+      "soundFocus": "La i larga de ee y ea",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "comun-presentacion-impacto-1",
+          "phrase": "I lead projects from start to launch.",
+          "audio": "I lead projects from start to launch.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "lead",
+              "role": "action"
+            },
+            {
+              "text": "projects",
+              "role": "ux"
+            },
+            {
+              "text": "from",
+              "role": "connector"
+            },
+            {
+              "text": "start",
+              "role": "neutral"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "launch.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ái lid pró-yects from start tu lonch",
+          "meaning": "Lidero proyectos desde el inicio hasta el lanzamiento.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "lead",
+              "gloss": "liderar",
+              "say": "lead"
+            },
+            "distractors": {
+              "alto": {
+                "text": "manage",
+                "gloss": "gestionar",
+                "say": "manage"
+              },
+              "medio": {
+                "text": "read",
+                "gloss": "leer",
+                "say": "read"
+              },
+              "ligero": {
+                "text": "need",
+                "gloss": "necesitar",
+                "say": "need"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Lead suena «lid».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «lid»."
+        },
+        {
+          "id": "comun-presentacion-impacto-2",
+          "phrase": "My work helps teams decide faster.",
+          "audio": "My work helps teams decide faster.",
+          "tokens": [
+            {
+              "text": "My",
+              "role": "neutral"
+            },
+            {
+              "text": "work",
+              "role": "neutral"
+            },
+            {
+              "text": "helps",
+              "role": "action"
+            },
+            {
+              "text": "teams",
+              "role": "ux"
+            },
+            {
+              "text": "decide",
+              "role": "action"
+            },
+            {
+              "text": "faster.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "mái uérk jelps tims di-sáid fás-ter",
+          "meaning": "Mi trabajo ayuda a los equipos a decidir más rápido.",
+          "practice": "context",
+          "question": "¿Qué cuentas de ti con esta frase?",
+          "options": {
+            "correct": {
+              "text": "El efecto de tu trabajo en otros"
+            },
+            "distractors": {
+              "alto": {
+                "text": "En qué ciudad vives"
+              },
+              "medio": {
+                "text": "Cuántos años llevas trabajando"
+              },
+              "ligero": {
+                "text": "Qué tareas haces cada día"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Hablas de lo que tu trabajo mejora.",
+          "feedbackRetry": "Fíjate en helps: hablas de lo que tu trabajo mejora."
+        },
+        {
+          "id": "comun-presentacion-impacto-3",
+          "phrase": "We cut costs by ten percent.",
+          "audio": "We cut costs by ten percent.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "cut",
+              "role": "action"
+            },
+            {
+              "text": "costs",
+              "role": "ux"
+            },
+            {
+              "text": "by",
+              "role": "connector"
+            },
+            {
+              "text": "ten",
+              "role": "neutral"
+            },
+            {
+              "text": "percent.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uí cat costs bai ten per-sént",
+          "meaning": "Redujimos los costos un diez por ciento.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "costs",
+              "gloss": "costos",
+              "say": "costs"
+            },
+            "distractors": {
+              "alto": {
+                "text": "hours",
+                "gloss": "horas",
+                "say": "hours"
+              },
+              "medio": {
+                "text": "tests",
+                "gloss": "pruebas",
+                "say": "tests"
+              },
+              "ligero": {
+                "text": "coasts",
+                "gloss": "costas",
+                "say": "coasts"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Costs suena «costs».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «costs»."
+        }
+      ]
+    },
+    {
+      "id": "comun-daily-standup",
+      "block": "comun",
+      "title": "Daily / Stand-up",
+      "objective": "Contar qué hiciste, qué harás y qué necesitas.",
+      "soundFocus": "La r suave, sin vibrar",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "comun-daily-standup-1",
+          "phrase": "Yesterday I finished the payment flow.",
+          "audio": "Yesterday I finished the payment flow.",
+          "tokens": [
+            {
+              "text": "Yesterday",
+              "role": "neutral"
+            },
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "finished",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "payment",
+              "role": "ux"
+            },
+            {
+              "text": "flow.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "iés-ter-dei ái fí-nisht de péi-ment flóu",
+          "meaning": "Ayer terminé el flujo de pago.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "finished",
+              "gloss": "terminé",
+              "say": "finished"
+            },
+            "distractors": {
+              "alto": {
+                "text": "started",
+                "gloss": "empecé",
+                "say": "started"
+              },
+              "medio": {
+                "text": "fixed",
+                "gloss": "arreglé",
+                "say": "fixed"
+              },
+              "ligero": {
+                "text": "furnished",
+                "gloss": "amueblé",
+                "say": "furnished"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Finished suena «fí-nisht».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «fí-nisht»."
+        },
+        {
+          "id": "comun-daily-standup-2",
+          "phrase": "Today I will review two tickets.",
+          "audio": "Today I will review two tickets.",
+          "tokens": [
+            {
+              "text": "Today",
+              "role": "neutral"
+            },
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "will",
+              "role": "neutral"
+            },
+            {
+              "text": "review",
+              "role": "action"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "tickets.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "tu-déi ái uíl ri-viú tu tí-kets",
+          "meaning": "Hoy voy a revisar dos tickets.",
+          "practice": "context",
+          "question": "¿Cuándo usarías esta frase?",
+          "options": {
+            "correct": {
+              "text": "Al contar tu plan del día"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Al despedirte de una reunión"
+              },
+              "medio": {
+                "text": "Al contar lo que hiciste ayer"
+              },
+              "ligero": {
+                "text": "Al avisar de un bloqueo"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Hablas de lo que harás hoy.",
+          "feedbackRetry": "Fíjate en Today I will: hablas de lo que harás hoy."
+        },
+        {
+          "id": "comun-daily-standup-3",
+          "phrase": "I need help with one task.",
+          "audio": "I need help with one task.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "need",
+              "role": "action"
+            },
+            {
+              "text": "help",
+              "role": "neutral"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "one",
+              "role": "neutral"
+            },
+            {
+              "text": "task.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ái nid jelp uid uán task",
+          "meaning": "Necesito ayuda con una tarea.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "help",
+              "gloss": "ayuda",
+              "say": "help"
+            },
+            "distractors": {
+              "alto": {
+                "text": "time",
+                "gloss": "tiempo",
+                "say": "time"
+              },
+              "medio": {
+                "text": "hope",
+                "gloss": "esperanza",
+                "say": "hope"
+              },
+              "ligero": {
+                "text": "health",
+                "gloss": "salud",
+                "say": "health"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Help suena «jelp».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «jelp»."
+        }
+      ]
+    },
+    {
+      "id": "comun-feedback-acuerdos",
+      "block": "comun",
+      "title": "Feedback y acuerdos",
+      "objective": "Dar tu opinión y llegar a un acuerdo.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "comun-feedback-acuerdos-1",
+          "phrase": "I like this idea because it's simple.",
+          "audio": "I like this idea because it's simple.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "like",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "idea",
+              "role": "ux"
+            },
+            {
+              "text": "because",
+              "role": "connector"
+            },
+            {
+              "text": "it's",
+              "role": "neutral"
+            },
+            {
+              "text": "simple.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "ái láik dis ai-día bi-cós its sím-pol",
+          "meaning": "Me gusta esta idea porque es simple.",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para decir qué te gusta y por qué"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para pedir vacaciones"
+              },
+              "medio": {
+                "text": "Para rechazar una idea"
+              },
+              "ligero": {
+                "text": "Para pedir que repitan la idea"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Das una razón de lo que te gusta.",
+          "feedbackRetry": "Fíjate en because: das una razón de lo que te gusta."
+        },
+        {
+          "id": "comun-feedback-acuerdos-2",
+          "phrase": "Can we try another option first?",
+          "audio": "Can we try another option first?",
+          "tokens": [
+            {
+              "text": "Can",
+              "role": "connector"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "try",
+              "role": "action"
+            },
+            {
+              "text": "another",
+              "role": "neutral"
+            },
+            {
+              "text": "option",
+              "role": "ux"
+            },
+            {
+              "text": "first?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "can uí trái a-nó-der óp-shon ferst",
+          "meaning": "¿Podemos probar otra opción primero?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "try",
+              "gloss": "probar",
+              "say": "try"
+            },
+            "distractors": {
+              "alto": {
+                "text": "stop",
+                "gloss": "parar",
+                "say": "stop"
+              },
+              "medio": {
+                "text": "buy",
+                "gloss": "comprar",
+                "say": "buy"
+              },
+              "ligero": {
+                "text": "dry",
+                "gloss": "secar",
+                "say": "dry"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Try suena «trái».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «trái»."
+        },
+        {
+          "id": "comun-feedback-acuerdos-3",
+          "phrase": "So we agree on the next step.",
+          "audio": "So we agree on the next step.",
+          "tokens": [
+            {
+              "text": "So",
+              "role": "connector"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "agree",
+              "role": "action"
+            },
+            {
+              "text": "on",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "next",
+              "role": "neutral"
+            },
+            {
+              "text": "step.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "sóu uí a-grí on de nekst step",
+          "meaning": "Entonces, estamos de acuerdo en el siguiente paso.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "agree",
+              "gloss": "estar de acuerdo",
+              "say": "agree"
+            },
+            "distractors": {
+              "alto": {
+                "text": "wait",
+                "gloss": "esperar",
+                "say": "wait"
+              },
+              "medio": {
+                "text": "argue",
+                "gloss": "discutir",
+                "say": "argue"
+              },
+              "ligero": {
+                "text": "degree",
+                "gloss": "grado",
+                "say": "degree"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Agree suena «a-grí».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «a-grí»."
+        }
+      ]
+    },
+    {
+      "id": "comun-priorizacion-tradeoffs",
+      "block": "comun",
+      "title": "Priorización y trade-offs",
+      "objective": "Defender qué va primero y qué puede esperar.",
+      "soundFocus": "Vocales largas y pares de contraste (more / less)",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "comun-priorizacion-tradeoffs-1",
+          "phrase": "We chose speed over more features.",
+          "audio": "We chose speed over more features.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "chose",
+              "role": "action"
+            },
+            {
+              "text": "speed",
+              "role": "neutral"
+            },
+            {
+              "text": "over",
+              "role": "connector"
+            },
+            {
+              "text": "more",
+              "role": "neutral"
+            },
+            {
+              "text": "features.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí chous spid óu-ver mor fí-chers",
+          "meaning": "Elegimos la rapidez en lugar de más funciones.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste antes de features?",
+          "options": {
+            "correct": {
+              "text": "more",
+              "gloss": "más",
+              "say": "more"
+            },
+            "distractors": {
+              "alto": {
+                "text": "new",
+                "gloss": "nuevas",
+                "say": "new"
+              },
+              "medio": {
+                "text": "less",
+                "gloss": "menos",
+                "say": "less"
+              },
+              "ligero": {
+                "text": "core",
+                "gloss": "centrales",
+                "say": "core"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Bien. More suena «mor»: elegiste no sumar más funciones.",
+          "feedbackRetry": "Vuelve a escuchar: suena «mor», que significa más."
+        },
+        {
+          "id": "comun-priorizacion-tradeoffs-2",
+          "phrase": "Let's move this to the roadmap.",
+          "audio": "Let's move this to the roadmap.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "move",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "roadmap.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "lets muv dis tu de róud-map",
+          "meaning": "Pasemos esto al roadmap, para más adelante.",
+          "practice": "context",
+          "question": "¿Qué le estás diciendo al stakeholder?",
+          "options": {
+            "correct": {
+              "text": "Que algo no es prioridad ahora"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que la reunión se canceló"
+              },
+              "medio": {
+                "text": "Que algo ya está terminado"
+              },
+              "ligero": {
+                "text": "Que algo se hará esta semana"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Lo guardas para después sin decir que no.",
+          "feedbackRetry": "Piensa en roadmap: es el plan de lo que viene más adelante."
+        },
+        {
+          "id": "comun-priorizacion-tradeoffs-3",
+          "phrase": "Less scope means a faster release.",
+          "audio": "Less scope means a faster release.",
+          "tokens": [
+            {
+              "text": "Less",
+              "role": "neutral"
+            },
+            {
+              "text": "scope",
+              "role": "ux"
+            },
+            {
+              "text": "means",
+              "role": "action"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "faster",
+              "role": "neutral"
+            },
+            {
+              "text": "release.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "les scoup mins a fás-ter ri-lís",
+          "meaning": "Menos alcance significa un lanzamiento más rápido.",
+          "practice": "listen",
+          "question": "Escucha release. ¿Cómo suena la ea?",
+          "options": {
+            "correct": {
+              "text": "Una i larga: «ri-lís»"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Una o: «ri-lós»"
+              },
+              "medio": {
+                "text": "Dos vocales separadas: «re-le-ás»"
+              },
+              "ligero": {
+                "text": "Una e abierta: «ri-lés»"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. La ea suena como una i larga, igual que en means.",
+          "feedbackRetry": "Escucha otra vez: la ea se une en un solo sonido, «i» larga."
+        }
+      ]
+    },
+    {
+      "id": "comun-bloqueos-riesgos-fechas",
+      "block": "comun",
+      "title": "Bloqueos, riesgos y fechas",
+      "objective": "Avisar a tiempo de un problema o de una fecha.",
+      "soundFocus": "La r suave, sin vibrar",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "comun-bloqueos-riesgos-fechas-1",
+          "phrase": "I'm blocked by a missing approval.",
+          "audio": "I'm blocked by a missing approval.",
+          "tokens": [
+            {
+              "text": "I'm",
+              "role": "neutral"
+            },
+            {
+              "text": "blocked",
+              "role": "action"
+            },
+            {
+              "text": "by",
+              "role": "connector"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "missing",
+              "role": "neutral"
+            },
+            {
+              "text": "approval.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "áim blokt bai a mí-sing a-prú-val",
+          "meaning": "No puedo avanzar: falta una aprobación.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "blocked",
+              "gloss": "sin poder avanzar",
+              "say": "blocked"
+            },
+            "distractors": {
+              "alto": {
+                "text": "ready",
+                "gloss": "listo",
+                "say": "ready"
+              },
+              "medio": {
+                "text": "booked",
+                "gloss": "reservado",
+                "say": "booked"
+              },
+              "ligero": {
+                "text": "locked",
+                "gloss": "cerrado con llave",
+                "say": "locked"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Blocked suena «blokt».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «blokt»."
+        },
+        {
+          "id": "comun-bloqueos-riesgos-fechas-2",
+          "phrase": "There's a risk with this date.",
+          "audio": "There's a risk with this date.",
+          "tokens": [
+            {
+              "text": "There's",
+              "role": "neutral"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "risk",
+              "role": "ux"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "date.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ders a risk uid dis déit",
+          "meaning": "Hay un riesgo con esta fecha.",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para avisar de un posible problema"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para presentarte"
+              },
+              "medio": {
+                "text": "Para celebrar un lanzamiento"
+              },
+              "ligero": {
+                "text": "Para confirmar que todo va a tiempo"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Avisas antes de que pase algo.",
+          "feedbackRetry": "Fíjate en risk: avisas antes de que pase algo."
+        },
+        {
+          "id": "comun-bloqueos-riesgos-fechas-3",
+          "phrase": "We can deliver this by Friday.",
+          "audio": "We can deliver this by Friday.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "can",
+              "role": "neutral"
+            },
+            {
+              "text": "deliver",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "by",
+              "role": "connector"
+            },
+            {
+              "text": "Friday.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uí can di-lí-ver dis bai frái-dei",
+          "meaning": "Podemos entregar esto el viernes, a más tardar.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "Friday",
+              "gloss": "viernes",
+              "say": "Friday"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Monday",
+                "gloss": "lunes",
+                "say": "Monday"
+              },
+              "medio": {
+                "text": "Sunday",
+                "gloss": "domingo",
+                "say": "Sunday"
+              },
+              "ligero": {
+                "text": "Thursday",
+                "gloss": "jueves",
+                "say": "Thursday"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Friday suena «frái-dei».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «frái-dei»."
+        }
+      ]
+    },
+    {
+      "id": "comun-trabajo-asincronico",
+      "block": "comun",
+      "title": "Trabajo asincrónico",
+      "objective": "Escribir mensajes claros en Slack, Teams o correo.",
+      "soundFocus": "La c fuerte al inicio, como una k con aire",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "comun-trabajo-asincronico-1",
+          "phrase": "I left a comment in the document.",
+          "audio": "I left a comment in the document.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "left",
+              "role": "action"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "comment",
+              "role": "ux"
+            },
+            {
+              "text": "in",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "document.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ái left a có-ment in de dó-kiu-ment",
+          "meaning": "Dejé un comentario en el documento.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "comment",
+              "gloss": "comentario",
+              "say": "comment"
+            },
+            "distractors": {
+              "alto": {
+                "text": "picture",
+                "gloss": "imagen",
+                "say": "picture"
+              },
+              "medio": {
+                "text": "contact",
+                "gloss": "contacto",
+                "say": "contact"
+              },
+              "ligero": {
+                "text": "command",
+                "gloss": "orden",
+                "say": "command"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Comment suena «có-ment».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «có-ment»."
+        },
+        {
+          "id": "comun-trabajo-asincronico-2",
+          "phrase": "When you have time, please reply.",
+          "audio": "When you have time, please reply.",
+          "tokens": [
+            {
+              "text": "When",
+              "role": "connector"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "have",
+              "role": "neutral"
+            },
+            {
+              "text": "time,",
+              "role": "neutral"
+            },
+            {
+              "text": "please",
+              "role": "neutral"
+            },
+            {
+              "text": "reply.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "uén iu jav táim plis ri-plái",
+          "meaning": "Cuando tengas tiempo, responde, por favor.",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para pedir respuesta sin urgencia"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para presentarte"
+              },
+              "medio": {
+                "text": "Para cancelar una tarea"
+              },
+              "ligero": {
+                "text": "Para pedir respuesta ahora mismo"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Pides respuesta, pero sin prisa.",
+          "feedbackRetry": "Fíjate en When you have time: pides respuesta, pero sin prisa."
+        },
+        {
+          "id": "comun-trabajo-asincronico-3",
+          "phrase": "I'll send a summary after the call.",
+          "audio": "I'll send a summary after the call.",
+          "tokens": [
+            {
+              "text": "I'll",
+              "role": "neutral"
+            },
+            {
+              "text": "send",
+              "role": "action"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "summary",
+              "role": "ux"
+            },
+            {
+              "text": "after",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "call.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "áil send a sá-ma-ri áf-ter de col",
+          "meaning": "Enviaré un resumen después de la llamada.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "send",
+              "gloss": "enviar",
+              "say": "send"
+            },
+            "distractors": {
+              "alto": {
+                "text": "write",
+                "gloss": "escribir",
+                "say": "write"
+              },
+              "medio": {
+                "text": "save",
+                "gloss": "guardar",
+                "say": "save"
+              },
+              "ligero": {
+                "text": "spend",
+                "gloss": "gastar",
+                "say": "spend"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Send suena «send».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «send»."
+        }
+      ]
+    },
+    {
+      "id": "comun-presentar-propuesta",
+      "block": "comun",
+      "title": "Presentar una propuesta",
+      "objective": "Explicar una meta y defender tu recomendación.",
+      "soundFocus": "La sílaba fuerte en palabras largas",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "comun-presentar-propuesta-1",
+          "phrase": "Our goal is to increase retention.",
+          "audio": "Our goal is to increase retention.",
+          "tokens": [
+            {
+              "text": "Our",
+              "role": "neutral"
+            },
+            {
+              "text": "goal",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "increase",
+              "role": "action"
+            },
+            {
+              "text": "retention.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "áu-er góul is tu in-crís ri-tén-shon",
+          "meaning": "Nuestra meta es aumentar la retención.",
+          "practice": "listen",
+          "question": "Escucha retention. ¿Qué parte suena más fuerte?",
+          "options": {
+            "correct": {
+              "text": "«tén», la del medio"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Ninguna, todas suenan igual"
+              },
+              "medio": {
+                "text": "«shon», la última"
+              },
+              "ligero": {
+                "text": "«ri», la primera"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Perfecto. La fuerza va en «tén».",
+          "feedbackRetry": "Escucha dónde sube la voz: «ri-tén-shon»."
+        },
+        {
+          "id": "comun-presentar-propuesta-2",
+          "phrase": "The data supports this decision.",
+          "audio": "The data supports this decision.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "data",
+              "role": "ux"
+            },
+            {
+              "text": "supports",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "decision.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de déi-ta su-pórts dis di-sí-shon",
+          "meaning": "Los datos respaldan esta decisión.",
+          "practice": "context",
+          "question": "¿Cuándo usarías esta frase?",
+          "options": {
+            "correct": {
+              "text": "Al defender una propuesta con evidencia"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Al saludar al equipo"
+              },
+              "medio": {
+                "text": "Al pedir más investigación"
+              },
+              "ligero": {
+                "text": "Al reconocer que faltan datos"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Muestras que tu decisión tiene respaldo.",
+          "feedbackRetry": "Fíjate en data supports: los datos respaldan lo que propones."
+        },
+        {
+          "id": "comun-presentar-propuesta-3",
+          "phrase": "I recommend we launch in phases.",
+          "audio": "I recommend we launch in phases.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "recommend",
+              "role": "action"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "launch",
+              "role": "action"
+            },
+            {
+              "text": "in",
+              "role": "connector"
+            },
+            {
+              "text": "phases.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ái re-co-ménd uí lonch in féi-ses",
+          "meaning": "Recomiendo que lancemos por fases.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué oíste al final?",
+          "options": {
+            "correct": {
+              "text": "in phases",
+              "gloss": "por fases",
+              "say": "in phases"
+            },
+            "distractors": {
+              "alto": {
+                "text": "next year",
+                "gloss": "el próximo año",
+                "say": "next year"
+              },
+              "medio": {
+                "text": "in March",
+                "gloss": "en marzo",
+                "say": "in March"
+              },
+              "ligero": {
+                "text": "in places",
+                "gloss": "en lugares",
+                "say": "in places"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. In phases significa por etapas.",
+          "feedbackRetry": "Escucha el final otra vez: suena «in féi-ses»."
+        }
+      ]
+    },
+    {
+      "id": "comun-cierre-preguntas",
+      "block": "comun",
+      "title": "Cierre y preguntas al equipo",
+      "objective": "Cerrar una reunión con pasos claros.",
+      "soundFocus": "La th, con la lengua entre los dientes",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 0.75,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "comun-cierre-preguntas-1",
+          "phrase": "Any questions before we finish today?",
+          "audio": "Any questions before we finish today?",
+          "tokens": [
+            {
+              "text": "Any",
+              "role": "neutral"
+            },
+            {
+              "text": "questions",
+              "role": "ux"
+            },
+            {
+              "text": "before",
+              "role": "connector"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "finish",
+              "role": "action"
+            },
+            {
+              "text": "today?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "é-ni cués-chons bi-fór uí fí-nish tu-déi",
+          "meaning": "¿Alguna pregunta antes de terminar hoy?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "questions",
+              "gloss": "preguntas",
+              "say": "questions"
+            },
+            "distractors": {
+              "alto": {
+                "text": "answers",
+                "gloss": "respuestas",
+                "say": "answers"
+              },
+              "medio": {
+                "text": "sessions",
+                "gloss": "sesiones",
+                "say": "sessions"
+              },
+              "ligero": {
+                "text": "suggestions",
+                "gloss": "sugerencias",
+                "say": "suggestions"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Questions suena «cués-chons».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «cués-chons»."
+        },
+        {
+          "id": "comun-cierre-preguntas-2",
+          "phrase": "Who owns the next step?",
+          "audio": "Who owns the next step?",
+          "tokens": [
+            {
+              "text": "Who",
+              "role": "neutral"
+            },
+            {
+              "text": "owns",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "next",
+              "role": "neutral"
+            },
+            {
+              "text": "step?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ju óuns de nekst step",
+          "meaning": "¿Quién se encarga del siguiente paso?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para saber quién se hace cargo"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para saludar"
+              },
+              "medio": {
+                "text": "Para saber cuándo es la reunión"
+              },
+              "ligero": {
+                "text": "Para saber cuánto falta"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Preguntas quién es responsable.",
+          "feedbackRetry": "Fíjate en owns: preguntas quién es responsable."
+        },
+        {
+          "id": "comun-cierre-preguntas-3",
+          "phrase": "Thanks, everyone. Let's talk on Thursday.",
+          "audio": "Thanks, everyone. Let's talk on Thursday.",
+          "tokens": [
+            {
+              "text": "Thanks,",
+              "role": "neutral"
+            },
+            {
+              "text": "everyone.",
+              "role": "neutral"
+            },
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "talk",
+              "role": "action"
+            },
+            {
+              "text": "on",
+              "role": "connector"
+            },
+            {
+              "text": "Thursday.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "zanks é-vri-uan lets tok on zérs-dei",
+          "meaning": "Gracias a todos. Hablemos el jueves.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "Thursday",
+              "gloss": "jueves",
+              "say": "Thursday"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Monday",
+                "gloss": "lunes",
+                "say": "Monday"
+              },
+              "medio": {
+                "text": "Friday",
+                "gloss": "viernes",
+                "say": "Friday"
+              },
+              "ligero": {
+                "text": "Tuesday",
+                "gloss": "martes",
+                "say": "Tuesday"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Thursday suena «zérs-dei».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «zérs-dei»."
+        }
+      ]
+    }
+  ]
+}

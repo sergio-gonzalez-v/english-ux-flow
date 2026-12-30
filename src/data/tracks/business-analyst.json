@@ -1,0 +1,1256 @@
+{
+  "version": 3,
+  "profile": "business-analyst",
+  "blocks": [
+    {
+      "id": "dia-a-dia",
+      "title": "Día a día del rol",
+      "shortTitle": "Día a día",
+      "summary": "Entiende procesos, reglas y excepciones."
+    },
+    {
+      "id": "influencia",
+      "title": "Influencia y entrevistas",
+      "shortTitle": "Influencia",
+      "summary": "Explica brechas, coordina y documenta."
+    }
+  ],
+  "modules": [
+    {
+      "id": "business-analyst-levantamiento-procesos",
+      "block": "dia-a-dia",
+      "title": "Levantamiento de procesos",
+      "objective": "Entender cómo se trabaja hoy.",
+      "soundFocus": "La s del final, siempre clara",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "business-analyst-levantamiento-procesos-1",
+          "phrase": "Show me how you work today.",
+          "audio": "Show me how you work today.",
+          "tokens": [
+            {
+              "text": "Show",
+              "role": "action"
+            },
+            {
+              "text": "me",
+              "role": "neutral"
+            },
+            {
+              "text": "how",
+              "role": "neutral"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "work",
+              "role": "action"
+            },
+            {
+              "text": "today.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "shóu mi jáu iu uérk tu-déi",
+          "meaning": "Muéstrame cómo trabajas hoy.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "show",
+              "gloss": "muéstrame",
+              "say": "show"
+            },
+            "distractors": {
+              "alto": {
+                "text": "ask",
+                "gloss": "pregúntame",
+                "say": "ask"
+              },
+              "medio": {
+                "text": "slow",
+                "gloss": "lento",
+                "say": "slow"
+              },
+              "ligero": {
+                "text": "snow",
+                "gloss": "nieve",
+                "say": "snow"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Show suena «shóu».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «shóu»."
+        },
+        {
+          "id": "business-analyst-levantamiento-procesos-2",
+          "phrase": "Who approves this request after you?",
+          "audio": "Who approves this request after you?",
+          "tokens": [
+            {
+              "text": "Who",
+              "role": "neutral"
+            },
+            {
+              "text": "approves",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "request",
+              "role": "ux"
+            },
+            {
+              "text": "after",
+              "role": "connector"
+            },
+            {
+              "text": "you?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "ju a-prúvs dis ri-cuést áf-ter iu",
+          "meaning": "¿Quién aprueba esta solicitud después de ti?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para saber quién sigue en el proceso"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para saber qué hora es"
+              },
+              "medio": {
+                "text": "Para saber quién hizo la solicitud"
+              },
+              "ligero": {
+                "text": "Para saber cuánto tarda"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Preguntas por la persona que sigue.",
+          "feedbackRetry": "Fíjate en after you: preguntas por la persona que sigue."
+        },
+        {
+          "id": "business-analyst-levantamiento-procesos-3",
+          "phrase": "This process has seven manual steps.",
+          "audio": "This process has seven manual steps.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "process",
+              "role": "ux"
+            },
+            {
+              "text": "has",
+              "role": "action"
+            },
+            {
+              "text": "seven",
+              "role": "neutral"
+            },
+            {
+              "text": "manual",
+              "role": "neutral"
+            },
+            {
+              "text": "steps.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis pró-ses jas sé-ven má-niu-al steps",
+          "meaning": "Este proceso tiene siete pasos manuales.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "seven",
+              "gloss": "siete",
+              "say": "seven"
+            },
+            "distractors": {
+              "alto": {
+                "text": "two",
+                "gloss": "dos",
+                "say": "two"
+              },
+              "medio": {
+                "text": "eleven",
+                "gloss": "once",
+                "say": "eleven"
+              },
+              "ligero": {
+                "text": "several",
+                "gloss": "varios",
+                "say": "several"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Seven suena «sé-ven».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «sé-ven»."
+        }
+      ]
+    },
+    {
+      "id": "business-analyst-reglas-negocio",
+      "block": "dia-a-dia",
+      "title": "Reglas de negocio",
+      "objective": "Aclarar límites y condiciones.",
+      "soundFocus": "La c fuerte al inicio, como una k con aire",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "business-analyst-reglas-negocio-1",
+          "phrase": "This rule applies to all orders.",
+          "audio": "This rule applies to all orders.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "rule",
+              "role": "ux"
+            },
+            {
+              "text": "applies",
+              "role": "action"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "all",
+              "role": "neutral"
+            },
+            {
+              "text": "orders.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis rul a-pláis tu ol ór-ders",
+          "meaning": "Esta regla se aplica a todos los pedidos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "rule",
+              "gloss": "regla",
+              "say": "rule"
+            },
+            "distractors": {
+              "alto": {
+                "text": "price",
+                "gloss": "precio",
+                "say": "price"
+              },
+              "medio": {
+                "text": "room",
+                "gloss": "sala",
+                "say": "room"
+              },
+              "ligero": {
+                "text": "role",
+                "gloss": "rol",
+                "say": "role"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Rule suena «rul».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «rul»."
+        },
+        {
+          "id": "business-analyst-reglas-negocio-2",
+          "phrase": "What happens if the client cancels?",
+          "audio": "What happens if the client cancels?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "happens",
+              "role": "action"
+            },
+            {
+              "text": "if",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "client",
+              "role": "ux"
+            },
+            {
+              "text": "cancels?",
+              "role": "action"
+            }
+          ],
+          "phonetic": "uát já-pens if de clái-ent cán-sels",
+          "meaning": "¿Qué pasa si el cliente cancela?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para conocer la regla de ese caso"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para cancelar un pedido"
+              },
+              "medio": {
+                "text": "Para saber quién es el cliente"
+              },
+              "ligero": {
+                "text": "Para evitar que cancele"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Preguntas por un caso posible.",
+          "feedbackRetry": "Fíjate en what happens if: preguntas por un caso posible."
+        },
+        {
+          "id": "business-analyst-reglas-negocio-3",
+          "phrase": "The limit is fifty per customer.",
+          "audio": "The limit is fifty per customer.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "limit",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "fifty",
+              "role": "neutral"
+            },
+            {
+              "text": "per",
+              "role": "connector"
+            },
+            {
+              "text": "customer.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de lí-mit is fíf-ti per cás-to-mer",
+          "meaning": "El límite es cincuenta por cliente.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "fifty",
+              "gloss": "cincuenta",
+              "say": "fifty"
+            },
+            "distractors": {
+              "alto": {
+                "text": "ten",
+                "gloss": "diez",
+                "say": "ten"
+              },
+              "medio": {
+                "text": "sixty",
+                "gloss": "sesenta",
+                "say": "sixty"
+              },
+              "ligero": {
+                "text": "fifteen",
+                "gloss": "quince",
+                "say": "fifteen"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Fifty suena «fíf-ti».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «fíf-ti»."
+        }
+      ]
+    },
+    {
+      "id": "business-analyst-casos-uso-excepciones",
+      "block": "dia-a-dia",
+      "title": "Casos de uso y excepciones",
+      "objective": "Encontrar los casos que se salen de lo normal.",
+      "soundFocus": "Terminación -tion / -sion, que suena «shon»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "business-analyst-casos-uso-excepciones-1",
+          "phrase": "This is the only exception.",
+          "audio": "This is the only exception.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "only",
+              "role": "neutral"
+            },
+            {
+              "text": "exception.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis is de óun-li ek-sép-shon",
+          "meaning": "Esta es la única excepción.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "only",
+              "gloss": "única",
+              "say": "only"
+            },
+            "distractors": {
+              "alto": {
+                "text": "first",
+                "gloss": "primera",
+                "say": "first"
+              },
+              "medio": {
+                "text": "early",
+                "gloss": "temprana",
+                "say": "early"
+              },
+              "ligero": {
+                "text": "lonely",
+                "gloss": "solitaria",
+                "say": "lonely"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Only suena «óun-li».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «óun-li»."
+        },
+        {
+          "id": "business-analyst-casos-uso-excepciones-2",
+          "phrase": "What if the information is missing?",
+          "audio": "What if the information is missing?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "if",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "information",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "missing?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uát if de in-for-méi-shon is mí-sing",
+          "meaning": "¿Y si falta la información?",
+          "practice": "context",
+          "question": "¿Qué quieres revisar?",
+          "options": {
+            "correct": {
+              "text": "Un caso especial"
+            },
+            "distractors": {
+              "alto": {
+                "text": "La hora de la reunión"
+              },
+              "medio": {
+                "text": "El caso normal"
+              },
+              "ligero": {
+                "text": "Quién ingresa los datos"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Imaginas un caso distinto.",
+          "feedbackRetry": "Fíjate en what if: imaginas un caso distinto."
+        },
+        {
+          "id": "business-analyst-casos-uso-excepciones-3",
+          "phrase": "The system sends an alert instead.",
+          "audio": "The system sends an alert instead.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "system",
+              "role": "ux"
+            },
+            {
+              "text": "sends",
+              "role": "action"
+            },
+            {
+              "text": "an",
+              "role": "neutral"
+            },
+            {
+              "text": "alert",
+              "role": "ux"
+            },
+            {
+              "text": "instead.",
+              "role": "connector"
+            }
+          ],
+          "phonetic": "de sís-tem sends an a-lért ins-téd",
+          "meaning": "En su lugar, el sistema envía una alerta.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "alert",
+              "gloss": "alerta",
+              "say": "alert"
+            },
+            "distractors": {
+              "alto": {
+                "text": "invoice",
+                "gloss": "factura",
+                "say": "invoice"
+              },
+              "medio": {
+                "text": "answer",
+                "gloss": "respuesta",
+                "say": "answer"
+              },
+              "ligero": {
+                "text": "alarm",
+                "gloss": "alarma",
+                "say": "alarm"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Alert suena «a-lért».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «a-lért»."
+        }
+      ]
+    },
+    {
+      "id": "business-analyst-analisis-brechas",
+      "block": "influencia",
+      "title": "Análisis de brechas",
+      "objective": "Comparar cómo es hoy y cómo debería ser.",
+      "soundFocus": "La th, con la lengua entre los dientes",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 0.75,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "business-analyst-analisis-brechas-1",
+          "phrase": "There's a gap between both systems.",
+          "audio": "There's a gap between both systems.",
+          "tokens": [
+            {
+              "text": "There's",
+              "role": "neutral"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "gap",
+              "role": "ux"
+            },
+            {
+              "text": "between",
+              "role": "connector"
+            },
+            {
+              "text": "both",
+              "role": "neutral"
+            },
+            {
+              "text": "systems.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ders a gap bi-tuín bóuz sís-tems",
+          "meaning": "Hay una brecha entre los dos sistemas.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "gap",
+              "gloss": "brecha",
+              "say": "gap"
+            },
+            "distractors": {
+              "alto": {
+                "text": "line",
+                "gloss": "línea",
+                "say": "line"
+              },
+              "medio": {
+                "text": "map",
+                "gloss": "mapa",
+                "say": "map"
+              },
+              "ligero": {
+                "text": "cap",
+                "gloss": "tope",
+                "say": "cap"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Gap suena «gap».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «gap»."
+        },
+        {
+          "id": "business-analyst-analisis-brechas-2",
+          "phrase": "Today it's manual. Tomorrow, it's automatic.",
+          "audio": "Today it's manual. Tomorrow, it's automatic.",
+          "tokens": [
+            {
+              "text": "Today",
+              "role": "neutral"
+            },
+            {
+              "text": "it's",
+              "role": "neutral"
+            },
+            {
+              "text": "manual.",
+              "role": "neutral"
+            },
+            {
+              "text": "Tomorrow,",
+              "role": "neutral"
+            },
+            {
+              "text": "it's",
+              "role": "neutral"
+            },
+            {
+              "text": "automatic.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "tu-déi its má-niu-al tu-mó-rou its o-to-má-tik",
+          "meaning": "Hoy es manual. Mañana será automático.",
+          "practice": "context",
+          "question": "¿Qué comparas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Cómo es ahora y cómo será"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Dos personas"
+              },
+              "medio": {
+                "text": "Dos precios"
+              },
+              "ligero": {
+                "text": "Dos sistemas actuales"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Comparas el presente con el futuro.",
+          "feedbackRetry": "Fíjate en today y tomorrow: comparas el presente con el futuro."
+        },
+        {
+          "id": "business-analyst-analisis-brechas-3",
+          "phrase": "We lose time between these steps.",
+          "audio": "We lose time between these steps.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "lose",
+              "role": "action"
+            },
+            {
+              "text": "time",
+              "role": "ux"
+            },
+            {
+              "text": "between",
+              "role": "connector"
+            },
+            {
+              "text": "these",
+              "role": "neutral"
+            },
+            {
+              "text": "steps.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí lus táim bi-tuín dis steps",
+          "meaning": "Perdemos tiempo entre estos pasos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "lose",
+              "gloss": "perdemos",
+              "say": "lose"
+            },
+            "distractors": {
+              "alto": {
+                "text": "save",
+                "gloss": "ahorramos",
+                "say": "save"
+              },
+              "medio": {
+                "text": "choose",
+                "gloss": "elegimos",
+                "say": "choose"
+              },
+              "ligero": {
+                "text": "use",
+                "gloss": "usamos",
+                "say": "use"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Lose suena «lus».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «lus»."
+        }
+      ]
+    },
+    {
+      "id": "business-analyst-coordinacion-operativa",
+      "block": "influencia",
+      "title": "Coordinación operativa",
+      "objective": "Poner de acuerdo a varios equipos.",
+      "soundFocus": "La i larga de ee y ea",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "business-analyst-coordinacion-operativa-1",
+          "phrase": "Can your team test it Monday?",
+          "audio": "Can your team test it Monday?",
+          "tokens": [
+            {
+              "text": "Can",
+              "role": "connector"
+            },
+            {
+              "text": "your",
+              "role": "neutral"
+            },
+            {
+              "text": "team",
+              "role": "ux"
+            },
+            {
+              "text": "test",
+              "role": "action"
+            },
+            {
+              "text": "it",
+              "role": "neutral"
+            },
+            {
+              "text": "Monday?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "can iór tim test it mán-dei",
+          "meaning": "¿Tu equipo puede probarlo el lunes?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "Monday",
+              "gloss": "lunes",
+              "say": "Monday"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Friday",
+                "gloss": "viernes",
+                "say": "Friday"
+              },
+              "medio": {
+                "text": "Tuesday",
+                "gloss": "martes",
+                "say": "Tuesday"
+              },
+              "ligero": {
+                "text": "Sunday",
+                "gloss": "domingo",
+                "say": "Sunday"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Monday suena «mán-dei».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «mán-dei»."
+        },
+        {
+          "id": "business-analyst-coordinacion-operativa-2",
+          "phrase": "I'll coordinate with both teams today.",
+          "audio": "I'll coordinate with both teams today.",
+          "tokens": [
+            {
+              "text": "I'll",
+              "role": "neutral"
+            },
+            {
+              "text": "coordinate",
+              "role": "action"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "both",
+              "role": "neutral"
+            },
+            {
+              "text": "teams",
+              "role": "ux"
+            },
+            {
+              "text": "today.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "áil co-ór-di-neit uid bóuz tims tu-déi",
+          "meaning": "Hoy coordinaré con los dos equipos.",
+          "practice": "context",
+          "question": "¿Qué ofreces con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Hablar con los dos equipos"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Comprar el almuerzo"
+              },
+              "medio": {
+                "text": "Hablar solo con tu equipo"
+              },
+              "ligero": {
+                "text": "Hablar con ellos mañana"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Son los dos equipos, hoy.",
+          "feedbackRetry": "Fíjate en both teams today: son los dos equipos, hoy."
+        },
+        {
+          "id": "business-analyst-coordinacion-operativa-3",
+          "phrase": "The change affects the sales team.",
+          "audio": "The change affects the sales team.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "change",
+              "role": "ux"
+            },
+            {
+              "text": "affects",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "sales",
+              "role": "ux"
+            },
+            {
+              "text": "team.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de chéinch a-fékts de séils tim",
+          "meaning": "El cambio afecta al equipo de ventas.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "sales",
+              "gloss": "ventas",
+              "say": "sales"
+            },
+            "distractors": {
+              "alto": {
+                "text": "design",
+                "gloss": "diseño",
+                "say": "design"
+              },
+              "medio": {
+                "text": "service",
+                "gloss": "servicio",
+                "say": "service"
+              },
+              "ligero": {
+                "text": "cells",
+                "gloss": "celdas",
+                "say": "cells"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Sales suena «séils».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «séils»."
+        }
+      ]
+    },
+    {
+      "id": "business-analyst-documentacion-requerimientos",
+      "block": "influencia",
+      "title": "Documentación de requerimientos",
+      "objective": "Escribir requerimientos claros y validados.",
+      "soundFocus": "La c fuerte al inicio, como una k con aire",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "business-analyst-documentacion-requerimientos-1",
+          "phrase": "This requirement isn't clear yet.",
+          "audio": "This requirement isn't clear yet.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "requirement",
+              "role": "ux"
+            },
+            {
+              "text": "isn't",
+              "role": "neutral"
+            },
+            {
+              "text": "clear",
+              "role": "neutral"
+            },
+            {
+              "text": "yet.",
+              "role": "connector"
+            }
+          ],
+          "phonetic": "dis ri-cuáir-ment í-sent clir iét",
+          "meaning": "Este requerimiento aún no está claro.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "clear",
+              "gloss": "claro",
+              "say": "clear"
+            },
+            "distractors": {
+              "alto": {
+                "text": "long",
+                "gloss": "largo",
+                "say": "long"
+              },
+              "medio": {
+                "text": "near",
+                "gloss": "cercano",
+                "say": "near"
+              },
+              "ligero": {
+                "text": "clean",
+                "gloss": "limpio",
+                "say": "clean"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Clear suena «clir».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «clir»."
+        },
+        {
+          "id": "business-analyst-documentacion-requerimientos-2",
+          "phrase": "Please confirm this is correct.",
+          "audio": "Please confirm this is correct.",
+          "tokens": [
+            {
+              "text": "Please",
+              "role": "neutral"
+            },
+            {
+              "text": "confirm",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "correct.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "plis con-férm dis is co-rékt",
+          "meaning": "Confirma que esto es correcto, por favor.",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para validar lo que escribiste"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para saludar"
+              },
+              "medio": {
+                "text": "Para rechazar un documento"
+              },
+              "ligero": {
+                "text": "Para pedir más detalles"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Pides que revisen y digan que sí.",
+          "feedbackRetry": "Fíjate en confirm: pides que revisen y digan que sí."
+        },
+        {
+          "id": "business-analyst-documentacion-requerimientos-3",
+          "phrase": "I updated the document this morning.",
+          "audio": "I updated the document this morning.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "updated",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "document",
+              "role": "ux"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "morning.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "ái ap-déi-tid de dó-kiu-ment dis mór-ning",
+          "meaning": "Actualicé el documento esta mañana.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "updated",
+              "gloss": "actualicé",
+              "say": "updated"
+            },
+            "distractors": {
+              "alto": {
+                "text": "deleted",
+                "gloss": "borré",
+                "say": "deleted"
+              },
+              "medio": {
+                "text": "printed",
+                "gloss": "imprimí",
+                "say": "printed"
+              },
+              "ligero": {
+                "text": "uploaded",
+                "gloss": "subí",
+                "say": "uploaded"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Updated suena «ap-déi-tid».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ap-déi-tid»."
+        }
+      ]
+    }
+  ]
+}

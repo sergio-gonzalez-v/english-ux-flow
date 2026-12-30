@@ -1,5 +1,5 @@
 /* ==========================================================================
-   English UX Flow · Estilos de la app v2.1
+   English UX Flow · Estilos de la app v2.3
    Solo usa tokens de tokens.css. Documentación en design.md.
    - sin alturas fijas en texto (min-block-size), sin scroll horizontal a 320px
    - sin cursivas, subrayados ni mayúsculas sostenidas; énfasis solo en negrita
@@ -281,6 +281,12 @@ button {
   box-shadow: var(--drawer-elevation);
 }
 
+.drawer__role {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
+}
+
 /* ---------- AccessibilityBar: grupos de chips (radios nativos) ---------- */
 .a11y-bar {
   display: grid;
@@ -445,25 +451,12 @@ button {
   gap: var(--space-3);
 }
 
-.facts {
+/* RouteSummary: ruta activa y acceso para cambiarla. */
+.route {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-2) var(--space-5);
-  font-size: var(--font-size-100);
-}
-
-.facts__item {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 var(--space-2);
-}
-
-.facts__item dt {
-  font-weight: var(--font-weight-bold);
-}
-
-.facts__item dd {
-  color: var(--text-secondary);
+  align-items: center;
+  gap: 0 var(--route-gap);
 }
 
 /* Esquema del flujo: halo, teléfono y 4 etiquetas en zigzag. */
@@ -813,8 +806,24 @@ button {
 
 .option-row {
   display: flex;
+  flex-wrap: wrap; /* si una palabra larga no cabe, el audio sube sobre la opción */
   align-items: center;
   gap: var(--space-3);
+}
+
+.option-row .option {
+  flex-basis: min-content;
+}
+
+@media (max-width: 21.5rem) {
+  .option-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .option-row .play {
+    align-self: flex-start;
+  }
 }
 
 .option {
@@ -902,6 +911,19 @@ button {
   background: var(--option-selected-bg);
 }
 
+/* ---------- RoleSelector: perfiles agrupados por área ---------- */
+.role-group {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+.role-group__options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--role-option-min)), 1fr));
+  gap: var(--role-option-gap);
+}
+
 .bullets {
   display: grid;
   gap: var(--space-2);
@@ -957,6 +979,21 @@ button {
 .actions {
   display: grid;
   gap: var(--space-3);
+}
+
+/* El botón queda a la vista en listas largas, si hay altura suficiente. */
+@media (min-height: 30rem) {
+  /* El botón fijo no tapa el elemento con foco (WCAG 2.4.11). */
+  html:has(.actions--sticky) {
+    scroll-padding-block-end: calc(var(--size-touch-min) + var(--space-7));
+  }
+
+  .actions--sticky {
+    position: sticky;
+    inset-block-end: 0;
+    padding-block: var(--space-3);
+    background: var(--bg-page);
+  }
 }
 
 .button {

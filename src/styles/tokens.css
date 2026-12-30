@@ -1,5 +1,5 @@
 /* ==========================================================================
-   English UX Flow · Design tokens v2.1 (estilo editorial)
+   English UX Flow · Design tokens v2.3 (estilo editorial, multi-rol)
    Documentación: curso-ingles/design.md · Reglas: /CLAUDE.md §3 y §6
    Arquitectura en 3 niveles (skill 03-ui-design-system-wcag):
      1. Primitivos   → valores crudos. Los de color y familia no se usan directo
@@ -314,6 +314,11 @@
   --step-card-gap: var(--space-4);
   --step-card-radius: var(--card-radius);
   --step-card-bg: var(--bg-surface);
+
+  /* RouteSummary y RoleSelector */
+  --route-gap: var(--space-4);
+  --role-option-min: 16rem;
+  --role-option-gap: var(--space-3);
 }
 
 @media (min-width: 60rem) {

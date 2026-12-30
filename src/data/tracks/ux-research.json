@@ -1,0 +1,1280 @@
+{
+  "version": 3,
+  "profile": "ux-research",
+  "blocks": [
+    {
+      "id": "dia-a-dia",
+      "title": "Día a día del rol",
+      "shortTitle": "Día a día",
+      "summary": "Prepara estudios, entrevista y ordena hallazgos."
+    },
+    {
+      "id": "influencia",
+      "title": "Influencia y entrevistas",
+      "shortTitle": "Influencia",
+      "summary": "Defiende evidencia y prioridades de investigación."
+    }
+  ],
+  "modules": [
+    {
+      "id": "ux-research-diseno-estudio",
+      "block": "dia-a-dia",
+      "title": "Diseño de estudio",
+      "objective": "Acordar qué aprender y con quién.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "ux-research-diseno-estudio-1",
+          "phrase": "We need eight participants for this study.",
+          "audio": "We need eight participants for this study.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "need",
+              "role": "action"
+            },
+            {
+              "text": "eight",
+              "role": "neutral"
+            },
+            {
+              "text": "participants",
+              "role": "ux"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "study.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí nid éit par-tí-si-pants for dis stá-di",
+          "meaning": "Necesitamos ocho participantes para este estudio.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "eight",
+              "gloss": "ocho",
+              "say": "eight"
+            },
+            "distractors": {
+              "alto": {
+                "text": "three",
+                "gloss": "tres",
+                "say": "three"
+              },
+              "medio": {
+                "text": "nine",
+                "gloss": "nueve",
+                "say": "nine"
+              },
+              "ligero": {
+                "text": "eighty",
+                "gloss": "ochenta",
+                "say": "eighty"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Eight suena «éit».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «éit»."
+        },
+        {
+          "id": "ux-research-diseno-estudio-2",
+          "phrase": "What do we want to learn here?",
+          "audio": "What do we want to learn here?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "do",
+              "role": "neutral"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "want",
+              "role": "action"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "learn",
+              "role": "action"
+            },
+            {
+              "text": "here?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uát du uí uánt tu lern jir",
+          "meaning": "¿Qué queremos aprender aquí?",
+          "practice": "context",
+          "question": "¿Cuándo usarías esta frase?",
+          "options": {
+            "correct": {
+              "text": "Al definir el objetivo del estudio"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Al pedir un café"
+              },
+              "medio": {
+                "text": "Al presentar los resultados"
+              },
+              "ligero": {
+                "text": "Al elegir a los participantes"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Preguntas qué quieren descubrir.",
+          "feedbackRetry": "Fíjate en learn: preguntas qué quieren descubrir."
+        },
+        {
+          "id": "ux-research-diseno-estudio-3",
+          "phrase": "The study starts with a short survey.",
+          "audio": "The study starts with a short survey.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "study",
+              "role": "ux"
+            },
+            {
+              "text": "starts",
+              "role": "action"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "short",
+              "role": "neutral"
+            },
+            {
+              "text": "survey.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de stá-di starts uid a short sér-vei",
+          "meaning": "El estudio empieza con una encuesta corta.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "survey",
+              "gloss": "encuesta",
+              "say": "survey"
+            },
+            "distractors": {
+              "alto": {
+                "text": "video",
+                "gloss": "video",
+                "say": "video"
+              },
+              "medio": {
+                "text": "service",
+                "gloss": "servicio",
+                "say": "service"
+              },
+              "ligero": {
+                "text": "surgery",
+                "gloss": "cirugía",
+                "say": "surgery"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Survey suena «sér-vei».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «sér-vei»."
+        }
+      ]
+    },
+    {
+      "id": "ux-research-moderacion-entrevistas",
+      "block": "dia-a-dia",
+      "title": "Moderación de entrevistas",
+      "objective": "Hacer que la persona hable con confianza.",
+      "soundFocus": "La th, con la lengua entre los dientes",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 0.75,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "ux-research-moderacion-entrevistas-1",
+          "phrase": "Can you tell me more about that?",
+          "audio": "Can you tell me more about that?",
+          "tokens": [
+            {
+              "text": "Can",
+              "role": "connector"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "tell",
+              "role": "action"
+            },
+            {
+              "text": "me",
+              "role": "neutral"
+            },
+            {
+              "text": "more",
+              "role": "neutral"
+            },
+            {
+              "text": "about",
+              "role": "connector"
+            },
+            {
+              "text": "that?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "can iu tel mi mor a-báut dat",
+          "meaning": "¿Me puedes contar más sobre eso?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para invitar a la persona a contar más"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para terminar la entrevista"
+              },
+              "medio": {
+                "text": "Para corregir a la persona"
+              },
+              "ligero": {
+                "text": "Para pedir que lo repita igual"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Invitas a seguir hablando.",
+          "feedbackRetry": "Fíjate en tell me more: invitas a seguir hablando."
+        },
+        {
+          "id": "ux-research-moderacion-entrevistas-2",
+          "phrase": "Please think aloud while you work.",
+          "audio": "Please think aloud while you work.",
+          "tokens": [
+            {
+              "text": "Please",
+              "role": "neutral"
+            },
+            {
+              "text": "think",
+              "role": "action"
+            },
+            {
+              "text": "aloud",
+              "role": "neutral"
+            },
+            {
+              "text": "while",
+              "role": "connector"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "work.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "plis zink a-láud uáil iu uérk",
+          "meaning": "Piensa en voz alta mientras trabajas, por favor.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "aloud",
+              "gloss": "en voz alta",
+              "say": "aloud"
+            },
+            "distractors": {
+              "alto": {
+                "text": "again",
+                "gloss": "otra vez",
+                "say": "again"
+              },
+              "medio": {
+                "text": "around",
+                "gloss": "alrededor",
+                "say": "around"
+              },
+              "ligero": {
+                "text": "a lot",
+                "gloss": "mucho",
+                "say": "a lot"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Aloud suena «a-láud».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «a-láud»."
+        },
+        {
+          "id": "ux-research-moderacion-entrevistas-3",
+          "phrase": "There are no wrong answers here.",
+          "audio": "There are no wrong answers here.",
+          "tokens": [
+            {
+              "text": "There",
+              "role": "neutral"
+            },
+            {
+              "text": "are",
+              "role": "neutral"
+            },
+            {
+              "text": "no",
+              "role": "neutral"
+            },
+            {
+              "text": "wrong",
+              "role": "neutral"
+            },
+            {
+              "text": "answers",
+              "role": "ux"
+            },
+            {
+              "text": "here.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "der ar nóu rong án-sers jir",
+          "meaning": "Aquí no hay respuestas malas.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "wrong",
+              "gloss": "malas",
+              "say": "wrong"
+            },
+            "distractors": {
+              "alto": {
+                "text": "new",
+                "gloss": "nuevas",
+                "say": "new"
+              },
+              "medio": {
+                "text": "strong",
+                "gloss": "fuertes",
+                "say": "strong"
+              },
+              "ligero": {
+                "text": "long",
+                "gloss": "largas",
+                "say": "long"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Wrong suena «rong».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «rong»."
+        }
+      ]
+    },
+    {
+      "id": "ux-research-sintesis-hallazgos",
+      "block": "dia-a-dia",
+      "title": "Síntesis de hallazgos",
+      "objective": "Agrupar notas y contar lo que se repite.",
+      "soundFocus": "La i larga de ee y ea",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "ux-research-sintesis-hallazgos-1",
+          "phrase": "We found three clear patterns.",
+          "audio": "We found three clear patterns.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "found",
+              "role": "action"
+            },
+            {
+              "text": "three",
+              "role": "neutral"
+            },
+            {
+              "text": "clear",
+              "role": "neutral"
+            },
+            {
+              "text": "patterns.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí fáund zri clir pá-terns",
+          "meaning": "Encontramos tres patrones claros.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "found",
+              "gloss": "encontramos",
+              "say": "found"
+            },
+            "distractors": {
+              "alto": {
+                "text": "lost",
+                "gloss": "perdimos",
+                "say": "lost"
+              },
+              "medio": {
+                "text": "shared",
+                "gloss": "compartimos",
+                "say": "shared"
+              },
+              "ligero": {
+                "text": "sound",
+                "gloss": "sonido",
+                "say": "sound"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Found suena «fáund».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «fáund»."
+        },
+        {
+          "id": "ux-research-sintesis-hallazgos-2",
+          "phrase": "Most users skipped this step.",
+          "audio": "Most users skipped this step.",
+          "tokens": [
+            {
+              "text": "Most",
+              "role": "neutral"
+            },
+            {
+              "text": "users",
+              "role": "ux"
+            },
+            {
+              "text": "skipped",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "step.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "móust iú-sers skipt dis step",
+          "meaning": "La mayoría de los usuarios se saltó este paso.",
+          "practice": "context",
+          "question": "¿Qué cuentas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Algo que pasó con muchos usuarios"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Tu plan del día"
+              },
+              "medio": {
+                "text": "Una opinión tuya"
+              },
+              "ligero": {
+                "text": "Algo que pasó con un solo usuario"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Hablas de la mayoría.",
+          "feedbackRetry": "Fíjate en most: hablas de la mayoría."
+        },
+        {
+          "id": "ux-research-sintesis-hallazgos-3",
+          "phrase": "Let's group these notes by topic.",
+          "audio": "Let's group these notes by topic.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "group",
+              "role": "action"
+            },
+            {
+              "text": "these",
+              "role": "neutral"
+            },
+            {
+              "text": "notes",
+              "role": "ux"
+            },
+            {
+              "text": "by",
+              "role": "connector"
+            },
+            {
+              "text": "topic.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "lets grup dis nóuts bai tó-pik",
+          "meaning": "Agrupemos estas notas por tema.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "notes",
+              "gloss": "notas",
+              "say": "notes"
+            },
+            "distractors": {
+              "alto": {
+                "text": "photos",
+                "gloss": "fotos",
+                "say": "photos"
+              },
+              "medio": {
+                "text": "votes",
+                "gloss": "votos",
+                "say": "votes"
+              },
+              "ligero": {
+                "text": "nodes",
+                "gloss": "nodos",
+                "say": "nodes"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Notes suena «nóuts».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «nóuts»."
+        }
+      ]
+    },
+    {
+      "id": "ux-research-validacion-hipotesis",
+      "block": "influencia",
+      "title": "Validación de hipótesis",
+      "objective": "Decir qué crees y cómo lo vas a probar.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "ux-research-validacion-hipotesis-1",
+          "phrase": "We believe people want fewer steps.",
+          "audio": "We believe people want fewer steps.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "believe",
+              "role": "action"
+            },
+            {
+              "text": "people",
+              "role": "neutral"
+            },
+            {
+              "text": "want",
+              "role": "action"
+            },
+            {
+              "text": "fewer",
+              "role": "neutral"
+            },
+            {
+              "text": "steps.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí bi-lív pí-pol uánt fiú-er steps",
+          "meaning": "Creemos que la gente quiere menos pasos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "fewer",
+              "gloss": "menos",
+              "say": "fewer"
+            },
+            "distractors": {
+              "alto": {
+                "text": "more",
+                "gloss": "más",
+                "say": "more"
+              },
+              "medio": {
+                "text": "better",
+                "gloss": "mejores",
+                "say": "better"
+              },
+              "ligero": {
+                "text": "newer",
+                "gloss": "más nuevos",
+                "say": "newer"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Fewer suena «fiú-er».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «fiú-er»."
+        },
+        {
+          "id": "ux-research-validacion-hipotesis-2",
+          "phrase": "The test proved our idea wrong.",
+          "audio": "The test proved our idea wrong.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "test",
+              "role": "ux"
+            },
+            {
+              "text": "proved",
+              "role": "action"
+            },
+            {
+              "text": "our",
+              "role": "neutral"
+            },
+            {
+              "text": "idea",
+              "role": "ux"
+            },
+            {
+              "text": "wrong.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "de test pruvd áu-er ai-día rong",
+          "meaning": "La prueba mostró que nuestra idea no se cumple.",
+          "practice": "context",
+          "question": "¿Qué comunicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Que la hipótesis no se cumplió"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que la prueba se canceló"
+              },
+              "medio": {
+                "text": "Que la hipótesis se cumplió"
+              },
+              "ligero": {
+                "text": "Que falta hacer la prueba"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. El resultado fue distinto de lo que creían.",
+          "feedbackRetry": "Fíjate en wrong: el resultado fue distinto de lo que creían."
+        },
+        {
+          "id": "ux-research-validacion-hipotesis-3",
+          "phrase": "We'll test it with real users.",
+          "audio": "We'll test it with real users.",
+          "tokens": [
+            {
+              "text": "We'll",
+              "role": "neutral"
+            },
+            {
+              "text": "test",
+              "role": "action"
+            },
+            {
+              "text": "it",
+              "role": "neutral"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "real",
+              "role": "neutral"
+            },
+            {
+              "text": "users.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uíl test it uid ríal iú-sers",
+          "meaning": "Lo probaremos con usuarios reales.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "test",
+              "gloss": "probar",
+              "say": "test"
+            },
+            "distractors": {
+              "alto": {
+                "text": "sell",
+                "gloss": "vender",
+                "say": "sell"
+              },
+              "medio": {
+                "text": "text",
+                "gloss": "escribir un mensaje",
+                "say": "text"
+              },
+              "ligero": {
+                "text": "taste",
+                "gloss": "probar comida",
+                "say": "taste"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Test suena «test».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «test»."
+        }
+      ]
+    },
+    {
+      "id": "ux-research-presentacion-insights",
+      "block": "influencia",
+      "title": "Presentación de insights",
+      "objective": "Mostrar lo aprendido y recomendar cambios.",
+      "soundFocus": "La sh y la ch, dos sonidos distintos",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "ux-research-presentacion-insights-1",
+          "phrase": "Here's what we learned from users.",
+          "audio": "Here's what we learned from users.",
+          "tokens": [
+            {
+              "text": "Here's",
+              "role": "neutral"
+            },
+            {
+              "text": "what",
+              "role": "neutral"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "learned",
+              "role": "action"
+            },
+            {
+              "text": "from",
+              "role": "connector"
+            },
+            {
+              "text": "users.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "jirs uát uí lernd from iú-sers",
+          "meaning": "Esto es lo que aprendimos de los usuarios.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "learned",
+              "gloss": "aprendimos",
+              "say": "learned"
+            },
+            "distractors": {
+              "alto": {
+                "text": "sold",
+                "gloss": "vendimos",
+                "say": "sold"
+              },
+              "medio": {
+                "text": "turned",
+                "gloss": "giramos",
+                "say": "turned"
+              },
+              "ligero": {
+                "text": "earned",
+                "gloss": "ganamos",
+                "say": "earned"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Learned suena «lernd».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «lernd»."
+        },
+        {
+          "id": "ux-research-presentacion-insights-2",
+          "phrase": "This quote shows the main problem.",
+          "audio": "This quote shows the main problem.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "quote",
+              "role": "ux"
+            },
+            {
+              "text": "shows",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "main",
+              "role": "neutral"
+            },
+            {
+              "text": "problem.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis cuóut shóus de méin pró-blem",
+          "meaning": "Esta cita muestra el problema principal.",
+          "practice": "context",
+          "question": "¿Cuándo usarías esta frase?",
+          "options": {
+            "correct": {
+              "text": "Al mostrar lo que dijo un usuario"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Al pedir vacaciones"
+              },
+              "medio": {
+                "text": "Al mostrar un gráfico"
+              },
+              "ligero": {
+                "text": "Al dar tu propia opinión"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Es una frase que dijo alguien.",
+          "feedbackRetry": "Fíjate en quote: es una frase que dijo alguien."
+        },
+        {
+          "id": "ux-research-presentacion-insights-3",
+          "phrase": "I recommend three changes for this page.",
+          "audio": "I recommend three changes for this page.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "recommend",
+              "role": "action"
+            },
+            {
+              "text": "three",
+              "role": "neutral"
+            },
+            {
+              "text": "changes",
+              "role": "ux"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "page.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ái re-co-ménd zri chéin-yes for dis péich",
+          "meaning": "Recomiendo tres cambios para esta página.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "changes",
+              "gloss": "cambios",
+              "say": "changes"
+            },
+            "distractors": {
+              "alto": {
+                "text": "colors",
+                "gloss": "colores",
+                "say": "colors"
+              },
+              "medio": {
+                "text": "charges",
+                "gloss": "cargos",
+                "say": "charges"
+              },
+              "ligero": {
+                "text": "chances",
+                "gloss": "oportunidades",
+                "say": "chances"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Changes suena «chéin-yes».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «chéin-yes»."
+        }
+      ]
+    },
+    {
+      "id": "ux-research-priorizacion-investigacion",
+      "block": "influencia",
+      "title": "Priorización de investigación",
+      "objective": "Decidir qué estudiar y qué no.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "ux-research-priorizacion-investigacion-1",
+          "phrase": "Let's study the biggest risk first.",
+          "audio": "Let's study the biggest risk first.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "study",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "biggest",
+              "role": "neutral"
+            },
+            {
+              "text": "risk",
+              "role": "ux"
+            },
+            {
+              "text": "first.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "lets stá-di de bí-guest risk ferst",
+          "meaning": "Estudiemos primero el riesgo más grande.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "biggest",
+              "gloss": "más grande",
+              "say": "biggest"
+            },
+            "distractors": {
+              "alto": {
+                "text": "smallest",
+                "gloss": "más pequeño",
+                "say": "smallest"
+              },
+              "medio": {
+                "text": "newest",
+                "gloss": "más nuevo",
+                "say": "newest"
+              },
+              "ligero": {
+                "text": "busiest",
+                "gloss": "más ocupado",
+                "say": "busiest"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Biggest suena «bí-guest».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «bí-guest»."
+        },
+        {
+          "id": "ux-research-priorizacion-investigacion-2",
+          "phrase": "We don't need research for this.",
+          "audio": "We don't need research for this.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "don't",
+              "role": "connector"
+            },
+            {
+              "text": "need",
+              "role": "action"
+            },
+            {
+              "text": "research",
+              "role": "ux"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "this.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uí dóunt nid ri-sérch for dis",
+          "meaning": "No necesitamos investigar para esto.",
+          "practice": "context",
+          "question": "¿Qué decides con esta frase?",
+          "options": {
+            "correct": {
+              "text": "No investigar este tema"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Cambiar la hora de la reunión"
+              },
+              "medio": {
+                "text": "Investigar con más personas"
+              },
+              "ligero": {
+                "text": "Investigar más adelante"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Dices que no hace falta investigar.",
+          "feedbackRetry": "Fíjate en don't need: dices que no hace falta investigar."
+        },
+        {
+          "id": "ux-research-priorizacion-investigacion-3",
+          "phrase": "Which question matters most right now?",
+          "audio": "Which question matters most right now?",
+          "tokens": [
+            {
+              "text": "Which",
+              "role": "neutral"
+            },
+            {
+              "text": "question",
+              "role": "ux"
+            },
+            {
+              "text": "matters",
+              "role": "action"
+            },
+            {
+              "text": "most",
+              "role": "neutral"
+            },
+            {
+              "text": "right",
+              "role": "connector"
+            },
+            {
+              "text": "now?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uích cués-chon má-ters móust ráit náu",
+          "meaning": "¿Qué pregunta importa más ahora mismo?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "matters",
+              "gloss": "importa",
+              "say": "matters"
+            },
+            "distractors": {
+              "alto": {
+                "text": "costs",
+                "gloss": "cuesta",
+                "say": "costs"
+              },
+              "medio": {
+                "text": "starts",
+                "gloss": "empieza",
+                "say": "starts"
+              },
+              "ligero": {
+                "text": "masters",
+                "gloss": "domina",
+                "say": "masters"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Matters suena «má-ters».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «má-ters»."
+        }
+      ]
+    }
+  ]
+}

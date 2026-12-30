@@ -1,0 +1,1224 @@
+{
+  "version": 3,
+  "profile": "product-design",
+  "blocks": [
+    {
+      "id": "dia-a-dia",
+      "title": "Día a día del rol",
+      "shortTitle": "Día a día",
+      "summary": "Investiga, entrega y opina con tu equipo."
+    },
+    {
+      "id": "influencia",
+      "title": "Influencia y entrevistas",
+      "shortTitle": "Influencia",
+      "summary": "Defiende accesibilidad, consistencia y resultados."
+    }
+  ],
+  "modules": [
+    {
+      "id": "product-design-discovery-insights",
+      "block": "dia-a-dia",
+      "title": "Discovery e insights",
+      "objective": "Explicar cómo validas problemas con usuarios.",
+      "soundFocus": "Palabras con -y final y terminación -tion",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-design-discovery-insights-1",
+          "phrase": "We start every project with discovery.",
+          "audio": "We start every project with discovery.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "start",
+              "role": "action"
+            },
+            {
+              "text": "every",
+              "role": "neutral"
+            },
+            {
+              "text": "project",
+              "role": "ux"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "discovery.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí start é-vri pró-yect uid dis-cá-ve-ri",
+          "meaning": "Empezamos cada proyecto con una fase de descubrimiento.",
+          "practice": "listen",
+          "question": "Escucha discovery. ¿Cómo suena la y del final?",
+          "options": {
+            "correct": {
+              "text": "Como una i: «dis-cá-ve-ri»"
+            },
+            "distractors": {
+              "alto": {
+                "text": "No suena: «dis-cá-ver»"
+              },
+              "medio": {
+                "text": "Como «ai»: «dis-cá-ve-rai»"
+              },
+              "ligero": {
+                "text": "Como «ei»: «dis-cá-ve-rei»"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Así es. La -y final suena «i», igual que en every.",
+          "feedbackRetry": "Escucha el final otra vez: la -y suena como una i corta."
+        },
+        {
+          "id": "product-design-discovery-insights-2",
+          "phrase": "I validate problems before proposing solutions.",
+          "audio": "I validate problems before proposing solutions.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "validate",
+              "role": "action"
+            },
+            {
+              "text": "problems",
+              "role": "neutral"
+            },
+            {
+              "text": "before",
+              "role": "connector"
+            },
+            {
+              "text": "proposing",
+              "role": "action"
+            },
+            {
+              "text": "solutions.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ái vá-li-deit pró-blems bi-fór pro-póu-sing so-lú-shons",
+          "meaning": "Valido los problemas antes de proponer soluciones.",
+          "practice": "listen",
+          "question": "Escucha solutions. ¿Cómo suena el final -tion?",
+          "options": {
+            "correct": {
+              "text": "«shon», como un shhh suave"
+            },
+            "distractors": {
+              "alto": {
+                "text": "«tion», letra por letra"
+              },
+              "medio": {
+                "text": "«sión», como en español"
+              },
+              "ligero": {
+                "text": "«chon», con una ch fuerte"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Perfecto. El final -tion casi siempre suena «shon».",
+          "feedbackRetry": "Escucha el final otra vez. En inglés, -tion suena «shon»."
+        },
+        {
+          "id": "product-design-discovery-insights-3",
+          "phrase": "Users showed us a real opportunity.",
+          "audio": "Users showed us a real opportunity.",
+          "tokens": [
+            {
+              "text": "Users",
+              "role": "ux"
+            },
+            {
+              "text": "showed",
+              "role": "action"
+            },
+            {
+              "text": "us",
+              "role": "neutral"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "real",
+              "role": "neutral"
+            },
+            {
+              "text": "opportunity.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "iú-sers shoud as a ríal o-por-tiú-ni-ti",
+          "meaning": "Los usuarios nos mostraron una oportunidad real.",
+          "practice": "context",
+          "question": "¿Cuándo usarías esta frase?",
+          "options": {
+            "correct": {
+              "text": "Al contar un hallazgo de una entrevista"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Al despedirte de una reunión"
+              },
+              "medio": {
+                "text": "Al pedir más presupuesto"
+              },
+              "ligero": {
+                "text": "Al mostrar una solución ya diseñada"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Es ideal para contar lo que descubriste con usuarios.",
+          "feedbackRetry": "Fíjate en Users showed us: habla de algo que te mostraron los usuarios."
+        }
+      ]
+    },
+    {
+      "id": "product-design-handoff-specs",
+      "block": "dia-a-dia",
+      "title": "Handoff y specs",
+      "objective": "Alinear diseño con desarrollo y negocio.",
+      "soundFocus": "Combinaciones sh / ch / th y consonantes mudas",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 0.75,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-design-handoff-specs-1",
+          "phrase": "I share specs before the handoff.",
+          "audio": "I share specs before the handoff.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "share",
+              "role": "action"
+            },
+            {
+              "text": "specs",
+              "role": "ux"
+            },
+            {
+              "text": "before",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "handoff.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ái sher specs bi-fór de jánd-of",
+          "meaning": "Comparto las especificaciones antes de la entrega a desarrollo.",
+          "practice": "listen",
+          "question": "Escucha share. ¿Con qué sonido empieza?",
+          "options": {
+            "correct": {
+              "text": "sh, como cuando pides silencio"
+            },
+            "distractors": {
+              "alto": {
+                "text": "m, como en mesa"
+              },
+              "medio": {
+                "text": "ch, como en chocolate"
+              },
+              "ligero": {
+                "text": "s, como en sol"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Perfecto. Share empieza con un shhh suave.",
+          "feedbackRetry": "Escucha de nuevo: es el sonido de pedir silencio, shhh."
+        },
+        {
+          "id": "product-design-handoff-specs-2",
+          "phrase": "Let's check the design with engineering.",
+          "audio": "Let's check the design with engineering.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "check",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "design",
+              "role": "ux"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "engineering.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "lets chec de di-sáin uid en-yi-ní-ring",
+          "meaning": "Revisemos el diseño con el equipo de ingeniería.",
+          "practice": "listen",
+          "question": "Escucha design. ¿Se pronuncia la g?",
+          "options": {
+            "correct": {
+              "text": "No, es muda: «di-sáin»"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Sí, muy fuerte: «di-gui-sáin»"
+              },
+              "medio": {
+                "text": "Sí: «di-sig-n»"
+              },
+              "ligero": {
+                "text": "Sí, muy suave: «di-sáig-n»"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Así es. La g de design no suena.",
+          "feedbackRetry": "Es una letra muda. Escucha: «di-sáin», sin g."
+        },
+        {
+          "id": "product-design-handoff-specs-3",
+          "phrase": "Both teams think about the user.",
+          "audio": "Both teams think about the user.",
+          "tokens": [
+            {
+              "text": "Both",
+              "role": "neutral"
+            },
+            {
+              "text": "teams",
+              "role": "neutral"
+            },
+            {
+              "text": "think",
+              "role": "action"
+            },
+            {
+              "text": "about",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "user.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "bóuz tims zink a-báut de iú-ser",
+          "meaning": "Los dos equipos piensan en el usuario.",
+          "practice": "listen",
+          "question": "Escucha think. ¿Dónde va la lengua en th?",
+          "options": {
+            "correct": {
+              "text": "Entre los dientes, soplando suave"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Quieta, con los labios cerrados"
+              },
+              "medio": {
+                "text": "Detrás de los dientes, como una t"
+              },
+              "ligero": {
+                "text": "Detrás de los dientes, como una s"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. La lengua asoma un poco entre los dientes.",
+          "feedbackRetry": "Prueba asomar la lengua entre los dientes y soplar suave: «zink»."
+        }
+      ]
+    },
+    {
+      "id": "product-design-design-critique",
+      "block": "dia-a-dia",
+      "title": "Design Critique",
+      "objective": "Preguntar y opinar en una revisión de diseño.",
+      "soundFocus": "Preguntas con what y how, y la h soplada",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-design-design-critique-1",
+          "phrase": "What problem does this screen solve?",
+          "audio": "What problem does this screen solve?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "connector"
+            },
+            {
+              "text": "problem",
+              "role": "ux"
+            },
+            {
+              "text": "does",
+              "role": "neutral"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "screen",
+              "role": "ux"
+            },
+            {
+              "text": "solve?",
+              "role": "action"
+            }
+          ],
+          "phonetic": "uát pró-blem das dis scrin solv",
+          "meaning": "¿Qué problema resuelve esta pantalla?",
+          "practice": "listen",
+          "question": "Escucha what. ¿Cómo empieza?",
+          "options": {
+            "correct": {
+              "text": "«ua», como en agua: «uát»"
+            },
+            "distractors": {
+              "alto": {
+                "text": "«cha»: «chat»"
+              },
+              "medio": {
+                "text": "«fa»: «fat»"
+              },
+              "ligero": {
+                "text": "«ja», con j fuerte: «jat»"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. What empieza con «ua», como agua.",
+          "feedbackRetry": "Escucha el inicio otra vez: suena «ua», como en agua."
+        },
+        {
+          "id": "product-design-design-critique-2",
+          "phrase": "How does this help the user?",
+          "audio": "How does this help the user?",
+          "tokens": [
+            {
+              "text": "How",
+              "role": "connector"
+            },
+            {
+              "text": "does",
+              "role": "neutral"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "help",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "user?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "jáu das dis jelp de iú-ser",
+          "meaning": "¿Cómo ayuda esto al usuario?",
+          "practice": "listen",
+          "question": "Escucha how. ¿Cómo suena la h?",
+          "options": {
+            "correct": {
+              "text": "Se sopla, como una j suave: «jáu»"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Como una ch: «cháu»"
+              },
+              "medio": {
+                "text": "No suena: «áu»"
+              },
+              "ligero": {
+                "text": "Como una g: «gáu»"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Eso es. La h de how y help se sopla suave.",
+          "feedbackRetry": "Prueba soplar suave antes de «áu»: «jáu»."
+        },
+        {
+          "id": "product-design-design-critique-3",
+          "phrase": "Can we try a simpler version?",
+          "audio": "Can we try a simpler version?",
+          "tokens": [
+            {
+              "text": "Can",
+              "role": "connector"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "try",
+              "role": "action"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "simpler",
+              "role": "neutral"
+            },
+            {
+              "text": "version?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "can uí trái a sím-pler vér-shon",
+          "meaning": "¿Podemos probar una versión más simple?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para proponer un cambio con respeto"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para despedirte"
+              },
+              "medio": {
+                "text": "Para aprobar el diseño tal como está"
+              },
+              "ligero": {
+                "text": "Para pedir más tiempo"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Propones algo sin rechazar lo anterior.",
+          "feedbackRetry": "Fíjate en try a simpler version: propones probar algo más simple."
+        }
+      ]
+    },
+    {
+      "id": "product-design-sistemas-diseno",
+      "block": "influencia",
+      "title": "Sistemas de diseño",
+      "objective": "Defender piezas comunes y coherentes.",
+      "soundFocus": "La c fuerte al inicio, como una k con aire",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-design-sistemas-diseno-1",
+          "phrase": "This component works on every screen.",
+          "audio": "This component works on every screen.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "component",
+              "role": "ux"
+            },
+            {
+              "text": "works",
+              "role": "action"
+            },
+            {
+              "text": "on",
+              "role": "connector"
+            },
+            {
+              "text": "every",
+              "role": "neutral"
+            },
+            {
+              "text": "screen.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis com-póu-nent uérks on é-vri scrin",
+          "meaning": "Este componente funciona en todas las pantallas.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "works",
+              "gloss": "funciona",
+              "say": "works"
+            },
+            "distractors": {
+              "alto": {
+                "text": "breaks",
+                "gloss": "se rompe",
+                "say": "breaks"
+              },
+              "medio": {
+                "text": "walks",
+                "gloss": "camina",
+                "say": "walks"
+              },
+              "ligero": {
+                "text": "words",
+                "gloss": "palabras",
+                "say": "words"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Works suena «uérks».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «uérks»."
+        },
+        {
+          "id": "product-design-sistemas-diseno-2",
+          "phrase": "Let's reuse the button we have.",
+          "audio": "Let's reuse the button we have.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "reuse",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "button",
+              "role": "ux"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "have.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "lets ri-iús de bá-ton uí jav",
+          "meaning": "Reutilicemos el botón que ya tenemos.",
+          "practice": "context",
+          "question": "¿Qué propones con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Usar algo que ya existe"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Cancelar la reunión"
+              },
+              "medio": {
+                "text": "Crear un botón nuevo"
+              },
+              "ligero": {
+                "text": "Cambiar el color del botón"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Propones usar otra vez lo que ya hay.",
+          "feedbackRetry": "Fíjate en reuse: propones usar otra vez lo que ya hay."
+        },
+        {
+          "id": "product-design-sistemas-diseno-3",
+          "phrase": "The tokens keep our colors consistent.",
+          "audio": "The tokens keep our colors consistent.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "tokens",
+              "role": "ux"
+            },
+            {
+              "text": "keep",
+              "role": "action"
+            },
+            {
+              "text": "our",
+              "role": "neutral"
+            },
+            {
+              "text": "colors",
+              "role": "ux"
+            },
+            {
+              "text": "consistent.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "de tóu-kens kip áu-er có-lors con-sís-tent",
+          "meaning": "Los tokens mantienen coherentes nuestros colores.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "keep",
+              "gloss": "mantener",
+              "say": "keep"
+            },
+            "distractors": {
+              "alto": {
+                "text": "change",
+                "gloss": "cambiar",
+                "say": "change"
+              },
+              "medio": {
+                "text": "help",
+                "gloss": "ayudar",
+                "say": "help"
+              },
+              "ligero": {
+                "text": "kick",
+                "gloss": "patear",
+                "say": "kick"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Keep suena «kip».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «kip»."
+        }
+      ]
+    },
+    {
+      "id": "product-design-accesibilidad-wcag",
+      "block": "influencia",
+      "title": "Accesibilidad (WCAG)",
+      "objective": "Pedir y explicar mejoras de accesibilidad.",
+      "soundFocus": "La c fuerte al inicio, como una k con aire",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-design-accesibilidad-wcag-1",
+          "phrase": "This text needs more contrast.",
+          "audio": "This text needs more contrast.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "text",
+              "role": "ux"
+            },
+            {
+              "text": "needs",
+              "role": "action"
+            },
+            {
+              "text": "more",
+              "role": "neutral"
+            },
+            {
+              "text": "contrast.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis tekst nids mor cón-trast",
+          "meaning": "Este texto necesita más contraste.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "contrast",
+              "gloss": "contraste",
+              "say": "contrast"
+            },
+            "distractors": {
+              "alto": {
+                "text": "space",
+                "gloss": "espacio",
+                "say": "space"
+              },
+              "medio": {
+                "text": "content",
+                "gloss": "contenido",
+                "say": "content"
+              },
+              "ligero": {
+                "text": "contract",
+                "gloss": "contrato",
+                "say": "contract"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Contrast suena «cón-trast».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «cón-trast»."
+        },
+        {
+          "id": "product-design-accesibilidad-wcag-2",
+          "phrase": "Can you use it without a mouse?",
+          "audio": "Can you use it without a mouse?",
+          "tokens": [
+            {
+              "text": "Can",
+              "role": "connector"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "use",
+              "role": "action"
+            },
+            {
+              "text": "it",
+              "role": "neutral"
+            },
+            {
+              "text": "without",
+              "role": "connector"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "mouse?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "can iu iús it ui-dáut a máus",
+          "meaning": "¿Puedes usarlo sin ratón?",
+          "practice": "context",
+          "question": "¿Qué quieres comprobar?",
+          "options": {
+            "correct": {
+              "text": "Si funciona con el teclado"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Si el color es bonito"
+              },
+              "medio": {
+                "text": "Si carga rápido"
+              },
+              "ligero": {
+                "text": "Si funciona en el celular"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Preguntas si basta con el teclado.",
+          "feedbackRetry": "Fíjate en without a mouse: preguntas si basta con el teclado."
+        },
+        {
+          "id": "product-design-accesibilidad-wcag-3",
+          "phrase": "Clear labels help everyone, not just some.",
+          "audio": "Clear labels help everyone, not just some.",
+          "tokens": [
+            {
+              "text": "Clear",
+              "role": "neutral"
+            },
+            {
+              "text": "labels",
+              "role": "ux"
+            },
+            {
+              "text": "help",
+              "role": "action"
+            },
+            {
+              "text": "everyone,",
+              "role": "neutral"
+            },
+            {
+              "text": "not",
+              "role": "connector"
+            },
+            {
+              "text": "just",
+              "role": "neutral"
+            },
+            {
+              "text": "some.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "clir léi-bols jelp é-vri-uan not yast sam",
+          "meaning": "Las etiquetas claras ayudan a todos, no solo a algunos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "labels",
+              "gloss": "etiquetas",
+              "say": "labels"
+            },
+            "distractors": {
+              "alto": {
+                "text": "colors",
+                "gloss": "colores",
+                "say": "colors"
+              },
+              "medio": {
+                "text": "tables",
+                "gloss": "tablas",
+                "say": "tables"
+              },
+              "ligero": {
+                "text": "levels",
+                "gloss": "niveles",
+                "say": "levels"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Labels suena «léi-bols».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «léi-bols»."
+        }
+      ]
+    },
+    {
+      "id": "product-design-metricas-experiencia",
+      "block": "influencia",
+      "title": "Métricas de experiencia",
+      "objective": "Mostrar con datos que un diseño mejoró algo.",
+      "soundFocus": "El final -ed, que se une a la palabra",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 0.75,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-design-metricas-experiencia-1",
+          "phrase": "More people finish the task now.",
+          "audio": "More people finish the task now.",
+          "tokens": [
+            {
+              "text": "More",
+              "role": "neutral"
+            },
+            {
+              "text": "people",
+              "role": "neutral"
+            },
+            {
+              "text": "finish",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "task",
+              "role": "ux"
+            },
+            {
+              "text": "now.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "mor pí-pol fí-nish de task náu",
+          "meaning": "Ahora más personas terminan la tarea.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "finish",
+              "gloss": "terminar",
+              "say": "finish"
+            },
+            "distractors": {
+              "alto": {
+                "text": "start",
+                "gloss": "empezar",
+                "say": "start"
+              },
+              "medio": {
+                "text": "visit",
+                "gloss": "visitar",
+                "say": "visit"
+              },
+              "ligero": {
+                "text": "fix",
+                "gloss": "arreglar",
+                "say": "fix"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Finish suena «fí-nish».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «fí-nish»."
+        },
+        {
+          "id": "product-design-metricas-experiencia-2",
+          "phrase": "The result improved our conversion rate.",
+          "audio": "The result improved our conversion rate.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "result",
+              "role": "ux"
+            },
+            {
+              "text": "improved",
+              "role": "action"
+            },
+            {
+              "text": "our",
+              "role": "neutral"
+            },
+            {
+              "text": "conversion",
+              "role": "ux"
+            },
+            {
+              "text": "rate.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de ri-sált im-prúvd áu-er con-vér-shon réit",
+          "meaning": "El resultado mejoró nuestra tasa de conversión.",
+          "practice": "context",
+          "question": "¿Qué cuentas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "El impacto que tuvo tu diseño"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Tu horario de trabajo"
+              },
+              "medio": {
+                "text": "El problema que encontraste al inicio"
+              },
+              "ligero": {
+                "text": "La solución que diseñaste"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Hablas de lo que mejoró al final.",
+          "feedbackRetry": "Fíjate en improved: hablas de lo que mejoró al final."
+        },
+        {
+          "id": "product-design-metricas-experiencia-3",
+          "phrase": "Errors dropped after the new design.",
+          "audio": "Errors dropped after the new design.",
+          "tokens": [
+            {
+              "text": "Errors",
+              "role": "ux"
+            },
+            {
+              "text": "dropped",
+              "role": "action"
+            },
+            {
+              "text": "after",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "new",
+              "role": "neutral"
+            },
+            {
+              "text": "design.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "é-rors drópt áf-ter de niú di-sáin",
+          "meaning": "Los errores bajaron después del nuevo diseño.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "dropped",
+              "gloss": "bajaron",
+              "say": "dropped"
+            },
+            "distractors": {
+              "alto": {
+                "text": "grew",
+                "gloss": "crecieron",
+                "say": "grew"
+              },
+              "medio": {
+                "text": "moved",
+                "gloss": "se movieron",
+                "say": "moved"
+              },
+              "ligero": {
+                "text": "stopped",
+                "gloss": "pararon",
+                "say": "stopped"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Dropped suena «drópt».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «drópt»."
+        }
+      ]
+    }
+  ]
+}

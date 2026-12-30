@@ -1,6 +1,6 @@
 // Vista 01 · Dashboard editorial: titular, esquema del flujo, método, bloques y cierre.
-import { h, calmClosing, phoneArt, progressHeader, resetControl, speechNotice } from '../ui.js';
-import { hasSavedData, hasStarted, getProfile } from '../store.js';
+import { h, calmClosing, phoneArt, progressHeader, resetControl, routeSummary, speechNotice } from '../ui.js';
+import { hasSavedData, hasStarted, getProfile, getRole } from '../store.js';
 
 const STEPS = [
   { title: 'Escucha', text: 'Primero oyes la frase, a tu velocidad.' },
@@ -19,9 +19,7 @@ const flowArt = () => h('div', { class: 'flow', role: 'img', 'aria-label': `Cada
 
 export function renderDashboard(data, { onReset, justReset = false }) {
   const started = hasStarted();
-  const minutes = data.modules.reduce((sum, m) => sum + m.durationMinutes, 0);
-  const fact = (term, text) => h('div', { class: 'facts__item' }, h('dt', {}, term), h('dd', {}, text));
-  const mainAction = () => h('a', { class: 'button button--primary', href: getProfile() ? '#/modulos' : '#/config' },
+  const mainAction = () => h('a', { class: 'button button--primary', href: !getProfile() ? '#/config' : getRole() ? '#/modulos' : '#/rol' },
     started ? 'Continuar curso' : 'Comenzar curso');
 
   return [
@@ -32,17 +30,14 @@ export function renderDashboard(data, { onReset, justReset = false }) {
         h('div', { class: 'hero__text' },
           h('p', { class: 'eyebrow' }, 'English UX Flow · Audio-First'),
           h('h1', { id: 'hero-title', class: 'hero__title', tabindex: '-1' },
-            'Habla inglés en tu ', h('span', { class: 'accent' }, 'trabajo de UX')),
-          h('p', { class: 'lead' }, 'Frases cortas para entrevistas y reuniones de producto. Pensado para personas con dislexia.'),
+            'Habla inglés en ', h('span', { class: 'accent' }, 'tu\u00a0trabajo')),
+          h('p', { class: 'lead' }, 'Frases cortas para tus reuniones y entrevistas. Pensado para personas con dislexia.'),
           h('div', { class: 'button-row' },
             mainAction(),
             started
               ? h('a', { class: 'button', href: '#/config' }, 'Ajustar mi lectura')
               : h('a', { class: 'button', href: '#/modulos' }, 'Ver los módulos')),
-          h('dl', { class: 'facts' },
-            fact(`${data.modules.length} módulos`, `en ${data.blocks.length} bloques`),
-            fact('3 a 5 minutos', 'por módulo'),
-            fact(`${minutes} minutos`, 'en total, a tu ritmo'))),
+          routeSummary(data, Boolean(getRole()))),
         flowArt()),
       speechNotice(),
       h('section', { class: 'section', 'aria-labelledby': 'method-title' },
@@ -65,7 +60,7 @@ export function renderDashboard(data, { onReset, justReset = false }) {
       calmClosing(
         started
           ? { title: '¿Seguimos?', text: 'Tu progreso está guardado. Puedes parar cuando quieras.' }
-          : { title: '¿Empezamos?', text: 'Son 3 a 5 minutos por módulo. Puedes parar cuando quieras.' },
+          : { title: '¿Empezamos?', text: 'Son unos 4 minutos por módulo. Puedes parar cuando quieras.' },
         h('div', { class: 'button-row' }, mainAction()),
         hasSavedData() ? resetControl(onReset) : null),
     ),

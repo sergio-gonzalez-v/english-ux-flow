@@ -12,7 +12,7 @@ const block = (label, ...content) => h('div', { class: 'audio-card__block' }, h(
 
 /** Guía fonética: visible, o tras un botón en el perfil ligero. Nunca se elimina. */
 function phoneticBlock(card, mode) {
-  const guide = phonetic(card.phoneticEs);
+  const guide = phonetic(card.phonetic);
   if (mode !== 'onDemand') return block('Cómo suena', guide);
   guide.hidden = true;
   const btn = h('button', { type: 'button', class: 'button button--quiet', 'aria-expanded': 'false' }, 'Ver cómo suena');
@@ -34,12 +34,12 @@ export function renderListen(mod, index, courseBlock) {
       h('section', { class: 'audio-card', 'aria-labelledby': 'audio-title' },
         tag(courseBlock.shortTitle),
         h('h1', { id: 'audio-title', class: 'card-title', tabindex: '-1' }, 'Escucha la frase'),
-        playButton({ text: card.phrase, label: `Escuchar frase: ${card.phrase}`, highlightIn: phraseEl }),
+        playButton({ text: card.audio, label: `Escuchar frase: ${card.phrase}`, highlightIn: phraseEl }),
         rateSelector({ compact: true }),
         h('hr', { class: 'divider', 'aria-hidden': 'true' }),
         phoneticBlock(card, adaptationFor(mod).phonetics),
         block('Frase', phraseEl),
-        block('Significa', h('p', {}, card.spanishMeaning)),
+        block('Significa', h('p', {}, card.meaning)),
       ),
       h('nav', { class: 'actions', 'aria-label': 'Siguiente paso' },
         h('a', { class: 'button button--primary', href: `#/m/${mod.id}/${index + 1}/practica` }, 'Practicar')),
@@ -48,13 +48,13 @@ export function renderListen(mod, index, courseBlock) {
 }
 
 /** Siempre 2 opciones: la correcta y la distractora del perfil. */
-function optionsFor(qc, { distractor, showGloss }) {
-  const list = [{ ...qc.distractors[distractor], isCorrect: false }];
-  list.splice(qc.correctPosition, 0, { ...qc.correct, isCorrect: true });
+function optionsFor(card, { distractor, showGloss }) {
+  const list = [{ ...card.options.distractors[distractor], isCorrect: false }];
+  list.splice(card.correctPosition, 0, { ...card.options.correct, isCorrect: true });
   return list.map((o) => ({ ...o, gloss: showGloss ? o.gloss : null }));
 }
 
-function optionRow(option, qc, onCorrect) {
+function optionRow(option, card, onCorrect) {
   const feedback = h('span', { hidden: true });
   const indicator = h('span', { class: 'option__indicator', 'aria-hidden': 'true' });
   const btn = h('button', { type: 'button', class: 'option' },
@@ -68,12 +68,12 @@ function optionRow(option, qc, onCorrect) {
     if (option.isCorrect) {
       btn.dataset.state = 'ok';
       indicator.replaceChildren(icon('check'));
-      feedback.textContent = qc.feedbackOk;
+      feedback.textContent = card.feedbackOk;
       onCorrect();
     } else {
       btn.dataset.state = 'review';
-      feedback.textContent = qc.feedbackRetry;
-      announce(qc.feedbackRetry);
+      feedback.textContent = card.feedbackRetry;
+      announce(card.feedbackRetry);
     }
   });
   // Una opción en inglés también se puede escuchar (RN-08).
@@ -83,32 +83,31 @@ function optionRow(option, qc, onCorrect) {
 
 export function renderPractice(mod, index, nextHref, courseBlock) {
   const card = mod.cards[index];
-  const qc = card.quickCheck;
   const adaptation = adaptationFor(mod);
   const next = h('a', { class: 'button button--primary', href: nextHref, hidden: true },
     index + 1 === mod.cards.length ? 'Ver el cierre' : 'Siguiente frase');
 
   const options = h('div', { class: 'options', role: 'group', 'aria-labelledby': 'question' });
-  optionsFor(qc, adaptation).forEach((o) => options.append(optionRow(o, qc, () => {
+  optionsFor(card, adaptation).forEach((o) => options.append(optionRow(o, card, () => {
     markCardDone(mod.id, card.id);
     options.querySelectorAll('.option').forEach((b) => { b.disabled = true; });
     next.hidden = false;
-    announce(qc.feedbackOk);
+    announce(card.feedbackOk);
     next.focus();
   })));
 
-  const listen = qc.type === 'listen';
+  const listen = card.practice === 'listen';
   return [
     header(mod, index + 1, 'Practicar'),
     h('main', { class: 'screen' },
       speechNotice(),
       h('section', { class: 'practice', 'aria-labelledby': 'question' },
         tag(courseBlock.shortTitle),
-        h('h1', { id: 'question', class: 'card-title', tabindex: '-1' }, qc.question),
-        playButton({ text: card.phrase, label: listen ? 'Escuchar la frase otra vez' : `Escuchar frase: ${card.phrase}`, size: 'small' }),
+        h('h1', { id: 'question', class: 'card-title', tabindex: '-1' }, card.question),
+        playButton({ text: card.audio, label: listen ? 'Escuchar la frase otra vez' : `Escuchar frase: ${card.phrase}`, size: 'small' }),
         // En las preguntas de oído la frase no se muestra escrita (RN-11).
         listen ? null : phrase(card),
-        adaptation.phonetics === 'always' ? block('Cómo suena', phonetic(card.phoneticEs)) : null,
+        adaptation.phonetics === 'always' ? block('Cómo suena', phonetic(card.phonetic)) : null,
         options),
       h('nav', { class: 'actions', 'aria-label': 'Siguiente paso' },
         next,

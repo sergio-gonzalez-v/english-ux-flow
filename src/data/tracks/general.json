@@ -1,0 +1,1244 @@
+{
+  "version": 3,
+  "profile": "general",
+  "blocks": [
+    {
+      "id": "dia-a-dia",
+      "title": "Día a día del rol",
+      "shortTitle": "Día a día",
+      "summary": "Da estado, pide contexto y coordina."
+    },
+    {
+      "id": "influencia",
+      "title": "Influencia y entrevistas",
+      "shortTitle": "Influencia",
+      "summary": "Aclara dudas y deja acuerdos por escrito."
+    }
+  ],
+  "modules": [
+    {
+      "id": "general-estatus-proyecto",
+      "block": "dia-a-dia",
+      "title": "Estatus de proyecto",
+      "objective": "Decir cómo va un proyecto en una frase.",
+      "soundFocus": "La r suave, sin vibrar",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "general-estatus-proyecto-1",
+          "phrase": "The project is on track.",
+          "audio": "The project is on track.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "project",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "on",
+              "role": "connector"
+            },
+            {
+              "text": "track.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de pró-yect is on trak",
+          "meaning": "El proyecto va según lo previsto.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "track",
+              "gloss": "buen camino",
+              "say": "track"
+            },
+            "distractors": {
+              "alto": {
+                "text": "fire",
+                "gloss": "fuego",
+                "say": "fire"
+              },
+              "medio": {
+                "text": "trap",
+                "gloss": "trampa",
+                "say": "trap"
+              },
+              "ligero": {
+                "text": "truck",
+                "gloss": "camión",
+                "say": "truck"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Track suena «trak».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «trak»."
+        },
+        {
+          "id": "general-estatus-proyecto-2",
+          "phrase": "We're two days behind schedule.",
+          "audio": "We're two days behind schedule.",
+          "tokens": [
+            {
+              "text": "We're",
+              "role": "neutral"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "days",
+              "role": "ux"
+            },
+            {
+              "text": "behind",
+              "role": "connector"
+            },
+            {
+              "text": "schedule.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uír tu déis bi-jáind ské-yul",
+          "meaning": "Vamos dos días atrasados.",
+          "practice": "context",
+          "question": "¿Qué comunicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Que hay un retraso"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que ya terminaron"
+              },
+              "medio": {
+                "text": "Que van adelantados"
+              },
+              "ligero": {
+                "text": "Que cambió el horario"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Van por detrás del plan.",
+          "feedbackRetry": "Fíjate en behind: van por detrás del plan."
+        },
+        {
+          "id": "general-estatus-proyecto-3",
+          "phrase": "The first part is done.",
+          "audio": "The first part is done.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "first",
+              "role": "neutral"
+            },
+            {
+              "text": "part",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "done.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "de ferst part is dan",
+          "meaning": "La primera parte está terminada.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "first",
+              "gloss": "primera",
+              "say": "first"
+            },
+            "distractors": {
+              "alto": {
+                "text": "last",
+                "gloss": "última",
+                "say": "last"
+              },
+              "medio": {
+                "text": "fast",
+                "gloss": "rápida",
+                "say": "fast"
+              },
+              "ligero": {
+                "text": "fist",
+                "gloss": "puño",
+                "say": "fist"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. First suena «ferst».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ferst»."
+        }
+      ]
+    },
+    {
+      "id": "general-pedir-contexto",
+      "block": "dia-a-dia",
+      "title": "Pedir contexto o aclaraciones",
+      "objective": "Ganar tiempo o pedir claridad en vivo.",
+      "soundFocus": "Conectores breves de 2 a 4 palabras",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "general-pedir-contexto-1",
+          "phrase": "Could you repeat that, please?",
+          "audio": "Could you repeat that, please?",
+          "tokens": [
+            {
+              "text": "Could",
+              "role": "connector"
+            },
+            {
+              "text": "you",
+              "role": "connector"
+            },
+            {
+              "text": "repeat",
+              "role": "action"
+            },
+            {
+              "text": "that,",
+              "role": "neutral"
+            },
+            {
+              "text": "please?",
+              "role": "connector"
+            }
+          ],
+          "phonetic": "cud iu ri-pít dat, plis",
+          "meaning": "¿Podrías repetirlo, por favor?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para pedir que lo digan otra vez"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para presentarte"
+              },
+              "medio": {
+                "text": "Para terminar la llamada"
+              },
+              "ligero": {
+                "text": "Para pedir que hablen más bajo"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Pedir que repitan es normal y profesional.",
+          "feedbackRetry": "Fíjate en repeat: pides que lo digan otra vez."
+        },
+        {
+          "id": "general-pedir-contexto-2",
+          "phrase": "Let me think for a second.",
+          "audio": "Let me think for a second.",
+          "tokens": [
+            {
+              "text": "Let",
+              "role": "connector"
+            },
+            {
+              "text": "me",
+              "role": "connector"
+            },
+            {
+              "text": "think",
+              "role": "action"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "a",
+              "role": "connector"
+            },
+            {
+              "text": "second.",
+              "role": "connector"
+            }
+          ],
+          "phonetic": "let mi zink for a sé-cond",
+          "meaning": "Déjame pensarlo un momento.",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para ganar tiempo antes de responder"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para saludar al equipo"
+              },
+              "medio": {
+                "text": "Para terminar la reunión"
+              },
+              "ligero": {
+                "text": "Para pedir que repitan la pregunta"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Te da unos segundos sin perder seguridad.",
+          "feedbackRetry": "Fíjate en think: te da un momento para pensar tu respuesta."
+        },
+        {
+          "id": "general-pedir-contexto-3",
+          "phrase": "Just to confirm, you mean Friday?",
+          "audio": "Just to confirm, you mean Friday?",
+          "tokens": [
+            {
+              "text": "Just",
+              "role": "connector"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "confirm,",
+              "role": "action"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "mean",
+              "role": "action"
+            },
+            {
+              "text": "Friday?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "yast tu con-férm, iu min frái-dei",
+          "meaning": "Solo para confirmar, ¿te refieres al viernes?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué oíste al inicio?",
+          "options": {
+            "correct": {
+              "text": "Just to confirm",
+              "gloss": "solo para confirmar",
+              "say": "Just to confirm"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Thank you all",
+                "gloss": "gracias a todos",
+                "say": "Thank you all"
+              },
+              "medio": {
+                "text": "Just in time",
+                "gloss": "justo a tiempo",
+                "say": "Just in time"
+              },
+              "ligero": {
+                "text": "Just to compare",
+                "gloss": "solo para comparar",
+                "say": "Just to compare"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Perfecto. Just to confirm te ayuda a comprobar que entendiste.",
+          "feedbackRetry": "Escucha otra vez el inicio: «yast tu con-férm»."
+        }
+      ]
+    },
+    {
+      "id": "general-coordinar-reuniones",
+      "block": "dia-a-dia",
+      "title": "Coordinar reuniones",
+      "objective": "Proponer un día y mover una reunión.",
+      "soundFocus": "La i larga de ee y ea",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "general-coordinar-reuniones-1",
+          "phrase": "Can we meet on Wednesday morning?",
+          "audio": "Can we meet on Wednesday morning?",
+          "tokens": [
+            {
+              "text": "Can",
+              "role": "connector"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "meet",
+              "role": "action"
+            },
+            {
+              "text": "on",
+              "role": "connector"
+            },
+            {
+              "text": "Wednesday",
+              "role": "neutral"
+            },
+            {
+              "text": "morning?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "can uí mit on uéns-dei mór-ning",
+          "meaning": "¿Podemos reunirnos el miércoles por la mañana?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "Wednesday",
+              "gloss": "miércoles",
+              "say": "Wednesday"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Friday",
+                "gloss": "viernes",
+                "say": "Friday"
+              },
+              "medio": {
+                "text": "Monday",
+                "gloss": "lunes",
+                "say": "Monday"
+              },
+              "ligero": {
+                "text": "wedding",
+                "gloss": "boda",
+                "say": "wedding"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Wednesday suena «uéns-dei».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «uéns-dei»."
+        },
+        {
+          "id": "general-coordinar-reuniones-2",
+          "phrase": "I have another meeting at three.",
+          "audio": "I have another meeting at three.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "have",
+              "role": "action"
+            },
+            {
+              "text": "another",
+              "role": "neutral"
+            },
+            {
+              "text": "meeting",
+              "role": "ux"
+            },
+            {
+              "text": "at",
+              "role": "connector"
+            },
+            {
+              "text": "three.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "ái jav a-nó-der mí-ting at zri",
+          "meaning": "Tengo otra reunión a las tres.",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para avisar que no puedes a esa hora"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para presentarte"
+              },
+              "medio": {
+                "text": "Para invitar a alguien"
+              },
+              "ligero": {
+                "text": "Para cancelar la reunión de las tres"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Ya tienes ese horario ocupado.",
+          "feedbackRetry": "Fíjate en another meeting: ya tienes ese horario ocupado."
+        },
+        {
+          "id": "general-coordinar-reuniones-3",
+          "phrase": "Let's move it to next week.",
+          "audio": "Let's move it to next week.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "move",
+              "role": "action"
+            },
+            {
+              "text": "it",
+              "role": "neutral"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "next",
+              "role": "neutral"
+            },
+            {
+              "text": "week.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "lets muv it tu nekst uík",
+          "meaning": "Pasémosla a la próxima semana.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "next",
+              "gloss": "próxima",
+              "say": "next"
+            },
+            "distractors": {
+              "alto": {
+                "text": "last",
+                "gloss": "pasada",
+                "say": "last"
+              },
+              "medio": {
+                "text": "best",
+                "gloss": "mejor",
+                "say": "best"
+              },
+              "ligero": {
+                "text": "text",
+                "gloss": "texto",
+                "say": "text"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Next suena «nekst».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «nekst»."
+        }
+      ]
+    },
+    {
+      "id": "general-resolver-malentendidos",
+      "block": "influencia",
+      "title": "Resolver malentendidos",
+      "objective": "Aclarar algo sin tensión.",
+      "soundFocus": "La th, con la lengua entre los dientes",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 0.75,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "general-resolver-malentendidos-1",
+          "phrase": "Sorry, I meant the other file.",
+          "audio": "Sorry, I meant the other file.",
+          "tokens": [
+            {
+              "text": "Sorry,",
+              "role": "neutral"
+            },
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "meant",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "other",
+              "role": "neutral"
+            },
+            {
+              "text": "file.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "só-ri ái ment de ó-der fáil",
+          "meaning": "Perdón, me refería al otro archivo.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "meant",
+              "gloss": "me refería",
+              "say": "meant"
+            },
+            "distractors": {
+              "alto": {
+                "text": "lost",
+                "gloss": "perdí",
+                "say": "lost"
+              },
+              "medio": {
+                "text": "sent",
+                "gloss": "envié",
+                "say": "sent"
+              },
+              "ligero": {
+                "text": "met",
+                "gloss": "conocí",
+                "say": "met"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Meant suena «ment».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ment»."
+        },
+        {
+          "id": "general-resolver-malentendidos-2",
+          "phrase": "Let me say it another way.",
+          "audio": "Let me say it another way.",
+          "tokens": [
+            {
+              "text": "Let",
+              "role": "neutral"
+            },
+            {
+              "text": "me",
+              "role": "neutral"
+            },
+            {
+              "text": "say",
+              "role": "action"
+            },
+            {
+              "text": "it",
+              "role": "neutral"
+            },
+            {
+              "text": "another",
+              "role": "neutral"
+            },
+            {
+              "text": "way.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "let mi séi it a-nó-der uéi",
+          "meaning": "Déjame decirlo de otra forma.",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para explicarlo mejor"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para terminar la llamada"
+              },
+              "medio": {
+                "text": "Para cambiar de opinión"
+              },
+              "ligero": {
+                "text": "Para pedir que lo expliquen"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Dices lo mismo con otras palabras.",
+          "feedbackRetry": "Fíjate en another way: dices lo mismo con otras palabras."
+        },
+        {
+          "id": "general-resolver-malentendidos-3",
+          "phrase": "Did I understand you correctly?",
+          "audio": "Did I understand you correctly?",
+          "tokens": [
+            {
+              "text": "Did",
+              "role": "connector"
+            },
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "understand",
+              "role": "action"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "correctly?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "did ái an-der-stánd iu co-rékt-li",
+          "meaning": "¿Te entendí correctamente?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "correctly",
+              "gloss": "correctamente",
+              "say": "correctly"
+            },
+            "distractors": {
+              "alto": {
+                "text": "today",
+                "gloss": "hoy",
+                "say": "today"
+              },
+              "medio": {
+                "text": "quickly",
+                "gloss": "rápidamente",
+                "say": "quickly"
+              },
+              "ligero": {
+                "text": "directly",
+                "gloss": "directamente",
+                "say": "directly"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Correctly suena «co-rékt-li».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «co-rékt-li»."
+        }
+      ]
+    },
+    {
+      "id": "general-documentar-acuerdos",
+      "block": "influencia",
+      "title": "Documentar acuerdos",
+      "objective": "Dejar por escrito lo que se decidió.",
+      "soundFocus": "La i larga de ee y ea",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "general-documentar-acuerdos-1",
+          "phrase": "I'll write down what we decided.",
+          "audio": "I'll write down what we decided.",
+          "tokens": [
+            {
+              "text": "I'll",
+              "role": "neutral"
+            },
+            {
+              "text": "write",
+              "role": "action"
+            },
+            {
+              "text": "down",
+              "role": "neutral"
+            },
+            {
+              "text": "what",
+              "role": "neutral"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "decided.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "áil ráit dáun uát uí di-sái-did",
+          "meaning": "Voy a anotar lo que decidimos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "decided",
+              "gloss": "decidimos",
+              "say": "decided"
+            },
+            "distractors": {
+              "alto": {
+                "text": "lost",
+                "gloss": "perdimos",
+                "say": "lost"
+              },
+              "medio": {
+                "text": "described",
+                "gloss": "describimos",
+                "say": "described"
+              },
+              "ligero": {
+                "text": "divided",
+                "gloss": "dividimos",
+                "say": "divided"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Decided suena «di-sái-did».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «di-sái-did»."
+        },
+        {
+          "id": "general-documentar-acuerdos-2",
+          "phrase": "Please check my notes for mistakes.",
+          "audio": "Please check my notes for mistakes.",
+          "tokens": [
+            {
+              "text": "Please",
+              "role": "neutral"
+            },
+            {
+              "text": "check",
+              "role": "action"
+            },
+            {
+              "text": "my",
+              "role": "neutral"
+            },
+            {
+              "text": "notes",
+              "role": "ux"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "mistakes.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "plis chec mái nóuts for mis-téiks",
+          "meaning": "Revisa si hay errores en mis notas, por favor.",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para que alguien confirme lo escrito"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para pedir un aumento"
+              },
+              "medio": {
+                "text": "Para que alguien tome notas"
+              },
+              "ligero": {
+                "text": "Para compartir las notas sin cambios"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Pides una revisión.",
+          "feedbackRetry": "Fíjate en check: pides una revisión."
+        },
+        {
+          "id": "general-documentar-acuerdos-3",
+          "phrase": "We agreed on three main points.",
+          "audio": "We agreed on three main points.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "agreed",
+              "role": "action"
+            },
+            {
+              "text": "on",
+              "role": "connector"
+            },
+            {
+              "text": "three",
+              "role": "neutral"
+            },
+            {
+              "text": "main",
+              "role": "neutral"
+            },
+            {
+              "text": "points.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí a-gríd on zri méin póints",
+          "meaning": "Acordamos tres puntos principales.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "points",
+              "gloss": "puntos",
+              "say": "points"
+            },
+            "distractors": {
+              "alto": {
+                "text": "doors",
+                "gloss": "puertas",
+                "say": "doors"
+              },
+              "medio": {
+                "text": "prices",
+                "gloss": "precios",
+                "say": "prices"
+              },
+              "ligero": {
+                "text": "paints",
+                "gloss": "pinturas",
+                "say": "paints"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Points suena «póints».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «póints»."
+        }
+      ]
+    },
+    {
+      "id": "general-seguimiento-reunion",
+      "block": "influencia",
+      "title": "Seguimiento post-reunión",
+      "objective": "Compartir notas y preguntar cómo va algo.",
+      "soundFocus": "La h soplada, como una j suave",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "general-seguimiento-reunion-1",
+          "phrase": "Here are the notes from today.",
+          "audio": "Here are the notes from today.",
+          "tokens": [
+            {
+              "text": "Here",
+              "role": "neutral"
+            },
+            {
+              "text": "are",
+              "role": "neutral"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "notes",
+              "role": "ux"
+            },
+            {
+              "text": "from",
+              "role": "connector"
+            },
+            {
+              "text": "today.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "jir ar de nóuts from tu-déi",
+          "meaning": "Aquí están las notas de hoy.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "notes",
+              "gloss": "notas",
+              "say": "notes"
+            },
+            "distractors": {
+              "alto": {
+                "text": "photos",
+                "gloss": "fotos",
+                "say": "photos"
+              },
+              "medio": {
+                "text": "votes",
+                "gloss": "votos",
+                "say": "votes"
+              },
+              "ligero": {
+                "text": "nodes",
+                "gloss": "nodos",
+                "say": "nodes"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Notes suena «nóuts».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «nóuts»."
+        },
+        {
+          "id": "general-seguimiento-reunion-2",
+          "phrase": "Just checking in on this task.",
+          "audio": "Just checking in on this task.",
+          "tokens": [
+            {
+              "text": "Just",
+              "role": "neutral"
+            },
+            {
+              "text": "checking",
+              "role": "action"
+            },
+            {
+              "text": "in",
+              "role": "neutral"
+            },
+            {
+              "text": "on",
+              "role": "connector"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "task.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "yast ché-king in on dis task",
+          "meaning": "Solo quería saber cómo va esta tarea.",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para preguntar cómo va algo"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para entrar a un hotel"
+              },
+              "medio": {
+                "text": "Para entregar una tarea"
+              },
+              "ligero": {
+                "text": "Para quejarte de un retraso"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Preguntas con amabilidad cómo va.",
+          "feedbackRetry": "Fíjate en checking in: preguntas con amabilidad cómo va."
+        },
+        {
+          "id": "general-seguimiento-reunion-3",
+          "phrase": "Did you have time to review it?",
+          "audio": "Did you have time to review it?",
+          "tokens": [
+            {
+              "text": "Did",
+              "role": "connector"
+            },
+            {
+              "text": "you",
+              "role": "neutral"
+            },
+            {
+              "text": "have",
+              "role": "action"
+            },
+            {
+              "text": "time",
+              "role": "ux"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "review",
+              "role": "action"
+            },
+            {
+              "text": "it?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "did iu jav táim tu ri-viú it",
+          "meaning": "¿Tuviste tiempo de revisarlo?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "review",
+              "gloss": "revisar",
+              "say": "review"
+            },
+            "distractors": {
+              "alto": {
+                "text": "paint",
+                "gloss": "pintar",
+                "say": "paint"
+              },
+              "medio": {
+                "text": "renew",
+                "gloss": "renovar",
+                "say": "renew"
+              },
+              "ligero": {
+                "text": "remove",
+                "gloss": "quitar",
+                "say": "remove"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Review suena «ri-viú».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ri-viú»."
+        }
+      ]
+    }
+  ]
+}

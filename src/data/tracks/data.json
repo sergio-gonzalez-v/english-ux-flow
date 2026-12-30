@@ -1,0 +1,1252 @@
+{
+  "version": 3,
+  "profile": "data",
+  "blocks": [
+    {
+      "id": "dia-a-dia",
+      "title": "Día a día del rol",
+      "shortTitle": "Día a día",
+      "summary": "Mide, lee resultados y compara versiones."
+    },
+    {
+      "id": "influencia",
+      "title": "Influencia y entrevistas",
+      "shortTitle": "Influencia",
+      "summary": "Cuida la calidad y cuenta historias con datos."
+    }
+  ],
+  "modules": [
+    {
+      "id": "data-eventos-tracking",
+      "block": "dia-a-dia",
+      "title": "Definición de eventos y tracking",
+      "objective": "Acordar qué medir y para qué.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "data-eventos-tracking-1",
+          "phrase": "We track every click on checkout.",
+          "audio": "We track every click on checkout.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "track",
+              "role": "action"
+            },
+            {
+              "text": "every",
+              "role": "neutral"
+            },
+            {
+              "text": "click",
+              "role": "ux"
+            },
+            {
+              "text": "on",
+              "role": "connector"
+            },
+            {
+              "text": "checkout.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí trak é-vri clik on ché-kaut",
+          "meaning": "Registramos cada clic en el pago.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "track",
+              "gloss": "registramos",
+              "say": "track"
+            },
+            "distractors": {
+              "alto": {
+                "text": "hide",
+                "gloss": "ocultamos",
+                "say": "hide"
+              },
+              "medio": {
+                "text": "trust",
+                "gloss": "confiamos",
+                "say": "trust"
+              },
+              "ligero": {
+                "text": "truck",
+                "gloss": "camión",
+                "say": "truck"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Track suena «trak».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «trak»."
+        },
+        {
+          "id": "data-eventos-tracking-2",
+          "phrase": "What question will this event answer?",
+          "audio": "What question will this event answer?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "question",
+              "role": "ux"
+            },
+            {
+              "text": "will",
+              "role": "neutral"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "event",
+              "role": "ux"
+            },
+            {
+              "text": "answer?",
+              "role": "action"
+            }
+          ],
+          "phonetic": "uát cués-chon uíl dis i-vént án-ser",
+          "meaning": "¿Qué pregunta responderá este evento?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para saber si medirlo es útil"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para invitar a una fiesta"
+              },
+              "medio": {
+                "text": "Para saber quién lo programa"
+              },
+              "ligero": {
+                "text": "Para saber cuántos clics hubo"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Buscas para qué sirve el dato.",
+          "feedbackRetry": "Fíjate en question: buscas para qué sirve el dato."
+        },
+        {
+          "id": "data-eventos-tracking-3",
+          "phrase": "This event has the wrong name.",
+          "audio": "This event has the wrong name.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "event",
+              "role": "ux"
+            },
+            {
+              "text": "has",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "wrong",
+              "role": "neutral"
+            },
+            {
+              "text": "name.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis i-vént jas de rong néim",
+          "meaning": "Este evento tiene el nombre equivocado.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "wrong",
+              "gloss": "equivocado",
+              "say": "wrong"
+            },
+            "distractors": {
+              "alto": {
+                "text": "new",
+                "gloss": "nuevo",
+                "say": "new"
+              },
+              "medio": {
+                "text": "strong",
+                "gloss": "fuerte",
+                "say": "strong"
+              },
+              "ligero": {
+                "text": "long",
+                "gloss": "largo",
+                "say": "long"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Wrong suena «rong».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «rong»."
+        }
+      ]
+    },
+    {
+      "id": "data-lectura-dashboards",
+      "block": "dia-a-dia",
+      "title": "Lectura de dashboards",
+      "objective": "Contar qué subió, qué bajó y cuándo.",
+      "soundFocus": "La sh y la ch, dos sonidos distintos",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "data-lectura-dashboards-1",
+          "phrase": "Sales went up in March.",
+          "audio": "Sales went up in March.",
+          "tokens": [
+            {
+              "text": "Sales",
+              "role": "ux"
+            },
+            {
+              "text": "went",
+              "role": "action"
+            },
+            {
+              "text": "up",
+              "role": "neutral"
+            },
+            {
+              "text": "in",
+              "role": "connector"
+            },
+            {
+              "text": "March.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "séils uént ap in march",
+          "meaning": "Las ventas subieron en marzo.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "March",
+              "gloss": "marzo",
+              "say": "March"
+            },
+            "distractors": {
+              "alto": {
+                "text": "June",
+                "gloss": "junio",
+                "say": "June"
+              },
+              "medio": {
+                "text": "much",
+                "gloss": "mucho",
+                "say": "much"
+              },
+              "ligero": {
+                "text": "match",
+                "gloss": "partido",
+                "say": "match"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. March suena «march».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «march»."
+        },
+        {
+          "id": "data-lectura-dashboards-2",
+          "phrase": "This chart compares two months.",
+          "audio": "This chart compares two months.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "chart",
+              "role": "ux"
+            },
+            {
+              "text": "compares",
+              "role": "action"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "months.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis chart com-pérs tu manzs",
+          "meaning": "Este gráfico compara dos meses.",
+          "practice": "context",
+          "question": "¿Qué explicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Qué se ve en el gráfico"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Quién hizo el gráfico"
+              },
+              "medio": {
+                "text": "Por qué cambió el resultado"
+              },
+              "ligero": {
+                "text": "Qué pasará el próximo mes"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Pone dos meses lado a lado.",
+          "feedbackRetry": "Fíjate en compares: pone dos meses lado a lado."
+        },
+        {
+          "id": "data-lectura-dashboards-3",
+          "phrase": "The line drops after the weekend.",
+          "audio": "The line drops after the weekend.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "line",
+              "role": "ux"
+            },
+            {
+              "text": "drops",
+              "role": "action"
+            },
+            {
+              "text": "after",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "weekend.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de láin drops áf-ter de uík-end",
+          "meaning": "La línea baja después del fin de semana.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "drops",
+              "gloss": "baja",
+              "say": "drops"
+            },
+            "distractors": {
+              "alto": {
+                "text": "grows",
+                "gloss": "crece",
+                "say": "grows"
+              },
+              "medio": {
+                "text": "starts",
+                "gloss": "empieza",
+                "say": "starts"
+              },
+              "ligero": {
+                "text": "stops",
+                "gloss": "se detiene",
+                "say": "stops"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Drops suena «drops».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «drops»."
+        }
+      ]
+    },
+    {
+      "id": "data-pruebas-ab",
+      "block": "dia-a-dia",
+      "title": "Pruebas A/B",
+      "objective": "Explicar qué versión ganó y si es seguro.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "data-pruebas-ab-1",
+          "phrase": "Version B won by four points.",
+          "audio": "Version B won by four points.",
+          "tokens": [
+            {
+              "text": "Version",
+              "role": "ux"
+            },
+            {
+              "text": "B",
+              "role": "neutral"
+            },
+            {
+              "text": "won",
+              "role": "action"
+            },
+            {
+              "text": "by",
+              "role": "connector"
+            },
+            {
+              "text": "four",
+              "role": "neutral"
+            },
+            {
+              "text": "points.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "vér-shon bi uán bai for póints",
+          "meaning": "La versión B ganó por cuatro puntos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "won",
+              "gloss": "ganó",
+              "say": "won"
+            },
+            "distractors": {
+              "alto": {
+                "text": "lost",
+                "gloss": "perdió",
+                "say": "lost"
+              },
+              "medio": {
+                "text": "went",
+                "gloss": "fue",
+                "say": "went"
+              },
+              "ligero": {
+                "text": "want",
+                "gloss": "querer",
+                "say": "want"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Won suena «uán».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «uán»."
+        },
+        {
+          "id": "data-pruebas-ab-2",
+          "phrase": "We need more users to decide.",
+          "audio": "We need more users to decide.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "need",
+              "role": "action"
+            },
+            {
+              "text": "more",
+              "role": "neutral"
+            },
+            {
+              "text": "users",
+              "role": "ux"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "decide.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "uí nid mor iú-sers tu di-sáid",
+          "meaning": "Necesitamos más usuarios para decidir.",
+          "practice": "context",
+          "question": "¿Qué explicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Que aún faltan datos"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que hay que contratar gente"
+              },
+              "medio": {
+                "text": "Que ya hay un ganador"
+              },
+              "ligero": {
+                "text": "Que las dos versiones empataron"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. La muestra todavía es pequeña.",
+          "feedbackRetry": "Fíjate en need more users: la muestra todavía es pequeña."
+        },
+        {
+          "id": "data-pruebas-ab-3",
+          "phrase": "The test ran for two weeks.",
+          "audio": "The test ran for two weeks.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "test",
+              "role": "ux"
+            },
+            {
+              "text": "ran",
+              "role": "action"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "weeks.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de test ran for tu uíks",
+          "meaning": "La prueba duró dos semanas.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "weeks",
+              "gloss": "semanas",
+              "say": "weeks"
+            },
+            "distractors": {
+              "alto": {
+                "text": "months",
+                "gloss": "meses",
+                "say": "months"
+              },
+              "medio": {
+                "text": "works",
+                "gloss": "trabajos",
+                "say": "works"
+              },
+              "ligero": {
+                "text": "wings",
+                "gloss": "alas",
+                "say": "wings"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Weeks suena «uíks».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «uíks»."
+        }
+      ]
+    },
+    {
+      "id": "data-calidad-datos",
+      "block": "influencia",
+      "title": "Calidad y consistencia de datos",
+      "objective": "Avisar cuando un dato no es confiable.",
+      "soundFocus": "La r suave, sin vibrar",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "data-calidad-datos-1",
+          "phrase": "These two numbers don't match.",
+          "audio": "These two numbers don't match.",
+          "tokens": [
+            {
+              "text": "These",
+              "role": "neutral"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "numbers",
+              "role": "ux"
+            },
+            {
+              "text": "don't",
+              "role": "connector"
+            },
+            {
+              "text": "match.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "dis tu nám-bers dóunt match",
+          "meaning": "Estos dos números no coinciden.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "match",
+              "gloss": "coinciden",
+              "say": "match"
+            },
+            "distractors": {
+              "alto": {
+                "text": "move",
+                "gloss": "se mueven",
+                "say": "move"
+              },
+              "medio": {
+                "text": "mix",
+                "gloss": "se mezclan",
+                "say": "mix"
+              },
+              "ligero": {
+                "text": "much",
+                "gloss": "mucho",
+                "say": "much"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Match suena «match».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «match»."
+        },
+        {
+          "id": "data-calidad-datos-2",
+          "phrase": "Don't use this data yet.",
+          "audio": "Don't use this data yet.",
+          "tokens": [
+            {
+              "text": "Don't",
+              "role": "connector"
+            },
+            {
+              "text": "use",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "data",
+              "role": "ux"
+            },
+            {
+              "text": "yet.",
+              "role": "connector"
+            }
+          ],
+          "phonetic": "dóunt iús dis déi-ta iét",
+          "meaning": "No uses estos datos todavía.",
+          "practice": "context",
+          "question": "¿Qué avisas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Que los datos aún no están listos"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que la reunión cambió"
+              },
+              "medio": {
+                "text": "Que los datos ya están listos"
+              },
+              "ligero": {
+                "text": "Que los datos son secretos"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Todavía no, quizá después.",
+          "feedbackRetry": "Fíjate en yet: todavía no, quizá después."
+        },
+        {
+          "id": "data-calidad-datos-3",
+          "phrase": "We're missing data from last Tuesday.",
+          "audio": "We're missing data from last Tuesday.",
+          "tokens": [
+            {
+              "text": "We're",
+              "role": "neutral"
+            },
+            {
+              "text": "missing",
+              "role": "action"
+            },
+            {
+              "text": "data",
+              "role": "ux"
+            },
+            {
+              "text": "from",
+              "role": "connector"
+            },
+            {
+              "text": "last",
+              "role": "neutral"
+            },
+            {
+              "text": "Tuesday.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uír mí-sing déi-ta from last tiús-dei",
+          "meaning": "Nos faltan datos del martes pasado.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "Tuesday",
+              "gloss": "martes",
+              "say": "Tuesday"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Friday",
+                "gloss": "viernes",
+                "say": "Friday"
+              },
+              "medio": {
+                "text": "Sunday",
+                "gloss": "domingo",
+                "say": "Sunday"
+              },
+              "ligero": {
+                "text": "Thursday",
+                "gloss": "jueves",
+                "say": "Thursday"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Tuesday suena «tiús-dei».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «tiús-dei»."
+        }
+      ]
+    },
+    {
+      "id": "data-storytelling-datos",
+      "block": "influencia",
+      "title": "Storytelling con datos",
+      "objective": "Pasar del número a la historia.",
+      "soundFocus": "La s al inicio, sin decir «es»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "data-storytelling-datos-1",
+          "phrase": "Let me start with the answer.",
+          "audio": "Let me start with the answer.",
+          "tokens": [
+            {
+              "text": "Let",
+              "role": "neutral"
+            },
+            {
+              "text": "me",
+              "role": "neutral"
+            },
+            {
+              "text": "start",
+              "role": "action"
+            },
+            {
+              "text": "with",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "answer.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "let mi start uid de án-ser",
+          "meaning": "Déjame empezar por la respuesta.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "start",
+              "gloss": "empezar",
+              "say": "start"
+            },
+            "distractors": {
+              "alto": {
+                "text": "finish",
+                "gloss": "terminar",
+                "say": "finish"
+              },
+              "medio": {
+                "text": "stay",
+                "gloss": "quedarme",
+                "say": "stay"
+              },
+              "ligero": {
+                "text": "stand",
+                "gloss": "estar de pie",
+                "say": "stand"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Start suena «start».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «start»."
+        },
+        {
+          "id": "data-storytelling-datos-2",
+          "phrase": "This means customers trust us more.",
+          "audio": "This means customers trust us more.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "means",
+              "role": "action"
+            },
+            {
+              "text": "customers",
+              "role": "ux"
+            },
+            {
+              "text": "trust",
+              "role": "action"
+            },
+            {
+              "text": "us",
+              "role": "neutral"
+            },
+            {
+              "text": "more.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "dis mins cás-to-mers trast as mor",
+          "meaning": "Esto significa que los clientes confían más en nosotros.",
+          "practice": "context",
+          "question": "¿Qué haces con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Explicar qué significa el dato"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Pedir un descuento"
+              },
+              "medio": {
+                "text": "Leer el dato tal cual"
+              },
+              "ligero": {
+                "text": "Decir cómo se calculó"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Pasas del número a su significado.",
+          "feedbackRetry": "Fíjate en this means: pasas del número a su significado."
+        },
+        {
+          "id": "data-storytelling-datos-3",
+          "phrase": "One number tells the whole story.",
+          "audio": "One number tells the whole story.",
+          "tokens": [
+            {
+              "text": "One",
+              "role": "neutral"
+            },
+            {
+              "text": "number",
+              "role": "ux"
+            },
+            {
+              "text": "tells",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "whole",
+              "role": "neutral"
+            },
+            {
+              "text": "story.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uán nám-ber tels de jóul stó-ri",
+          "meaning": "Un solo número cuenta toda la historia.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "story",
+              "gloss": "historia",
+              "say": "story"
+            },
+            "distractors": {
+              "alto": {
+                "text": "joke",
+                "gloss": "broma",
+                "say": "joke"
+              },
+              "medio": {
+                "text": "store",
+                "gloss": "tienda",
+                "say": "store"
+              },
+              "ligero": {
+                "text": "history",
+                "gloss": "historia del pasado",
+                "say": "history"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Story suena «stó-ri».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «stó-ri»."
+        }
+      ]
+    },
+    {
+      "id": "data-priorizacion-analisis",
+      "block": "influencia",
+      "title": "Priorización de análisis",
+      "objective": "Elegir qué análisis ayuda a decidir.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "data-priorizacion-analisis-1",
+          "phrase": "What decision depends on this?",
+          "audio": "What decision depends on this?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "decision",
+              "role": "ux"
+            },
+            {
+              "text": "depends",
+              "role": "action"
+            },
+            {
+              "text": "on",
+              "role": "connector"
+            },
+            {
+              "text": "this?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uát di-sí-shon di-pénds on dis",
+          "meaning": "¿Qué decisión depende de esto?",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "decision",
+              "gloss": "decisión",
+              "say": "decision"
+            },
+            "distractors": {
+              "alto": {
+                "text": "color",
+                "gloss": "color",
+                "say": "color"
+              },
+              "medio": {
+                "text": "position",
+                "gloss": "posición",
+                "say": "position"
+              },
+              "ligero": {
+                "text": "division",
+                "gloss": "división",
+                "say": "division"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Decision suena «di-sí-shon».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «di-sí-shon»."
+        },
+        {
+          "id": "data-priorizacion-analisis-2",
+          "phrase": "I can send a quick estimate first.",
+          "audio": "I can send a quick estimate first.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "can",
+              "role": "neutral"
+            },
+            {
+              "text": "send",
+              "role": "action"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "quick",
+              "role": "neutral"
+            },
+            {
+              "text": "estimate",
+              "role": "ux"
+            },
+            {
+              "text": "first.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "ái can send a cuík és-ti-met ferst",
+          "meaning": "Primero puedo enviar una estimación rápida.",
+          "practice": "context",
+          "question": "¿Qué ofreces con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Un dato aproximado pronto"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Un café"
+              },
+              "medio": {
+                "text": "Un análisis completo hoy"
+              },
+              "ligero": {
+                "text": "Un dato exacto más tarde"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Es rápido y aproximado.",
+          "feedbackRetry": "Fíjate en quick estimate: es rápido y aproximado."
+        },
+        {
+          "id": "data-priorizacion-analisis-3",
+          "phrase": "This analysis can wait until Monday.",
+          "audio": "This analysis can wait until Monday.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "analysis",
+              "role": "ux"
+            },
+            {
+              "text": "can",
+              "role": "neutral"
+            },
+            {
+              "text": "wait",
+              "role": "action"
+            },
+            {
+              "text": "until",
+              "role": "connector"
+            },
+            {
+              "text": "Monday.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "dis a-ná-li-sis can uéit an-tíl mán-dei",
+          "meaning": "Este análisis puede esperar hasta el lunes.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "wait",
+              "gloss": "esperar",
+              "say": "wait"
+            },
+            "distractors": {
+              "alto": {
+                "text": "start",
+                "gloss": "empezar",
+                "say": "start"
+              },
+              "medio": {
+                "text": "walk",
+                "gloss": "caminar",
+                "say": "walk"
+              },
+              "ligero": {
+                "text": "wet",
+                "gloss": "mojado",
+                "say": "wet"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Wait suena «uéit».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «uéit»."
+        }
+      ]
+    }
+  ]
+}

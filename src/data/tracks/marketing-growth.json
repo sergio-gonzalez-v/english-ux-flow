@@ -1,0 +1,1244 @@
+{
+  "version": 3,
+  "profile": "marketing-growth",
+  "blocks": [
+    {
+      "id": "dia-a-dia",
+      "title": "Día a día del rol",
+      "shortTitle": "Día a día",
+      "summary": "Prueba canales, páginas y campañas."
+    },
+    {
+      "id": "influencia",
+      "title": "Influencia y entrevistas",
+      "shortTitle": "Influencia",
+      "summary": "Retén clientes y presenta resultados."
+    }
+  ],
+  "modules": [
+    {
+      "id": "marketing-growth-experimentos-adquisicion",
+      "block": "dia-a-dia",
+      "title": "Experimentos de adquisición",
+      "objective": "Probar canales y públicos nuevos.",
+      "soundFocus": "La sh y la ch, dos sonidos distintos",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "marketing-growth-experimentos-adquisicion-1",
+          "phrase": "We tested two ads last week.",
+          "audio": "We tested two ads last week.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "tested",
+              "role": "action"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "ads",
+              "role": "ux"
+            },
+            {
+              "text": "last",
+              "role": "neutral"
+            },
+            {
+              "text": "week.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí tés-tid tu ads last uík",
+          "meaning": "Probamos dos anuncios la semana pasada.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "ads",
+              "gloss": "anuncios",
+              "say": "ads"
+            },
+            "distractors": {
+              "alto": {
+                "text": "emails",
+                "gloss": "correos",
+                "say": "emails"
+              },
+              "medio": {
+                "text": "apps",
+                "gloss": "aplicaciones",
+                "say": "apps"
+              },
+              "ligero": {
+                "text": "odds",
+                "gloss": "probabilidades",
+                "say": "odds"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Ads suena «ads».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ads»."
+        },
+        {
+          "id": "marketing-growth-experimentos-adquisicion-2",
+          "phrase": "This channel brings cheaper customers.",
+          "audio": "This channel brings cheaper customers.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "channel",
+              "role": "ux"
+            },
+            {
+              "text": "brings",
+              "role": "action"
+            },
+            {
+              "text": "cheaper",
+              "role": "neutral"
+            },
+            {
+              "text": "customers.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis chá-nel brings chí-per cás-to-mers",
+          "meaning": "Este canal trae clientes a menor costo.",
+          "practice": "context",
+          "question": "¿Qué destacas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Que el canal cuesta menos"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que el canal es bonito"
+              },
+              "medio": {
+                "text": "Que el canal trae más clientes"
+              },
+              "ligero": {
+                "text": "Que los clientes gastan menos"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Hablas de un costo más bajo.",
+          "feedbackRetry": "Fíjate en cheaper: hablas de un costo más bajo."
+        },
+        {
+          "id": "marketing-growth-experimentos-adquisicion-3",
+          "phrase": "Let's try a new audience first.",
+          "audio": "Let's try a new audience first.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "try",
+              "role": "action"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "new",
+              "role": "neutral"
+            },
+            {
+              "text": "audience",
+              "role": "ux"
+            },
+            {
+              "text": "first.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "lets trái a niú ó-di-ens ferst",
+          "meaning": "Probemos primero con un público nuevo.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "audience",
+              "gloss": "público",
+              "say": "audience"
+            },
+            "distractors": {
+              "alto": {
+                "text": "office",
+                "gloss": "oficina",
+                "say": "office"
+              },
+              "medio": {
+                "text": "evidence",
+                "gloss": "evidencia",
+                "say": "evidence"
+              },
+              "ligero": {
+                "text": "ambience",
+                "gloss": "ambiente",
+                "say": "ambience"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Audience suena «ó-di-ens».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ó-di-ens»."
+        }
+      ]
+    },
+    {
+      "id": "marketing-growth-optimizacion-conversion",
+      "block": "dia-a-dia",
+      "title": "Optimización de conversión",
+      "objective": "Encontrar dónde se va la gente y por qué.",
+      "soundFocus": "La s del final, siempre clara",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "marketing-growth-optimizacion-conversion-1",
+          "phrase": "The form has too many fields.",
+          "audio": "The form has too many fields.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "form",
+              "role": "ux"
+            },
+            {
+              "text": "has",
+              "role": "action"
+            },
+            {
+              "text": "too",
+              "role": "neutral"
+            },
+            {
+              "text": "many",
+              "role": "neutral"
+            },
+            {
+              "text": "fields.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de form jas tu mé-ni fílds",
+          "meaning": "El formulario tiene demasiados campos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "fields",
+              "gloss": "campos",
+              "say": "fields"
+            },
+            "distractors": {
+              "alto": {
+                "text": "photos",
+                "gloss": "fotos",
+                "say": "photos"
+              },
+              "medio": {
+                "text": "files",
+                "gloss": "archivos",
+                "say": "files"
+              },
+              "ligero": {
+                "text": "shields",
+                "gloss": "escudos",
+                "say": "shields"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Fields suena «fílds».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «fílds»."
+        },
+        {
+          "id": "marketing-growth-optimizacion-conversion-2",
+          "phrase": "People leave before they pay.",
+          "audio": "People leave before they pay.",
+          "tokens": [
+            {
+              "text": "People",
+              "role": "ux"
+            },
+            {
+              "text": "leave",
+              "role": "action"
+            },
+            {
+              "text": "before",
+              "role": "connector"
+            },
+            {
+              "text": "they",
+              "role": "neutral"
+            },
+            {
+              "text": "pay.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "pí-pol liv bi-fór déi péi",
+          "meaning": "La gente se va antes de pagar.",
+          "practice": "context",
+          "question": "¿Qué problema cuentas?",
+          "options": {
+            "correct": {
+              "text": "Que abandonan antes de comprar"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que la tienda está cerrada"
+              },
+              "medio": {
+                "text": "Que pagan muy tarde"
+              },
+              "ligero": {
+                "text": "Que piden devoluciones"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Se van antes de terminar.",
+          "feedbackRetry": "Fíjate en leave before: se van antes de terminar."
+        },
+        {
+          "id": "marketing-growth-optimizacion-conversion-3",
+          "phrase": "A shorter page converts better.",
+          "audio": "A shorter page converts better.",
+          "tokens": [
+            {
+              "text": "A",
+              "role": "neutral"
+            },
+            {
+              "text": "shorter",
+              "role": "neutral"
+            },
+            {
+              "text": "page",
+              "role": "ux"
+            },
+            {
+              "text": "converts",
+              "role": "action"
+            },
+            {
+              "text": "better.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "a shór-ter péich con-vérts bé-ter",
+          "meaning": "Una página más corta convierte mejor.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "shorter",
+              "gloss": "más corta",
+              "say": "shorter"
+            },
+            "distractors": {
+              "alto": {
+                "text": "blue",
+                "gloss": "azul",
+                "say": "blue"
+              },
+              "medio": {
+                "text": "smarter",
+                "gloss": "más inteligente",
+                "say": "smarter"
+              },
+              "ligero": {
+                "text": "sharper",
+                "gloss": "más afilada",
+                "say": "sharper"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Shorter suena «shór-ter».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «shór-ter»."
+        }
+      ]
+    },
+    {
+      "id": "marketing-growth-performance-campanas",
+      "block": "dia-a-dia",
+      "title": "Performance de campañas",
+      "objective": "Explicar cómo va una campaña y qué cambiar.",
+      "soundFocus": "La c fuerte al inicio, como una k con aire",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "marketing-growth-performance-campanas-1",
+          "phrase": "This campaign beat our target.",
+          "audio": "This campaign beat our target.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "campaign",
+              "role": "ux"
+            },
+            {
+              "text": "beat",
+              "role": "action"
+            },
+            {
+              "text": "our",
+              "role": "neutral"
+            },
+            {
+              "text": "target.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis cam-péin bit áu-er tár-guet",
+          "meaning": "Esta campaña superó nuestra meta.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "beat",
+              "gloss": "superó",
+              "say": "beat"
+            },
+            "distractors": {
+              "alto": {
+                "text": "missed",
+                "gloss": "no alcanzó",
+                "say": "missed"
+              },
+              "medio": {
+                "text": "built",
+                "gloss": "construyó",
+                "say": "built"
+              },
+              "ligero": {
+                "text": "bit",
+                "gloss": "mordió",
+                "say": "bit"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Beat suena «bit».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «bit»."
+        },
+        {
+          "id": "marketing-growth-performance-campanas-2",
+          "phrase": "Clicks are up, but sales aren't.",
+          "audio": "Clicks are up, but sales aren't.",
+          "tokens": [
+            {
+              "text": "Clicks",
+              "role": "ux"
+            },
+            {
+              "text": "are",
+              "role": "neutral"
+            },
+            {
+              "text": "up,",
+              "role": "neutral"
+            },
+            {
+              "text": "but",
+              "role": "connector"
+            },
+            {
+              "text": "sales",
+              "role": "ux"
+            },
+            {
+              "text": "aren't.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "cliks ar ap bat séils arnt",
+          "meaning": "Suben los clics, pero no las ventas.",
+          "practice": "context",
+          "question": "¿Qué comunicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Que el interés no llega a compra"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que cambió el logo"
+              },
+              "medio": {
+                "text": "Que todo va mejor"
+              },
+              "ligero": {
+                "text": "Que bajaron los clics"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Marca la diferencia entre clics y ventas.",
+          "feedbackRetry": "Fíjate en but: marca la diferencia entre clics y ventas."
+        },
+        {
+          "id": "marketing-growth-performance-campanas-3",
+          "phrase": "Let's move budget to this channel.",
+          "audio": "Let's move budget to this channel.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "move",
+              "role": "action"
+            },
+            {
+              "text": "budget",
+              "role": "ux"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "channel.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "lets muv bá-chet tu dis chá-nel",
+          "meaning": "Pasemos presupuesto a este canal.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "move",
+              "gloss": "mover",
+              "say": "move"
+            },
+            "distractors": {
+              "alto": {
+                "text": "hide",
+                "gloss": "ocultar",
+                "say": "hide"
+              },
+              "medio": {
+                "text": "love",
+                "gloss": "amar",
+                "say": "love"
+              },
+              "ligero": {
+                "text": "prove",
+                "gloss": "demostrar",
+                "say": "prove"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Move suena «muv».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «muv»."
+        }
+      ]
+    },
+    {
+      "id": "marketing-growth-funnels-retencion",
+      "block": "influencia",
+      "title": "Funnels y retención",
+      "objective": "Hablar de quién se va y quién vuelve.",
+      "soundFocus": "La th, con la lengua entre los dientes",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 0.75,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "marketing-growth-funnels-retencion-1",
+          "phrase": "Most people leave at step two.",
+          "audio": "Most people leave at step two.",
+          "tokens": [
+            {
+              "text": "Most",
+              "role": "neutral"
+            },
+            {
+              "text": "people",
+              "role": "ux"
+            },
+            {
+              "text": "leave",
+              "role": "action"
+            },
+            {
+              "text": "at",
+              "role": "connector"
+            },
+            {
+              "text": "step",
+              "role": "neutral"
+            },
+            {
+              "text": "two.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "móust pí-pol liv at step tu",
+          "meaning": "La mayoría se va en el paso dos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "leave",
+              "gloss": "se van",
+              "say": "leave"
+            },
+            "distractors": {
+              "alto": {
+                "text": "arrive",
+                "gloss": "llegan",
+                "say": "arrive"
+              },
+              "medio": {
+                "text": "love",
+                "gloss": "aman",
+                "say": "love"
+              },
+              "ligero": {
+                "text": "live",
+                "gloss": "viven",
+                "say": "live"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Leave suena «liv».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «liv»."
+        },
+        {
+          "id": "marketing-growth-funnels-retencion-2",
+          "phrase": "How do we bring them back?",
+          "audio": "How do we bring them back?",
+          "tokens": [
+            {
+              "text": "How",
+              "role": "neutral"
+            },
+            {
+              "text": "do",
+              "role": "neutral"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "bring",
+              "role": "action"
+            },
+            {
+              "text": "them",
+              "role": "neutral"
+            },
+            {
+              "text": "back?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "jáu du uí bring dem bak",
+          "meaning": "¿Cómo hacemos que vuelvan?",
+          "practice": "context",
+          "question": "¿Qué buscas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Que los clientes regresen"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que el equipo viaje"
+              },
+              "medio": {
+                "text": "Que lleguen clientes nuevos"
+              },
+              "ligero": {
+                "text": "Que los clientes paguen más"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Hablas de volver.",
+          "feedbackRetry": "Fíjate en back: hablas de volver."
+        },
+        {
+          "id": "marketing-growth-funnels-retencion-3",
+          "phrase": "Retention grew for three months.",
+          "audio": "Retention grew for three months.",
+          "tokens": [
+            {
+              "text": "Retention",
+              "role": "ux"
+            },
+            {
+              "text": "grew",
+              "role": "action"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "three",
+              "role": "neutral"
+            },
+            {
+              "text": "months.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ri-tén-shon gru for zri manzs",
+          "meaning": "La retención creció durante tres meses.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "grew",
+              "gloss": "creció",
+              "say": "grew"
+            },
+            "distractors": {
+              "alto": {
+                "text": "fell",
+                "gloss": "cayó",
+                "say": "fell"
+              },
+              "medio": {
+                "text": "flew",
+                "gloss": "voló",
+                "say": "flew"
+              },
+              "ligero": {
+                "text": "drew",
+                "gloss": "dibujó",
+                "say": "drew"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Grew suena «gru».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «gru»."
+        }
+      ]
+    },
+    {
+      "id": "marketing-growth-mensajes-lanzamiento",
+      "block": "influencia",
+      "title": "Mensajes de lanzamiento",
+      "objective": "Escribir una promesa clara y simple.",
+      "soundFocus": "La i larga de ee y ea",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "marketing-growth-mensajes-lanzamiento-1",
+          "phrase": "The headline needs one clear promise.",
+          "audio": "The headline needs one clear promise.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "headline",
+              "role": "ux"
+            },
+            {
+              "text": "needs",
+              "role": "action"
+            },
+            {
+              "text": "one",
+              "role": "neutral"
+            },
+            {
+              "text": "clear",
+              "role": "neutral"
+            },
+            {
+              "text": "promise.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "de jéd-lain nids uán clir pró-mis",
+          "meaning": "El titular necesita una promesa clara.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "promise",
+              "gloss": "promesa",
+              "say": "promise"
+            },
+            "distractors": {
+              "alto": {
+                "text": "picture",
+                "gloss": "imagen",
+                "say": "picture"
+              },
+              "medio": {
+                "text": "process",
+                "gloss": "proceso",
+                "say": "process"
+              },
+              "ligero": {
+                "text": "premise",
+                "gloss": "premisa",
+                "say": "premise"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Promise suena «pró-mis».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «pró-mis»."
+        },
+        {
+          "id": "marketing-growth-mensajes-lanzamiento-2",
+          "phrase": "Say the benefit, not the feature.",
+          "audio": "Say the benefit, not the feature.",
+          "tokens": [
+            {
+              "text": "Say",
+              "role": "action"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "benefit,",
+              "role": "ux"
+            },
+            {
+              "text": "not",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "feature.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "séi de bé-ne-fit not de fí-cher",
+          "meaning": "Di el beneficio, no la función.",
+          "practice": "context",
+          "question": "¿Qué aconsejas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Contar en qué ayuda"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Usar letras grandes"
+              },
+              "medio": {
+                "text": "Contar cómo funciona"
+              },
+              "ligero": {
+                "text": "Contar cuánto cuesta"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Es lo que gana la persona.",
+          "feedbackRetry": "Fíjate en benefit: es lo que gana la persona."
+        },
+        {
+          "id": "marketing-growth-mensajes-lanzamiento-3",
+          "phrase": "The email goes out at nine.",
+          "audio": "The email goes out at nine.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "email",
+              "role": "ux"
+            },
+            {
+              "text": "goes",
+              "role": "action"
+            },
+            {
+              "text": "out",
+              "role": "neutral"
+            },
+            {
+              "text": "at",
+              "role": "connector"
+            },
+            {
+              "text": "nine.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "de í-meil góus áut at náin",
+          "meaning": "El correo sale a las nueve.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "nine",
+              "gloss": "nueve",
+              "say": "nine"
+            },
+            "distractors": {
+              "alto": {
+                "text": "two",
+                "gloss": "dos",
+                "say": "two"
+              },
+              "medio": {
+                "text": "five",
+                "gloss": "cinco",
+                "say": "five"
+              },
+              "ligero": {
+                "text": "night",
+                "gloss": "noche",
+                "say": "night"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Nine suena «náin».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «náin»."
+        }
+      ]
+    },
+    {
+      "id": "marketing-growth-reporte-resultados",
+      "block": "influencia",
+      "title": "Reporte de resultados",
+      "objective": "Presentar resultados y el siguiente paso.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "marketing-growth-reporte-resultados-1",
+          "phrase": "We spent less and sold more.",
+          "audio": "We spent less and sold more.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "spent",
+              "role": "action"
+            },
+            {
+              "text": "less",
+              "role": "neutral"
+            },
+            {
+              "text": "and",
+              "role": "connector"
+            },
+            {
+              "text": "sold",
+              "role": "action"
+            },
+            {
+              "text": "more.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uí spent les and sóuld mor",
+          "meaning": "Gastamos menos y vendimos más.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "spent",
+              "gloss": "gastamos",
+              "say": "spent"
+            },
+            "distractors": {
+              "alto": {
+                "text": "earned",
+                "gloss": "ganamos",
+                "say": "earned"
+              },
+              "medio": {
+                "text": "saved",
+                "gloss": "ahorramos",
+                "say": "saved"
+              },
+              "ligero": {
+                "text": "sent",
+                "gloss": "enviamos",
+                "say": "sent"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Spent suena «spent».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «spent»."
+        },
+        {
+          "id": "marketing-growth-reporte-resultados-2",
+          "phrase": "Here's what I'd do next.",
+          "audio": "Here's what I'd do next.",
+          "tokens": [
+            {
+              "text": "Here's",
+              "role": "neutral"
+            },
+            {
+              "text": "what",
+              "role": "neutral"
+            },
+            {
+              "text": "I'd",
+              "role": "neutral"
+            },
+            {
+              "text": "do",
+              "role": "action"
+            },
+            {
+              "text": "next.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "jirs uát áid du nekst",
+          "meaning": "Esto es lo que yo haría ahora.",
+          "practice": "context",
+          "question": "¿Qué presentas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Tu recomendación"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Tu currículum"
+              },
+              "medio": {
+                "text": "Un resultado pasado"
+              },
+              "ligero": {
+                "text": "Una duda"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Propones el siguiente paso.",
+          "feedbackRetry": "Fíjate en I'd do next: propones el siguiente paso."
+        },
+        {
+          "id": "marketing-growth-reporte-resultados-3",
+          "phrase": "Each sale cost us nine dollars.",
+          "audio": "Each sale cost us nine dollars.",
+          "tokens": [
+            {
+              "text": "Each",
+              "role": "neutral"
+            },
+            {
+              "text": "sale",
+              "role": "ux"
+            },
+            {
+              "text": "cost",
+              "role": "action"
+            },
+            {
+              "text": "us",
+              "role": "neutral"
+            },
+            {
+              "text": "nine",
+              "role": "neutral"
+            },
+            {
+              "text": "dollars.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ich séil cost as náin dó-lars",
+          "meaning": "Cada venta nos costó nueve dólares.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "sale",
+              "gloss": "venta",
+              "say": "sale"
+            },
+            "distractors": {
+              "alto": {
+                "text": "trip",
+                "gloss": "viaje",
+                "say": "trip"
+              },
+              "medio": {
+                "text": "sample",
+                "gloss": "muestra",
+                "say": "sample"
+              },
+              "ligero": {
+                "text": "scale",
+                "gloss": "escala",
+                "say": "scale"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Sale suena «séil».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «séil»."
+        }
+      ]
+    }
+  ]
+}

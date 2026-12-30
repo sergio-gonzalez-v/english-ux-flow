@@ -2,22 +2,68 @@
 //   #/                     → 01 Dashboard
 //   #/config               → 02 Configuración visual (paso 1)
 //   #/test/{n}|resultado   → 03 Test de comodidad (paso 2)
+//   #/rol                  → 03 Perfil profesional (paso 3)
 //   #/modulos              → 04 Módulos
 //   #/m/{id}/{n}           → 05 Escuchar la tarjeta n
 //   #/m/{id}/{n}/practica  → 05 Practicar la tarjeta n
 //   #/m/{id}/cierre        → 06 Cierre del módulo
-import { applyPrefs, getProfile, refreshAdapted, resetCourse, setCurrentModule, watchOtherTabs } from './store.js';
+import { applyPrefs, getProfile, getRole, refreshAdapted, resetCourse, setCurrentModule, setRole, watchOtherTabs } from './store.js';
 import { stop } from './speech.js';
-import { h, announce } from './ui.js';
+import { h, announce, setRoleLabel } from './ui.js';
 import { renderDashboard } from './views/dashboard.js';
 import { renderConfig, renderQuestion, renderResult, firstPending, resetAnswers, QUESTIONS } from './views/onboarding.js';
+import { renderRole } from './views/role.js';
 import { renderHome, nextModuleAfter } from './views/home.js';
 import { renderListen, renderPractice } from './views/lesson.js';
 import { renderClosing } from './views/closing.js';
 
 const app = document.getElementById('app');
-let data = null;
+let profiles = null; // profiles.json
+let common = null; // common-modules.json
+const tracks = new Map(); // tracks ya descargados
+let data = null; // ruta activa: { role, profile, blocks, modules }
 let justReset = false;
+
+async function loadJson(path) {
+  const res = await fetch(`src/data/${path}`, { cache: 'no-cache' });
+  if (!res.ok) throw new Error(`${path}: ${res.status}`);
+  return res.json();
+}
+
+const findProfile = (id) => profiles.categories.flatMap((c) => c.profiles).find((p) => p.id === id);
+
+async function loadTrack(role) {
+  if (!tracks.has(role)) tracks.set(role, await loadJson(`tracks/${role}.json`));
+  return tracks.get(role);
+}
+
+/** Arma la ruta: 8 módulos comunes y 6 del perfil elegido (o del general). */
+async function loadRoute() {
+  const profile = findProfile(getRole()) || findProfile(profiles.defaultProfile);
+  if (data?.role === profile.id) return;
+  const track = await loadTrack(profile.id);
+  data = {
+    role: profile.id,
+    profile,
+    blocks: [...common.blocks, ...track.blocks],
+    modules: [...common.modules, ...track.modules],
+  };
+  setRoleLabel(profile.label);
+  refreshAdapted(data.modules);
+}
+
+/** Descarga la ruta antes de guardarla: si falla, la persona sigue donde estaba. */
+async function chooseRole(id) {
+  try {
+    await loadTrack(id);
+  } catch {
+    return false;
+  }
+  setRole(id);
+  announce(`Tu ruta: ${findProfile(id).label}`);
+  location.hash = '#/modulos';
+  return true;
+}
 
 function onReset() {
   resetCourse();
@@ -64,14 +110,31 @@ function currentView() {
   switch (parts[0]) {
     case 'config': return { title: 'Tu lectura', nodes: renderConfig() };
     case 'test': return testView(parts);
+    case 'rol': return { title: 'Tu perfil', nodes: renderRole(profiles, { onChoose: chooseRole }) };
     case 'modulos': return home();
     case 'm': return moduleView(parts);
     default: return dashboard();
   }
 }
 
-function render({ moveFocus = true } = {}) {
+function showLoadError() {
+  app.replaceChildren(h('main', { class: 'screen' },
+    h('h1', { class: 'page-title', tabindex: '-1' }, 'No se pudo cargar el curso'),
+    h('p', {}, 'Revisa tu conexión y vuelve a cargar la página.')));
+}
+
+let renderCount = 0;
+
+async function render({ moveFocus = true } = {}) {
   stop();
+  const turn = ++renderCount;
+  try {
+    await loadRoute();
+  } catch {
+    showLoadError();
+    return;
+  }
+  if (turn !== renderCount) return; // hubo otro cambio de pantalla mientras cargaba
   const { nodes, title } = currentView();
   justReset = false;
   app.replaceChildren(...nodes);
@@ -84,17 +147,12 @@ function render({ moveFocus = true } = {}) {
 async function start() {
   applyPrefs();
   try {
-    const res = await fetch('src/data/modules.json', { cache: 'no-cache' });
-    if (!res.ok) throw new Error(res.status);
-    data = await res.json();
+    [profiles, common] = await Promise.all([loadJson('profiles.json'), loadJson('common-modules.json')]);
   } catch {
-    app.replaceChildren(h('main', { class: 'screen' },
-      h('h1', { class: 'page-title' }, 'No se pudo cargar el curso'),
-      h('p', {}, 'Revisa tu conexión y vuelve a cargar la página.')));
+    showLoadError();
     return;
   }
-  refreshAdapted(data.modules);
-  watchOtherTabs(goToFreshStart);
+  watchOtherTabs(goToFreshStart, () => render());
   window.addEventListener('hashchange', () => render());
   render({ moveFocus: false });
 }

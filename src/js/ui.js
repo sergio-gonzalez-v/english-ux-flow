@@ -156,10 +156,26 @@ export function rateSelector({ compact = false } = {}) {
   });
 }
 
+let roleLabel = '';
+/** Nombre de la ruta activa, para los ajustes de la cabecera. */
+export const setRoleLabel = (label) => { roleLabel = label; };
+
+/** RouteSummary: ruta activa y acceso para cambiarla. */
+export function routeSummary({ profile, modules }, chosen) {
+  const minutes = Math.round(modules.reduce((sum, m) => sum + m.durationMinutes, 0) / 5) * 5;
+  return h('div', { class: 'route', role: 'group', 'aria-label': 'Tu ruta' },
+    h('p', {}, h('strong', {}, `Ruta: ${profile.label}`), ` ·\u00a0${modules.length}\u00a0módulos ·\u00a0~${minutes}\u00a0min`),
+    h('a', { class: 'button button--quiet', href: '#/rol' }, chosen ? 'Cambiar perfil' : 'Elegir mi perfil'));
+}
+
 /** AccessibilityQuickDrawer: panel dentro de la página (no modal), con AccessibilityBar. */
-function quickDrawer() {
+function quickDrawer(roleLink) {
   const drawer = h('section', { class: 'drawer', id: 'quick-drawer', 'aria-label': 'Ajustes de lectura y audio', hidden: true },
-    h('div', { class: 'a11y-bar' }, fontSelector(), themeSelector(), rateSelector()));
+    h('div', { class: 'a11y-bar' }, fontSelector(), themeSelector(), rateSelector(),
+      roleLink ? h('div', { class: 'drawer__role' },
+        h('p', { class: 'steps__title' }, 'Tu perfil'),
+        h('p', {}, roleLabel),
+        h('a', { class: 'button', href: '#/rol' }, 'Cambiar perfil')) : null));
   const slot = h('span', { class: 'play__icon' }, icon('text'));
   const btn = h('button', {
     type: 'button', class: 'icon-btn icon-btn--text', 'aria-expanded': 'false', 'aria-controls': 'quick-drawer',
@@ -181,10 +197,10 @@ function quickDrawer() {
 /**
  * ProgressHeader: cabecera de todas las pantallas, con acceso directo a los ajustes.
  * Sin `title` muestra la marca (Dashboard y módulos); con `title`, volver y el paso actual.
- * @param {{title?:string, subtitle?:string, back?:{href:string,label:string}, settings?:boolean}} cfg
+ * @param {{title?:string, subtitle?:string, back?:{href:string,label:string}, settings?:boolean, roleLink?:boolean}} cfg
  */
-export function progressHeader({ title, subtitle, back, settings = true } = {}) {
-  const { btn, drawer } = quickDrawer();
+export function progressHeader({ title, subtitle, back, settings = true, roleLink = true } = {}) {
+  const { btn, drawer } = quickDrawer(roleLink);
   return h('header', { class: 'app-header' },
     h('div', { class: 'progress-header' },
       back ? h('a', { class: 'icon-btn', href: back.href, 'aria-label': back.label }, icon('back')) : null,
@@ -217,7 +233,7 @@ export function resetControl(onReset) {
   const title = h('h2', { class: 'section-title', tabindex: '-1' }, '¿Reiniciar el curso?');
   const panel = h('div', { class: 'step-card', role: 'group', 'aria-label': 'Confirmar reinicio', hidden: true },
     title,
-    h('p', {}, 'Se borran tu progreso, tu resultado del test y tus ajustes en este dispositivo.'),
+    h('p', {}, 'Se borran tu progreso, tu perfil, tu resultado del test y tus ajustes en este dispositivo.'),
     h('div', { class: 'actions' }, yes, no));
   const toggle = (open) => { panel.hidden = !open; ask.hidden = open; };
   ask.addEventListener('click', () => { toggle(true); title.focus(); });

@@ -1,0 +1,1288 @@
+{
+  "version": 3,
+  "profile": "product-manager",
+  "blocks": [
+    {
+      "id": "dia-a-dia",
+      "title": "Día a día del rol",
+      "shortTitle": "Día a día",
+      "summary": "Explica la visión, el roadmap y las metas."
+    },
+    {
+      "id": "influencia",
+      "title": "Influencia y entrevistas",
+      "shortTitle": "Influencia",
+      "summary": "Alinea equipos, lanza y aprende."
+    }
+  ],
+  "modules": [
+    {
+      "id": "product-manager-estrategia-vision",
+      "block": "dia-a-dia",
+      "title": "Estrategia y visión",
+      "objective": "Explicar hacia dónde va el producto.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-manager-estrategia-vision-1",
+          "phrase": "Our vision is simple and clear.",
+          "audio": "Our vision is simple and clear.",
+          "tokens": [
+            {
+              "text": "Our",
+              "role": "neutral"
+            },
+            {
+              "text": "vision",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "simple",
+              "role": "neutral"
+            },
+            {
+              "text": "and",
+              "role": "connector"
+            },
+            {
+              "text": "clear.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "áu-er ví-shon is sím-pol and clir",
+          "meaning": "Nuestra visión es simple y clara.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "vision",
+              "gloss": "visión",
+              "say": "vision"
+            },
+            "distractors": {
+              "alto": {
+                "text": "product",
+                "gloss": "producto",
+                "say": "product"
+              },
+              "medio": {
+                "text": "version",
+                "gloss": "versión",
+                "say": "version"
+              },
+              "ligero": {
+                "text": "mission",
+                "gloss": "misión",
+                "say": "mission"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Vision suena «ví-shon».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ví-shon»."
+        },
+        {
+          "id": "product-manager-estrategia-vision-2",
+          "phrase": "We want to win small teams first.",
+          "audio": "We want to win small teams first.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "want",
+              "role": "action"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "win",
+              "role": "action"
+            },
+            {
+              "text": "small",
+              "role": "neutral"
+            },
+            {
+              "text": "teams",
+              "role": "ux"
+            },
+            {
+              "text": "first.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uí uánt tu uín smol tims ferst",
+          "meaning": "Queremos ganar primero a los equipos pequeños.",
+          "practice": "context",
+          "question": "¿Qué explicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "A qué clientes buscas primero"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Dónde está la oficina"
+              },
+              "medio": {
+                "text": "Qué función lanzas primero"
+              },
+              "ligero": {
+                "text": "Cuántas personas hay en tu equipo"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Son los clientes que van primero.",
+          "feedbackRetry": "Fíjate en small teams first: son los clientes que van primero."
+        },
+        {
+          "id": "product-manager-estrategia-vision-3",
+          "phrase": "This strategy gives us more focus.",
+          "audio": "This strategy gives us more focus.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "strategy",
+              "role": "ux"
+            },
+            {
+              "text": "gives",
+              "role": "action"
+            },
+            {
+              "text": "us",
+              "role": "neutral"
+            },
+            {
+              "text": "more",
+              "role": "neutral"
+            },
+            {
+              "text": "focus.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis strá-te-yi guivs as mor fóu-kes",
+          "meaning": "Esta estrategia nos da más foco.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "gives",
+              "gloss": "da",
+              "say": "gives"
+            },
+            "distractors": {
+              "alto": {
+                "text": "takes",
+                "gloss": "quita",
+                "say": "takes"
+              },
+              "medio": {
+                "text": "leaves",
+                "gloss": "deja",
+                "say": "leaves"
+              },
+              "ligero": {
+                "text": "lives",
+                "gloss": "vive",
+                "say": "lives"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Gives suena «guivs».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «guivs»."
+        }
+      ]
+    },
+    {
+      "id": "product-manager-roadmap-trimestral",
+      "block": "dia-a-dia",
+      "title": "Roadmap trimestral",
+      "objective": "Contar qué entra y qué se mueve este trimestre.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-manager-roadmap-trimestral-1",
+          "phrase": "This quarter we focus on growth.",
+          "audio": "This quarter we focus on growth.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "quarter",
+              "role": "ux"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "focus",
+              "role": "action"
+            },
+            {
+              "text": "on",
+              "role": "connector"
+            },
+            {
+              "text": "growth.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dis cuór-ter uí fóu-kes on gróuz",
+          "meaning": "Este trimestre nos enfocamos en crecer.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "quarter",
+              "gloss": "trimestre",
+              "say": "quarter"
+            },
+            "distractors": {
+              "alto": {
+                "text": "week",
+                "gloss": "semana",
+                "say": "week"
+              },
+              "medio": {
+                "text": "corner",
+                "gloss": "esquina",
+                "say": "corner"
+              },
+              "ligero": {
+                "text": "water",
+                "gloss": "agua",
+                "say": "water"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Quarter suena «cuór-ter».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «cuór-ter»."
+        },
+        {
+          "id": "product-manager-roadmap-trimestral-2",
+          "phrase": "That feature moves to next quarter.",
+          "audio": "That feature moves to next quarter.",
+          "tokens": [
+            {
+              "text": "That",
+              "role": "neutral"
+            },
+            {
+              "text": "feature",
+              "role": "ux"
+            },
+            {
+              "text": "moves",
+              "role": "action"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "next",
+              "role": "neutral"
+            },
+            {
+              "text": "quarter.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "dat fí-cher muvs tu nekst cuór-ter",
+          "meaning": "Esa función pasa al próximo trimestre.",
+          "practice": "context",
+          "question": "¿Qué comunicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Que la función se hará después"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Que la reunión terminó"
+              },
+              "medio": {
+                "text": "Que la función ya está lista"
+              },
+              "ligero": {
+                "text": "Que la función se canceló"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Será en los próximos meses.",
+          "feedbackRetry": "Fíjate en next quarter: será en los próximos meses."
+        },
+        {
+          "id": "product-manager-roadmap-trimestral-3",
+          "phrase": "We have time for one project.",
+          "audio": "We have time for one project.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "have",
+              "role": "action"
+            },
+            {
+              "text": "time",
+              "role": "neutral"
+            },
+            {
+              "text": "for",
+              "role": "connector"
+            },
+            {
+              "text": "one",
+              "role": "neutral"
+            },
+            {
+              "text": "project.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí jav táim for uán pró-yect",
+          "meaning": "Tenemos tiempo para un proyecto.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "project",
+              "gloss": "proyecto",
+              "say": "project"
+            },
+            "distractors": {
+              "alto": {
+                "text": "call",
+                "gloss": "llamada",
+                "say": "call"
+              },
+              "medio": {
+                "text": "progress",
+                "gloss": "progreso",
+                "say": "progress"
+              },
+              "ligero": {
+                "text": "product",
+                "gloss": "producto",
+                "say": "product"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Project suena «pró-yect».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «pró-yect»."
+        }
+      ]
+    },
+    {
+      "id": "product-manager-kpis-okrs",
+      "block": "dia-a-dia",
+      "title": "KPIs y OKRs",
+      "objective": "Hablar de metas y de cuánto falta.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-manager-kpis-okrs-1",
+          "phrase": "Our main metric is weekly usage.",
+          "audio": "Our main metric is weekly usage.",
+          "tokens": [
+            {
+              "text": "Our",
+              "role": "neutral"
+            },
+            {
+              "text": "main",
+              "role": "neutral"
+            },
+            {
+              "text": "metric",
+              "role": "ux"
+            },
+            {
+              "text": "is",
+              "role": "neutral"
+            },
+            {
+              "text": "weekly",
+              "role": "neutral"
+            },
+            {
+              "text": "usage.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "áu-er méin mé-trik is uík-li iú-sech",
+          "meaning": "Nuestra métrica principal es el uso semanal.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "weekly",
+              "gloss": "semanal",
+              "say": "weekly"
+            },
+            "distractors": {
+              "alto": {
+                "text": "monthly",
+                "gloss": "mensual",
+                "say": "monthly"
+              },
+              "medio": {
+                "text": "daily",
+                "gloss": "diario",
+                "say": "daily"
+              },
+              "ligero": {
+                "text": "weekday",
+                "gloss": "día laborable",
+                "say": "weekday"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Weekly suena «uík-li».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «uík-li»."
+        },
+        {
+          "id": "product-manager-kpis-okrs-2",
+          "phrase": "We're at sixty percent of our goal.",
+          "audio": "We're at sixty percent of our goal.",
+          "tokens": [
+            {
+              "text": "We're",
+              "role": "neutral"
+            },
+            {
+              "text": "at",
+              "role": "connector"
+            },
+            {
+              "text": "sixty",
+              "role": "neutral"
+            },
+            {
+              "text": "percent",
+              "role": "neutral"
+            },
+            {
+              "text": "of",
+              "role": "connector"
+            },
+            {
+              "text": "our",
+              "role": "neutral"
+            },
+            {
+              "text": "goal.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uír at síks-ti per-sént ov áu-er góul",
+          "meaning": "Vamos en el sesenta por ciento de la meta.",
+          "practice": "context",
+          "question": "¿Qué comunicas con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Cuánto avanzaste hacia la meta"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Cuántas personas hay"
+              },
+              "medio": {
+                "text": "Cuál es la próxima meta"
+              },
+              "ligero": {
+                "text": "Que ya cumpliste la meta"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Es una parte de la meta.",
+          "feedbackRetry": "Fíjate en sixty percent: es una parte de la meta."
+        },
+        {
+          "id": "product-manager-kpis-okrs-3",
+          "phrase": "This number tells us users stay.",
+          "audio": "This number tells us users stay.",
+          "tokens": [
+            {
+              "text": "This",
+              "role": "neutral"
+            },
+            {
+              "text": "number",
+              "role": "ux"
+            },
+            {
+              "text": "tells",
+              "role": "action"
+            },
+            {
+              "text": "us",
+              "role": "neutral"
+            },
+            {
+              "text": "users",
+              "role": "ux"
+            },
+            {
+              "text": "stay.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "dis nám-ber tels as iú-sers stéi",
+          "meaning": "Este número nos dice que los usuarios se quedan.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "stay",
+              "gloss": "se quedan",
+              "say": "stay"
+            },
+            "distractors": {
+              "alto": {
+                "text": "leave",
+                "gloss": "se van",
+                "say": "leave"
+              },
+              "medio": {
+                "text": "pay",
+                "gloss": "pagan",
+                "say": "pay"
+              },
+              "ligero": {
+                "text": "say",
+                "gloss": "dicen",
+                "say": "say"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Stay suena «stéi».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «stéi»."
+        }
+      ]
+    },
+    {
+      "id": "product-manager-alineacion-stakeholders",
+      "block": "influencia",
+      "title": "Alineación con stakeholders",
+      "objective": "Escuchar dudas y acordar una meta común.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-manager-alineacion-stakeholders-1",
+          "phrase": "I want to hear your concerns.",
+          "audio": "I want to hear your concerns.",
+          "tokens": [
+            {
+              "text": "I",
+              "role": "neutral"
+            },
+            {
+              "text": "want",
+              "role": "action"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "hear",
+              "role": "action"
+            },
+            {
+              "text": "your",
+              "role": "neutral"
+            },
+            {
+              "text": "concerns.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ái uánt tu jir iór con-sérns",
+          "meaning": "Quiero escuchar tus preocupaciones.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "hear",
+              "gloss": "escuchar",
+              "say": "hear"
+            },
+            "distractors": {
+              "alto": {
+                "text": "hide",
+                "gloss": "ocultar",
+                "say": "hide"
+              },
+              "medio": {
+                "text": "share",
+                "gloss": "compartir",
+                "say": "share"
+              },
+              "ligero": {
+                "text": "hire",
+                "gloss": "contratar",
+                "say": "hire"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Hear suena «jir».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «jir»."
+        },
+        {
+          "id": "product-manager-alineacion-stakeholders-2",
+          "phrase": "What would make this a success?",
+          "audio": "What would make this a success?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "would",
+              "role": "neutral"
+            },
+            {
+              "text": "make",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "a",
+              "role": "neutral"
+            },
+            {
+              "text": "success?",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uát uúd méik dis a sak-sés",
+          "meaning": "¿Qué haría que esto fuera un éxito?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para saber qué resultado esperan"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para saludar"
+              },
+              "medio": {
+                "text": "Para saber quién falta"
+              },
+              "ligero": {
+                "text": "Para contar un éxito pasado"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Preguntas qué sería un buen resultado.",
+          "feedbackRetry": "Fíjate en success: preguntas qué sería un buen resultado."
+        },
+        {
+          "id": "product-manager-alineacion-stakeholders-3",
+          "phrase": "Let's align on the main goal.",
+          "audio": "Let's align on the main goal.",
+          "tokens": [
+            {
+              "text": "Let's",
+              "role": "neutral"
+            },
+            {
+              "text": "align",
+              "role": "action"
+            },
+            {
+              "text": "on",
+              "role": "connector"
+            },
+            {
+              "text": "the",
+              "role": "neutral"
+            },
+            {
+              "text": "main",
+              "role": "neutral"
+            },
+            {
+              "text": "goal.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "lets a-láin on de méin góul",
+          "meaning": "Pongámonos de acuerdo en la meta principal.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "goal",
+              "gloss": "meta",
+              "say": "goal"
+            },
+            "distractors": {
+              "alto": {
+                "text": "page",
+                "gloss": "página",
+                "say": "page"
+              },
+              "medio": {
+                "text": "call",
+                "gloss": "llamada",
+                "say": "call"
+              },
+              "ligero": {
+                "text": "gold",
+                "gloss": "oro",
+                "say": "gold"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Goal suena «góul».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «góul»."
+        }
+      ]
+    },
+    {
+      "id": "product-manager-go-to-market",
+      "block": "influencia",
+      "title": "Go-to-market y lanzamientos",
+      "objective": "Preparar un lanzamiento con otros equipos.",
+      "soundFocus": "La sh y la ch, dos sonidos distintos",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-manager-go-to-market-1",
+          "phrase": "We launch in two small phases.",
+          "audio": "We launch in two small phases.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "launch",
+              "role": "action"
+            },
+            {
+              "text": "in",
+              "role": "connector"
+            },
+            {
+              "text": "two",
+              "role": "neutral"
+            },
+            {
+              "text": "small",
+              "role": "neutral"
+            },
+            {
+              "text": "phases.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "uí lonch in tu smol féi-ses",
+          "meaning": "Lanzamos en dos fases pequeñas.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "launch",
+              "gloss": "lanzamos",
+              "say": "launch"
+            },
+            "distractors": {
+              "alto": {
+                "text": "stop",
+                "gloss": "paramos",
+                "say": "stop"
+              },
+              "medio": {
+                "text": "laugh",
+                "gloss": "reímos",
+                "say": "laugh"
+              },
+              "ligero": {
+                "text": "lunch",
+                "gloss": "almuerzo",
+                "say": "lunch"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Launch suena «lonch».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «lonch»."
+        },
+        {
+          "id": "product-manager-go-to-market-2",
+          "phrase": "Sales needs this message before launch.",
+          "audio": "Sales needs this message before launch.",
+          "tokens": [
+            {
+              "text": "Sales",
+              "role": "ux"
+            },
+            {
+              "text": "needs",
+              "role": "action"
+            },
+            {
+              "text": "this",
+              "role": "neutral"
+            },
+            {
+              "text": "message",
+              "role": "ux"
+            },
+            {
+              "text": "before",
+              "role": "connector"
+            },
+            {
+              "text": "launch.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "séils nids dis mé-sech bi-fór lonch",
+          "meaning": "Ventas necesita este mensaje antes del lanzamiento.",
+          "practice": "context",
+          "question": "¿Qué pides con esta frase?",
+          "options": {
+            "correct": {
+              "text": "Preparar a ventas a tiempo"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Contratar a un vendedor"
+              },
+              "medio": {
+                "text": "Lanzar hoy mismo"
+              },
+              "ligero": {
+                "text": "Avisar a ventas después"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Exacto. Tiene que llegar antes.",
+          "feedbackRetry": "Fíjate en before launch: tiene que llegar antes."
+        },
+        {
+          "id": "product-manager-go-to-market-3",
+          "phrase": "First, we release it to ten customers.",
+          "audio": "First, we release it to ten customers.",
+          "tokens": [
+            {
+              "text": "First,",
+              "role": "neutral"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "release",
+              "role": "action"
+            },
+            {
+              "text": "it",
+              "role": "neutral"
+            },
+            {
+              "text": "to",
+              "role": "connector"
+            },
+            {
+              "text": "ten",
+              "role": "neutral"
+            },
+            {
+              "text": "customers.",
+              "role": "ux"
+            }
+          ],
+          "phonetic": "ferst uí ri-lís it tu ten cás-to-mers",
+          "meaning": "Primero lo lanzamos con diez clientes.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "ten",
+              "gloss": "diez",
+              "say": "ten"
+            },
+            "distractors": {
+              "alto": {
+                "text": "fifty",
+                "gloss": "cincuenta",
+                "say": "fifty"
+              },
+              "medio": {
+                "text": "two",
+                "gloss": "dos",
+                "say": "two"
+              },
+              "ligero": {
+                "text": "then",
+                "gloss": "entonces",
+                "say": "then"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Muy bien. Ten suena «ten».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «ten»."
+        }
+      ]
+    },
+    {
+      "id": "product-manager-post-mortem",
+      "block": "influencia",
+      "title": "Post-mortem y aprendizajes",
+      "objective": "Hablar de lo aprendido sin buscar culpables.",
+      "soundFocus": "La w, que suena «u»",
+      "durationMinutes": 4,
+      "adaptations": {
+        "alto": {
+          "suggestedRate": 0.75,
+          "phonetics": "always",
+          "distractor": "alto",
+          "showGloss": true
+        },
+        "medio": {
+          "suggestedRate": 1,
+          "phonetics": "lesson",
+          "distractor": "medio",
+          "showGloss": true
+        },
+        "ligero": {
+          "suggestedRate": 1.25,
+          "phonetics": "onDemand",
+          "distractor": "ligero",
+          "showGloss": false
+        }
+      },
+      "cards": [
+        {
+          "id": "product-manager-post-mortem-1",
+          "phrase": "The launch was late, but we learned.",
+          "audio": "The launch was late, but we learned.",
+          "tokens": [
+            {
+              "text": "The",
+              "role": "neutral"
+            },
+            {
+              "text": "launch",
+              "role": "ux"
+            },
+            {
+              "text": "was",
+              "role": "neutral"
+            },
+            {
+              "text": "late,",
+              "role": "neutral"
+            },
+            {
+              "text": "but",
+              "role": "connector"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "learned.",
+              "role": "action"
+            }
+          ],
+          "phonetic": "de lonch uás léit bat uí lernd",
+          "meaning": "El lanzamiento se atrasó, pero aprendimos.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "late",
+              "gloss": "tarde",
+              "say": "late"
+            },
+            "distractors": {
+              "alto": {
+                "text": "good",
+                "gloss": "bueno",
+                "say": "good"
+              },
+              "medio": {
+                "text": "last",
+                "gloss": "último",
+                "say": "last"
+              },
+              "ligero": {
+                "text": "light",
+                "gloss": "ligero",
+                "say": "light"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Late suena «léit».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «léit»."
+        },
+        {
+          "id": "product-manager-post-mortem-2",
+          "phrase": "What should we do differently next time?",
+          "audio": "What should we do differently next time?",
+          "tokens": [
+            {
+              "text": "What",
+              "role": "neutral"
+            },
+            {
+              "text": "should",
+              "role": "neutral"
+            },
+            {
+              "text": "we",
+              "role": "neutral"
+            },
+            {
+              "text": "do",
+              "role": "action"
+            },
+            {
+              "text": "differently",
+              "role": "neutral"
+            },
+            {
+              "text": "next",
+              "role": "neutral"
+            },
+            {
+              "text": "time?",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uát shud uí du dí-frent-li nekst táim",
+          "meaning": "¿Qué deberíamos hacer diferente la próxima vez?",
+          "practice": "context",
+          "question": "¿Para qué sirve esta frase?",
+          "options": {
+            "correct": {
+              "text": "Para buscar una mejora futura"
+            },
+            "distractors": {
+              "alto": {
+                "text": "Para despedirte"
+              },
+              "medio": {
+                "text": "Para encontrar culpables"
+              },
+              "ligero": {
+                "text": "Para repetir lo mismo"
+              }
+            }
+          },
+          "correctPosition": 1,
+          "feedbackOk": "Exacto. Piensas en mejorar la próxima vez.",
+          "feedbackRetry": "Fíjate en differently next time: piensas en mejorar la próxima vez."
+        },
+        {
+          "id": "product-manager-post-mortem-3",
+          "phrase": "We missed an early warning sign.",
+          "audio": "We missed an early warning sign.",
+          "tokens": [
+            {
+              "text": "We",
+              "role": "neutral"
+            },
+            {
+              "text": "missed",
+              "role": "action"
+            },
+            {
+              "text": "an",
+              "role": "neutral"
+            },
+            {
+              "text": "early",
+              "role": "neutral"
+            },
+            {
+              "text": "warning",
+              "role": "ux"
+            },
+            {
+              "text": "sign.",
+              "role": "neutral"
+            }
+          ],
+          "phonetic": "uí mist an ér-li uór-ning sáin",
+          "meaning": "Pasamos por alto una señal temprana.",
+          "practice": "listen",
+          "question": "Escucha la frase. ¿Qué palabra oíste?",
+          "options": {
+            "correct": {
+              "text": "missed",
+              "gloss": "pasamos por alto",
+              "say": "missed"
+            },
+            "distractors": {
+              "alto": {
+                "text": "found",
+                "gloss": "encontramos",
+                "say": "found"
+              },
+              "medio": {
+                "text": "fixed",
+                "gloss": "arreglamos",
+                "say": "fixed"
+              },
+              "ligero": {
+                "text": "mixed",
+                "gloss": "mezclamos",
+                "say": "mixed"
+              }
+            }
+          },
+          "correctPosition": 0,
+          "feedbackOk": "Muy bien. Missed suena «mist».",
+          "feedbackRetry": "Casi. Escúchala otra vez: suena «mist»."
+        }
+      ]
+    }
+  ]
+}

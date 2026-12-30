@@ -1,5 +1,5 @@
 // Caché local del curso en localStorage (RN-15). Sin cuentas ni backend.
-// Guarda: preferencias, resultado del test, módulos adaptados y progreso.
+// Guarda: preferencias, resultado del test, perfil profesional, módulos adaptados y progreso.
 const KEY = 'english-ux-flow:v2';
 const OLD_KEY = 'english-ux-flow:v1';
 
@@ -9,13 +9,26 @@ export const RATES = [0.75, 1, 1.25];
 export const PROFILES = ['alto', 'medio', 'ligero'];
 export const DEFAULT_PROFILE = 'medio';
 
+// Módulos de la v2.1 que siguen existiendo en la v2.3 con otro id. Las tarjetas conservan su orden.
+const RENAMED = {
+  'm2-discovery-research': 'product-design-discovery-insights',
+  'm3-tradeoffs-roadmap': 'comun-priorizacion-tradeoffs',
+  'm4-handoff-producto': 'product-design-handoff-specs',
+  'm5-frases-salvavidas': 'general-pedir-contexto',
+  'm7-critica-diseno': 'product-design-design-critique',
+  'm8-stakeholders': 'comun-presentar-propuesta',
+};
+// El curso anterior era solo de UX: quien ya lo empezó sigue en esa ruta.
+const PREVIOUS_ROLE = 'product-design';
+
 const isObject = (v) => Boolean(v) && typeof v === 'object' && !Array.isArray(v);
 
 const defaults = () => ({
-  version: 2,
+  version: 3,
   // rate null = usar la velocidad sugerida por el perfil en cada módulo.
   prefs: { font: 'lexend', theme: 'cream', rate: null },
   profile: null, // { level, score, answers } · score null si se saltó el test
+  role: null, // id de profiles.json · null si aún no se eligió
   adapted: {}, // { [moduleId]: { suggestedRate, phonetics, distractor, showGloss } }
   progress: {}, // { [moduleId]: [cardId, ...] }
 });
@@ -30,8 +43,14 @@ function sanitize(raw) {
   if (isObject(raw.profile) && PROFILES.includes(raw.profile.level)) s.profile = raw.profile;
   if (isObject(raw.adapted)) s.adapted = raw.adapted;
   if (isObject(raw.progress)) {
-    for (const [id, cards] of Object.entries(raw.progress)) if (Array.isArray(cards)) s.progress[id] = cards;
+    for (const [id, cards] of Object.entries(raw.progress)) {
+      if (!Array.isArray(cards)) continue;
+      const newId = RENAMED[id];
+      s.progress[newId || id] = newId ? cards.map((c) => `${newId}-${String(c).split('-c')[1]}`) : cards;
+    }
   }
+  if (typeof raw.role === 'string') s.role = raw.role;
+  else if (raw.version !== 3 && (s.profile || Object.keys(s.progress).length)) s.role = PREVIOUS_ROLE;
   return s;
 }
 
@@ -88,6 +107,15 @@ export function refreshAdapted(modules) {
   if (state.profile) setProfile(state.profile, modules);
 }
 
+/* ---------- Perfil profesional ---------- */
+export const getRole = () => state.role;
+
+/** Cambia la ruta. El progreso no se toca: lo hecho en cada módulo se conserva. */
+export function setRole(role) {
+  state.role = role;
+  write();
+}
+
 export const adaptationFor = (mod) => state.adapted[mod.id] || mod.adaptations[DEFAULT_PROFILE];
 
 /* La velocidad elegida por la persona manda sobre la sugerida. */
@@ -115,14 +143,16 @@ export const hasSavedData = () => JSON.stringify(state) !== JSON.stringify(defau
 
 /**
  * Otra pestaña cambió la caché: se lee de nuevo, para no volver a guardar datos viejos.
- * `onCleared` avisa si la otra pestaña reinició el curso.
+ * `onCleared` avisa si la otra pestaña reinició el curso; `onRoleChange`, si cambió de ruta.
  */
-export function watchOtherTabs(onCleared) {
+export function watchOtherTabs(onCleared, onRoleChange) {
   window.addEventListener('storage', (e) => {
     if (e.key !== KEY && e.key !== null) return;
+    const previousRole = state.role;
     state = read();
     applyPrefs();
     if (e.newValue === null) onCleared();
+    else if (state.role !== previousRole) onRoleChange();
   });
 }
 
