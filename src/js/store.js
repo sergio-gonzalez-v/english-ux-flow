@@ -110,6 +110,22 @@ export function markCardDone(moduleId, cardId) {
 export const hasProgress = () => Object.values(state.progress).some((cards) => cards.length > 0);
 export const hasStarted = () => Boolean(state.profile) || hasProgress();
 
+/** Hay algo que reiniciar: progreso, test o cualquier ajuste distinto del inicial. */
+export const hasSavedData = () => JSON.stringify(state) !== JSON.stringify(defaults());
+
+/**
+ * Otra pestaña cambió la caché: se lee de nuevo, para no volver a guardar datos viejos.
+ * `onCleared` avisa si la otra pestaña reinició el curso.
+ */
+export function watchOtherTabs(onCleared) {
+  window.addEventListener('storage', (e) => {
+    if (e.key !== KEY && e.key !== null) return;
+    state = read();
+    applyPrefs();
+    if (e.newValue === null) onCleared();
+  });
+}
+
 /** Reiniciar curso: borra toda la caché y vuelve a los valores iniciales. */
 export function resetCourse() {
   try {

@@ -1,6 +1,6 @@
 // Vista 01 · Dashboard editorial: titular, esquema del flujo, método, bloques y cierre.
 import { h, calmClosing, phoneArt, progressHeader, resetControl, speechNotice } from '../ui.js';
-import { hasStarted, getProfile } from '../store.js';
+import { hasSavedData, hasStarted, getProfile } from '../store.js';
 
 const STEPS = [
   { title: 'Escucha', text: 'Primero oyes la frase, a tu velocidad.' },
@@ -17,7 +17,7 @@ const flowArt = () => h('div', { class: 'flow', role: 'img', 'aria-label': `Cada
   phoneArt(),
   h('div', { class: 'flow__steps' }, STEPS.map((s, i) => h('span', { class: 'flow__step' }, number(i), s.title))));
 
-export function renderDashboard(data, { onReset }) {
+export function renderDashboard(data, { onReset, justReset = false }) {
   const started = hasStarted();
   const minutes = data.modules.reduce((sum, m) => sum + m.durationMinutes, 0);
   const fact = (term, text) => h('div', { class: 'facts__item' }, h('dt', {}, term), h('dd', {}, text));
@@ -27,6 +27,7 @@ export function renderDashboard(data, { onReset }) {
   return [
     progressHeader(),
     h('main', { class: 'screen screen--wide' },
+      justReset ? h('p', { class: 'notice' }, 'Listo, el curso se reinició. Todo empieza de cero.') : null,
       h('section', { class: 'hero', 'aria-labelledby': 'hero-title' },
         h('div', { class: 'hero__text' },
           h('p', { class: 'eyebrow' }, 'English UX Flow · Audio-First'),
@@ -66,7 +67,7 @@ export function renderDashboard(data, { onReset }) {
           ? { title: '¿Seguimos?', text: 'Tu progreso está guardado. Puedes parar cuando quieras.' }
           : { title: '¿Empezamos?', text: 'Son 3 a 5 minutos por módulo. Puedes parar cuando quieras.' },
         h('div', { class: 'button-row' }, mainAction()),
-        started ? resetControl(onReset) : null),
+        hasSavedData() ? resetControl(onReset) : null),
     ),
   ];
 }

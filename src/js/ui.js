@@ -212,13 +212,13 @@ export function calmClosing({ title, text }, ...actions) {
 /** Reiniciar curso con confirmación en la misma página (sin ventanas emergentes). */
 export function resetControl(onReset) {
   const ask = h('button', { type: 'button', class: 'button button--quiet' }, 'Reiniciar curso');
-  const yes = h('button', { type: 'button', class: 'button', onClick: onReset }, 'Sí, reiniciar');
-  const no = h('button', { type: 'button', class: 'button button--primary' }, 'No, seguir con mi curso');
+  const yes = h('button', { type: 'button', class: 'button button--primary', onClick: onReset }, 'Sí, reiniciar todo');
+  const no = h('button', { type: 'button', class: 'button' }, 'No, seguir con mi curso');
   const title = h('h2', { class: 'section-title', tabindex: '-1' }, '¿Reiniciar el curso?');
   const panel = h('div', { class: 'step-card', role: 'group', 'aria-label': 'Confirmar reinicio', hidden: true },
     title,
     h('p', {}, 'Se borran tu progreso, tu resultado del test y tus ajustes en este dispositivo.'),
-    h('div', { class: 'actions' }, no, yes));
+    h('div', { class: 'actions' }, yes, no));
   const toggle = (open) => { panel.hidden = !open; ask.hidden = open; };
   ask.addEventListener('click', () => { toggle(true); title.focus(); });
   no.addEventListener('click', () => { toggle(false); ask.focus(); });

@@ -6,7 +6,7 @@
 //   #/m/{id}/{n}           → 05 Escuchar la tarjeta n
 //   #/m/{id}/{n}/practica  → 05 Practicar la tarjeta n
 //   #/m/{id}/cierre        → 06 Cierre del módulo
-import { applyPrefs, getProfile, refreshAdapted, resetCourse, setCurrentModule } from './store.js';
+import { applyPrefs, getProfile, refreshAdapted, resetCourse, setCurrentModule, watchOtherTabs } from './store.js';
 import { stop } from './speech.js';
 import { h, announce } from './ui.js';
 import { renderDashboard } from './views/dashboard.js';
@@ -17,16 +17,23 @@ import { renderClosing } from './views/closing.js';
 
 const app = document.getElementById('app');
 let data = null;
+let justReset = false;
 
 function onReset() {
   resetCourse();
+  goToFreshStart();
+}
+
+/** Vuelve al Dashboard con todo en su valor inicial y un aviso visible. */
+function goToFreshStart() {
   resetAnswers();
+  justReset = true;
   if (location.hash === '#/' || location.hash === '') render();
   else location.hash = '#/';
   announce('Curso reiniciado');
 }
 
-const dashboard = () => ({ title: 'Inicio', nodes: renderDashboard(data, { onReset }) });
+const dashboard = () => ({ title: 'Inicio', nodes: renderDashboard(data, { onReset, justReset }) });
 const home = () => ({ title: 'Módulos', nodes: renderHome(data, { onReset }) });
 
 function moduleView([, id, step, stage]) {
@@ -66,6 +73,7 @@ function currentView() {
 function render({ moveFocus = true } = {}) {
   stop();
   const { nodes, title } = currentView();
+  justReset = false;
   app.replaceChildren(...nodes);
   document.title = `${title} · English UX Flow`;
   window.scrollTo(0, 0);
@@ -86,6 +94,7 @@ async function start() {
     return;
   }
   refreshAdapted(data.modules);
+  watchOtherTabs(goToFreshStart);
   window.addEventListener('hashchange', () => render());
   render({ moveFocus: false });
 }
