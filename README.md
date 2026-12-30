@@ -30,7 +30,7 @@ Este curso cambia el orden: el sonido va primero y el texto acompaña.
 ## Diseñado para leer con calma
 
 - Letra Lexend o Atkinson Hyperlegible.
-- Fondo Crema, Melocotón u Oscuro, sin blanco ni negro puros.
+- Fondo Crema, Claro u Oscuro, sin blanco ni negro puros.
 - Contraste de texto de 4.5:1 o más en los tres temas.
 - Uso con teclado y foco siempre visible.
 - Una idea por pantalla, sin temporizadores ni vidas.

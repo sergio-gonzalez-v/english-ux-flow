@@ -1,5 +1,5 @@
 // Vista 05 · Micro-lección: 1 idea por pantalla, adaptada al perfil.
-// Pantalla A (escuchar): AudioFirstCard. Pantalla B (practicar): pregunta + 2 QuickCheckOption.
+// Pantalla A (escuchar): AudioPlayerCard. Pantalla B (practicar): pregunta + 2 PracticeOptionCard.
 import { h, icon, announce, phrase, phonetic, playButton, progressHeader, rateSelector, speechNotice, tag } from '../ui.js';
 import { adaptationFor, markCardDone } from '../store.js';
 

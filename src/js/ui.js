@@ -34,6 +34,7 @@ const ICONS = {
   ],
   text: [['path', { d: 'M5 7h14M5 12h14M5 17h8', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round' }]],
   next: [['path', { d: 'M5 12h13M13 6.5 18.5 12 13 17.5', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
+  down: [['path', { d: 'M5.5 9 12 15.5 18.5 9', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
   check: [['path', { d: 'm5 12.5 5 4.5 9-10', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
 };
 
@@ -52,31 +53,13 @@ export function icon(name) {
   return svg;
 }
 
-/** Esquema de un teléfono con el botón de audio en el centro. Solo decorativo. */
-export function phoneArt() {
-  const svg = document.createElementNS(SVG_NS, 'svg');
-  svg.setAttribute('viewBox', '0 0 160 300');
-  svg.setAttribute('aria-hidden', 'true');
-  svg.setAttribute('focusable', 'false');
-  svg.classList.add('flow__phone');
-  const parts = [
-    ['rect', 'is-surface', { x: 2, y: 2, width: 156, height: 296, rx: 22 }],
-    ['rect', 'is-line', { x: 60, y: 14, width: 40, height: 5, rx: 2.5 }],
-    ['rect', 'is-line', { x: 20, y: 40, width: 84, height: 9, rx: 4.5 }],
-    ['circle', 'is-action', { cx: 58, cy: 124, r: 28 }],
-    ['path', 'is-on-action', { d: 'M50 111 72 124 50 137Z' }],
-    ['rect', 'is-line', { x: 20, y: 184, width: 120, height: 7, rx: 3.5 }],
-    ['rect', 'is-line', { x: 20, y: 202, width: 92, height: 7, rx: 3.5 }],
-    ['rect', 'is-action', { x: 20, y: 252, width: 120, height: 24, rx: 12 }],
-  ];
-  for (const [tag, cls, attrs] of parts) {
-    const node = document.createElementNS(SVG_NS, tag);
-    node.setAttribute('class', cls);
-    for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
-    svg.append(node);
-  }
-  return svg;
-}
+/** Número de paso, o check esmeralda si ya está listo. El estado también va siempre en texto. */
+export const stepMark = (n, done = false) =>
+  h('span', { class: `number${done ? ' is-done' : ''}`, 'aria-hidden': 'true' }, done ? icon('check') : n);
+
+/** Barra de avance. Es decorativa: el dato va en texto al lado. */
+export const progressBar = (done, total) => h('span', { class: 'progress', 'aria-hidden': 'true' },
+  h('span', { class: 'progress__fill', style: `inline-size: ${(done / total) * 100}%` }));
 
 /** Etiqueta pequeña con el bloque o el paso. */
 export const tag = (text) => h('p', { class: 'tag' }, text);
@@ -120,7 +103,7 @@ export function chipGroup({ legend, kind, options, value, onChange, compact = fa
 }
 
 export const FONT_LABELS = { lexend: 'Lexend', atkinson: 'Atkinson' };
-export const THEME_LABELS = { cream: 'Crema', peach: 'Melocotón', dark: 'Oscuro' };
+export const THEME_LABELS = { cream: 'Crema', light: 'Claro', dark: 'Oscuro' };
 export const PROFILE_LABELS = { alto: 'Apoyo alto', medio: 'Apoyo medio', ligero: 'Apoyo ligero' };
 export const rateLabel = (r) => `${r}x`;
 
@@ -168,7 +151,7 @@ export function routeSummary({ profile, modules }, chosen) {
     h('a', { class: 'button button--quiet', href: '#/rol' }, chosen ? 'Cambiar perfil' : 'Elegir mi perfil'));
 }
 
-/** AccessibilityQuickDrawer: panel dentro de la página (no modal), con AccessibilityBar. */
+/** AccessibilityQuickControl: panel dentro de la página (no modal). */
 function quickDrawer(roleLink) {
   const drawer = h('section', { class: 'drawer', id: 'quick-drawer', 'aria-label': 'Ajustes de lectura y audio', hidden: true },
     h('div', { class: 'a11y-bar' }, fontSelector(), themeSelector(), rateSelector(),

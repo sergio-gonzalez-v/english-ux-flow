@@ -1,77 +1,94 @@
 /* ==========================================================================
-   English UX Flow · Design tokens v2.3 (estilo editorial, multi-rol)
-   Documentación: curso-ingles/design.md · Reglas: /CLAUDE.md §3 y §6
-   Arquitectura en 3 niveles (skill 03-ui-design-system-wcag):
-     1. Primitivos   → valores crudos. Los de color y familia no se usan directo
-                       en componentes; las escalas (espacio, radio, tamaño) sí.
-     2. Semánticos   → significado. Cambian por tema (crema / melocotón / oscuro).
-     3. Componente   → decisiones de cada componente.
-   Tema:   <html data-theme="cream | peach | dark">   (default: cream)
+   English UX Flow · Design tokens v3.0 (editorial, hero oscuro)
+   Documentación: curso-ingles/design.md · Reglas: /CLAUDE.md
+   3 capas: primitivos → semánticos (por tema) → componente.
+     Los primitivos de color y familia no se usan directo en componentes;
+     las escalas (espacio, radio, tamaño) sí.
+   Tema:   <html data-theme="cream | light | dark">   (default: cream)
    Fuente: <html data-font="lexend | atkinson">       (default: lexend)
    Prohibido: #FFFFFF, #000000, height fijo en contenedores de texto,
-   cursivas, subrayados, text-transform: uppercase, pares rojo-verde.
+   cursivas, subrayados, text-transform: uppercase, rojo punitivo.
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
    1. PRIMITIVOS
    -------------------------------------------------------------------------- */
 :root {
-  /* Neutros cálidos (sin blanco ni negro puros) */
-  --color-cream-25: #FEFDFB;     /* blanco roto: se ve blanco sin ser #FFFFFF */
-  --color-cream-50: #FBF8F2;
-  --color-cream-100: #F6F1E7;
-  --color-cream-300: #DDD3C2;    /* borde sutil */
-  --color-peach-100: #F5E2CA;
-  --color-peach-200: #EDD1B0;
-  --color-peach-400: #CFAE86;    /* borde sutil */
-  --color-charcoal-900: #222222;
-  --color-charcoal-700: #4A4540;
-  --color-stone-500: #6B635A;
-  --color-stone-400: #9A9186;
-  --color-night-900: #1E1C1A;
-  --color-night-800: #2A2724;
-  --color-night-600: #47413B;    /* borde sutil */
-  --color-paper-100: #ECE6DA;
-  --color-paper-300: #C9C1B4;
+  /* Neutros oscuros y de apoyo (Slate / Ink) */
+  --primitive-ink-950: #0F1420;
+  --primitive-ink-900: #171E2E;
+  --primitive-ink-800: #232C40;
+  --primitive-ink-700: #334155;
+  --primitive-ink-600: #4A5568;
+  --primitive-ink-500: #5B6779;
+  --primitive-ink-450: #7E8DA3;
+  --primitive-ink-400: #94A3B8;
+  --primitive-ink-300: #B8C2D1;
+  --primitive-ink-200: #CBD5E1;
+  --primitive-ink-100: #E2E8F0;
+  --primitive-ink-50: #ECEEF2;
 
-  /* Roles de color (oscuros para fondo claro) */
-  --color-petrol-700: #0B5563;   /* azul petróleo */
-  --color-violet-700: #5B3D8A;   /* violeta suave oscuro */
-  --color-ochre-700: #7A4A00;    /* ocre / ámbar oscuro */
-  --color-sage-700: #3B6346;     /* verde salvia oscuro */
+  /* Neutros cálidos (Crema) */
+  --primitive-cream-50: #FBF8F2;
+  --primitive-cream-100: #F6F1E7;
+  --primitive-cream-200: #EAE1D1;
+  --primitive-cream-300: #DDD3C2;
+  --primitive-cream-600: #6B635A;
+  --primitive-cream-700: #4A4540;
+  --primitive-cream-ink: #222222;
 
-  /* Roles de color (claros para modo oscuro mate) */
-  --color-petrol-300: #7FC8D4;
-  --color-violet-300: #C3AEE8;
-  --color-ochre-300: #E3B567;
-  --color-sage-300: #9CCBA6;
+  /* Neutros claros (Light suave) */
+  --primitive-light-50: #F8F9FB;
+  --primitive-light-100: #F1F4F8;
+  --primitive-light-200: #E3E8F0;
 
-  /* Tintes de fondo para estados (con texto primario encima) */
-  --color-petrol-50: #DCEBEC;
-  --color-sage-50: #E1ECDF;
-  --color-petrol-950: #16343A;
-  --color-sage-950: #1F3324;
+  /* Índigo y morado */
+  --primitive-indigo-950: #242B4F;
+  --primitive-indigo-700: #3730A3;
+  --primitive-indigo-600: #4F46E5;
+  --primitive-indigo-300: #A5B4FC;
+  --primitive-indigo-100: #E0E7FF;
+  --primitive-purple-700: #5B3D8A;
+  --primitive-purple-300: #C3AEE8;
+
+  /* Esmeralda (progreso y acierto) */
+  --primitive-emerald-950: #112A22;
+  --primitive-emerald-700: #047857;
+  --primitive-emerald-600: #059669;
+  --primitive-emerald-300: #6EE7B7;
+  --primitive-emerald-100: #D1FAE5;
+
+  /* Ámbar (vocabulario UX y pista) */
+  --primitive-amber-800: #7A4A00;
+  --primitive-amber-300: #F3C77A;
+  --primitive-amber-100: #FEF3C7;
 
   /* Tipografía: familias */
-  --font-lexend: "Lexend", "Atkinson Hyperlegible", Verdana, Arial, sans-serif;
-  --font-atkinson: "Atkinson Hyperlegible", "Lexend", Verdana, Arial, sans-serif;
+  --font-lexend: "Lexend", system-ui, sans-serif;
+  --font-atkinson: "Atkinson Hyperlegible", system-ui, sans-serif;
 
-  /* Tipografía: escala (cuerpo 18px; encabezados ≥ 20% mayores) */
-  --font-size-100: 1rem;       /* 16px · solo etiquetas secundarias */
+  /* Tipografía: tamaño, interlineado y espacio entre letras por escalón */
+  --font-size-100: 1rem;       /* 16px · etiquetas y chips */
   --font-size-200: 1.125rem;   /* 18px · cuerpo */
-  --font-size-300: 1.375rem;   /* 22px · h3 / frase en tarjeta */
-  --font-size-400: 1.625rem;   /* 26px · h2 */
-  --font-size-500: 2rem;       /* 32px · h1 */
-  --font-size-600: 2.25rem;    /* 36px · titular del Dashboard en móvil */
-  --font-size-700: 3rem;       /* 48px · titular del Dashboard en pantalla ancha */
-  --font-weight-regular: 400;
-  --font-weight-bold: 700;     /* único énfasis permitido */
-  --line-height-body: 1.5;
-  --line-height-heading: 1.3;
-  --letter-spacing-body: 0.04em;
+  --font-size-300: 1.375rem;   /* 22px · frase en inglés y título de módulo */
+  --font-size-400: 1.75rem;    /* 28px · título de sección */
+  --font-size-500: 1.875rem;   /* 30px · titular (36px desde 960px) */
+  --line-height-100: 1.5;
+  --line-height-200: 1.55;
+  --line-height-300: 1.45;
+  --line-height-400: 1.3;
+  --line-height-500: 1.2;
+  --letter-spacing-100: 0.03em;
+  --letter-spacing-200: 0.035em;
+  --letter-spacing-300: 0.03em;
+  --letter-spacing-400: 0.02em;
+  --letter-spacing-500: 0.01em;
   --word-spacing-body: 0.16em;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
 
-  /* Espaciado (base 4px / 8px) */
+  /* Espaciado (base 4px) */
   --space-1: 0.25rem;  /* 4px */
   --space-2: 0.5rem;   /* 8px */
   --space-3: 0.75rem;  /* 12px */
@@ -79,12 +96,13 @@
   --space-5: 1.5rem;   /* 24px */
   --space-6: 2rem;     /* 32px */
   --space-7: 3rem;     /* 48px */
-  --space-8: 4.5rem;   /* 72px · entre secciones */
+  --space-8: 4rem;     /* 64px */
 
-  /* Radios amplios */
+  /* Radios */
   --radius-sm: 0.5rem;   /* 8px */
   --radius-md: 0.75rem;  /* 12px */
-  --radius-lg: 1.25rem;  /* 20px */
+  --radius-lg: 1rem;     /* 16px */
+  --radius-xl: 1.5rem;   /* 24px */
   --radius-pill: 9999px;
 
   /* Bordes */
@@ -93,21 +111,18 @@
   --border-width-3: 3px;
 
   /* Tamaños mínimos (nunca alturas fijas) */
-  --size-touch-min: 3rem;        /* 48px · ≥ 44px mobile WCAG 2.5.8 */
-  --size-play-min: 5rem;         /* 80px · botón Play grande */
+  --size-touch-min: 3rem;        /* 48px */
   --size-icon-md: 1.5rem;        /* 24px */
   --size-icon-lg: 2.25rem;       /* 36px */
-  --size-swatch: 1.75rem;        /* 28px · muestra de color */
-  --size-swatch-sm: 0.75rem;     /* 12px · punto de la línea de bloques */
+  --size-swatch: 1.75rem;        /* 28px · muestra de color, número y check */
   --size-page-max: 72rem;        /* Dashboard y módulos */
   --size-focus-max: 40rem;       /* pantallas de una sola idea */
   --size-progress-min: 0.5rem;   /* 8px · barra de progreso */
-  --size-reading-max: 65ch;
-  --size-lead-max: 56ch;         /* párrafo de apoyo del titular */
+  --size-reading-max: 55ch;
 
-  /* Elevación difusa (carbón translúcido, nunca negro puro) */
-  --shadow-1: 0 1px 2px rgb(34 34 34 / 0.05), 0 4px 16px rgb(34 34 34 / 0.05);
-  --shadow-2: 0 2px 4px rgb(34 34 34 / 0.06), 0 12px 32px rgb(34 34 34 / 0.10);
+  /* Elevación (tinta translúcida, nunca negro puro) */
+  --shadow-1: 0 2px 10px rgb(15 20 32 / 0.05);
+  --shadow-2: 0 8px 24px rgb(15 20 32 / 0.08);
   --shadow-none: 0 0 0 0 transparent;
 
   /* Motion: micro-interacciones de 150 a 220 ms */
@@ -124,77 +139,73 @@
 }
 
 /* --------------------------------------------------------------------------
-   2. SEMÁNTICOS · tema Crema (default, modo claro)
-   Contrastes medidos sobre --bg-cream (#F6F1E7):
-   texto 14.13 · muted 8.42 · action 7.48 · connector 7.52 · ux 6.65 ·
-   feedback-ok 6.10 · borde de control 5.24
+   2. SEMÁNTICOS · tema Crema (default)
    -------------------------------------------------------------------------- */
 :root,
 [data-theme="cream"] {
   color-scheme: light;
 
-  --bg-cream: var(--color-cream-100);
-  --bg-peach: var(--color-peach-200);
+  --bg-page: var(--primitive-cream-100);
+  --bg-surface: var(--primitive-cream-50);
+  --text-primary: var(--primitive-cream-ink);
+  --text-secondary: var(--primitive-cream-700);
+  --border-subtle: var(--primitive-cream-300);     /* solo decorativo */
+  --border-control: var(--primitive-cream-600);    /* controles, ≥ 3:1 */
 
-  --bg-page: var(--bg-cream);
-  --bg-content: var(--color-cream-25);    /* contenido bajo el hero del Dashboard */
-  --bg-surface: var(--color-cream-50);
-  --text-primary: var(--color-charcoal-900);
-  --text-secondary: var(--color-charcoal-700);
-  --border-control: var(--color-stone-500);   /* controles, ≥ 3:1 */
-  --border-subtle: var(--color-cream-300);    /* solo decorativo */
+  /* Hero: siempre oscuro. --accent-primary no se usa encima (1.85:1). */
+  --bg-hero: var(--primitive-ink-950);
+  --text-on-hero: var(--primitive-light-100);
+  --accent-on-hero: var(--primitive-indigo-300);
+  --text-on-accent-hero: var(--primitive-ink-950);
 
-  --role-action: var(--color-petrol-700);
-  --role-connector: var(--color-violet-700);
-  --role-ux: var(--color-ochre-700);
-  --role-neutral: var(--text-primary);
-  --role-feedback-ok: var(--color-sage-700);
+  --accent-primary: var(--primitive-indigo-700);
+  --text-on-accent: var(--primitive-light-100);
+  --accent-primary-soft: var(--primitive-indigo-100);
 
-  --bg-selected: var(--color-petrol-50);
-  --bg-feedback-ok: var(--color-sage-50);
-  --bg-interactive: var(--role-action);
-  --text-on-interactive: var(--color-cream-50);   /* 7.94 sobre petrol-700 */
-  --focus-ring: var(--color-petrol-700);
-  --text-accent: var(--role-action);      /* palabra clave del titular */
-  --bg-halo: var(--bg-selected);          /* círculo suave, solo decorativo */
+  --status-progress: var(--primitive-emerald-700);
+  --status-progress-bg: var(--primitive-emerald-100);
+  --status-review-border: var(--primitive-amber-800);
+
+  /* Código de color lingüístico */
+  --ling-verb: var(--primitive-indigo-700);
+  --ling-connector: var(--primitive-purple-700);
+  --ling-ux-term: var(--primitive-amber-800);
+
   --elevation-card: var(--shadow-1);
   --elevation-panel: var(--shadow-2);
 }
 
-/* Tema Melocotón (alternativa BDA cálida, modo claro)
-   Contrastes sobre #EDD1B0: texto 10.87 · muted 6.47 · action 5.75 ·
-   connector 5.79 · ux 5.11 · feedback-ok 4.69 · borde 4.03 (≥ 3 controles) */
-[data-theme="peach"] {
+/* Tema Light (editorial suave) */
+[data-theme="light"] {
   color-scheme: light;
-  --bg-page: var(--bg-peach);
-  --bg-content: var(--color-peach-100);
-  --bg-surface: var(--color-peach-100);
-  --border-subtle: var(--color-peach-400);
+  --bg-page: var(--primitive-light-100);
+  --bg-surface: var(--primitive-light-50);
+  --text-primary: var(--primitive-ink-900);
+  --text-secondary: var(--primitive-ink-600);
+  --border-subtle: var(--primitive-light-200);
+  --border-control: var(--primitive-ink-500);
 }
 
-/* Tema Oscuro mate (modo dual obligatorio; sin negro ni blanco puros)
-   Contrastes sobre #1E1C1A: texto 13.67 · muted 9.52 · action 8.99 ·
-   connector 8.53 · ux 8.96 · feedback-ok 9.31 · borde 5.48 */
+/* Tema Dark (nocturno). Sin sombras: separan la superficie y el borde. */
 [data-theme="dark"] {
   color-scheme: dark;
-  --bg-page: var(--color-night-900);
-  --bg-content: var(--color-night-800);
-  --bg-surface: var(--color-night-800);
-  --text-primary: var(--color-paper-100);
-  --text-secondary: var(--color-paper-300);
-  --border-control: var(--color-stone-400);
-  --border-subtle: var(--color-night-600);
-
-  --role-action: var(--color-petrol-300);
-  --role-connector: var(--color-violet-300);
-  --role-ux: var(--color-ochre-300);
-  --role-feedback-ok: var(--color-sage-300);
-
-  --bg-selected: var(--color-petrol-950);
-  --bg-feedback-ok: var(--color-sage-950);
-  --text-on-interactive: var(--color-night-900);
-  --focus-ring: var(--color-petrol-300);
-  --elevation-card: var(--shadow-none);   /* en oscuro separa el borde, no la sombra */
+  --bg-page: var(--primitive-ink-950);
+  --bg-surface: var(--primitive-ink-900);
+  --text-primary: var(--primitive-ink-50);
+  --text-secondary: var(--primitive-ink-300);
+  --border-subtle: var(--primitive-ink-800);
+  --border-control: var(--primitive-ink-450);
+  --bg-hero: var(--primitive-ink-900);
+  --accent-primary: var(--primitive-indigo-300);
+  --text-on-accent: var(--primitive-ink-950);
+  --accent-primary-soft: var(--primitive-indigo-950);
+  --status-progress: var(--primitive-emerald-300);
+  --status-progress-bg: var(--primitive-emerald-950);
+  --status-review-border: var(--primitive-amber-300);
+  --ling-verb: var(--primitive-indigo-300);
+  --ling-connector: var(--primitive-purple-300);
+  --ling-ux-term: var(--primitive-amber-300);
+  --elevation-card: var(--shadow-none);
   --elevation-panel: var(--shadow-none);
 }
 
@@ -207,17 +218,8 @@
   --font-body: var(--font-atkinson);
 }
 
-:root {
-  --text-body-size: var(--font-size-200);
-  --text-body-line-height: var(--line-height-body);
-  --text-body-letter-spacing: var(--letter-spacing-body);
-  --text-body-max-width: var(--size-reading-max);
-  --text-phrase-size: var(--font-size-300);
-  --text-heading-size: var(--font-size-400);
-}
-
 /* --------------------------------------------------------------------------
-   3. COMPONENTE (anatomía y estados en design.md §5)
+   3. COMPONENTE (anatomía y estados en design.md §6)
    -------------------------------------------------------------------------- */
 :root {
   /* Comunes */
@@ -225,101 +227,88 @@
   --control-padding-inline: var(--space-4);
   --control-padding-block: var(--space-3);
   --control-radius: var(--radius-md);
-  --control-border: var(--border-width-1) solid var(--border-control);   /* fino y con contraste ≥ 3:1 */
+  --control-border: var(--border-width-1) solid var(--border-control);
+  --card-bg: var(--bg-surface);
   --card-border: var(--border-width-1) solid var(--border-subtle);
   --card-radius: var(--radius-lg);
   --card-padding: var(--space-5);
-  --focus-outline: var(--border-width-3) solid var(--focus-ring);
+  --card-gap: var(--space-4);
+  --focus-outline: var(--border-width-3) solid var(--accent-primary);
   --focus-offset: var(--border-width-2);
 
   /* Button */
-  --button-radius: var(--radius-pill);
-  --button-padding-inline: var(--space-5);
-  --button-primary-bg: var(--bg-interactive);
-  --button-primary-text: var(--text-on-interactive);
+  --btn-radius: var(--radius-pill);
+  --btn-padding-inline: var(--space-5);
+  --btn-primary-bg: var(--accent-primary);
+  --btn-primary-text: var(--text-on-accent);
+  --btn-quiet-text: var(--accent-primary);
 
-  /* Eyebrow y etiqueta de bloque */
-  --eyebrow-size: var(--font-size-100);
+  /* EditorialHero */
+  --hero-bg: var(--bg-hero);
+  --hero-radius: var(--radius-xl);
+  --hero-gap: var(--space-4);
+  --hero-text: var(--text-on-hero);
+  --hero-title-accent: var(--accent-on-hero);
+  --hero-btn-primary-bg: var(--accent-on-hero);
+  --hero-btn-primary-text: var(--text-on-accent-hero);
+  --hero-btn-border: var(--border-width-1) solid var(--text-on-hero);
+  --hero-focus-ring: var(--accent-on-hero);
+
+  /* ProgressSummaryCard y ModuleAccordion */
+  --progress-track: var(--border-subtle);
+  --progress-fill: var(--status-progress);
+  --module-check-color: var(--status-progress);
+  --module-check-bg: var(--status-progress-bg);
+  --module-title-accent: var(--accent-primary);
+
+  /* Tag y Eyebrow */
   --eyebrow-color: var(--text-secondary);
-  --tag-bg: var(--bg-selected);
+  --tag-bg: var(--accent-primary-soft);
   --tag-text: var(--text-primary);
   --tag-radius: var(--radius-pill);
   --tag-padding: var(--space-1) var(--space-3);
 
-  /* BlockFilter (chips píldora) */
+  /* BlockFilter */
   --filter-radius: var(--radius-pill);
   --filter-gap: var(--space-2);
-  --filter-active-bg: var(--bg-interactive);
-  --filter-active-text: var(--text-on-interactive);
+  --filter-active-bg: var(--accent-primary);
+  --filter-active-text: var(--text-on-accent);
 
-  /* BlockTimeline */
-  --timeline-line: var(--border-width-2) solid var(--border-subtle);
-  --timeline-dot: var(--role-action);
-  --timeline-gap: var(--space-7);
-
-  /* AccessibilityBar y AccessibilityQuickDrawer */
+  /* AccessibilityQuickControl */
   --a11y-bar-gap: var(--space-5);
   --a11y-chip-radius: var(--radius-md);
   --a11y-chip-padding: var(--space-2);
-  --a11y-chip-selected-bg: var(--bg-selected);
-  --a11y-chip-selected-border: var(--role-action);
+  --a11y-chip-selected-bg: var(--accent-primary-soft);
+  --a11y-chip-selected-border: var(--accent-primary);
   --drawer-bg: var(--bg-surface);
   --drawer-padding: var(--space-4);
   --drawer-elevation: var(--elevation-panel);
 
-  /* ModuleCard */
-  --module-card-padding: var(--card-padding);
-  --module-card-gap: var(--space-3);
-  --module-card-radius: var(--card-radius);
-  --module-card-bg: var(--bg-surface);
-  --module-metric-size: var(--font-size-400);
-  --module-link-color: var(--role-action);
-  --module-progress-min-height: var(--size-progress-min);
-  --module-progress-track: var(--border-subtle);
-  --module-progress-fill: var(--role-action);
+  /* AudioPlayerCard */
+  --audio-cta-size: 5rem;            /* 80px · el botón protagonista */
+  --audio-cta-bg: var(--accent-primary);
+  --audio-cta-icon: var(--text-on-accent);
+  --audio-speed-bg-active: var(--accent-primary);
+  --audio-speed-text-active: var(--text-on-accent);
+  --audio-pulse-color: var(--accent-primary);
+  --audio-speaking-bg: var(--accent-primary-soft);
 
-  /* AudioFirstCard */
-  --audio-card-padding: var(--card-padding);
-  --audio-card-gap: var(--space-5);
-  --audio-card-radius: var(--card-radius);
-  --audio-card-bg: var(--bg-surface);
-  --audio-phrase-size: var(--font-size-400);
-  --audio-play-min-size: var(--size-play-min);
-  --audio-play-bg: var(--bg-interactive);
-  --audio-play-icon: var(--text-on-interactive);
-  --audio-pulse-color: var(--role-action);
-
-  /* QuickCheckOption */
+  /* PracticeOptionCard */
   --option-min-height: var(--size-touch-min);
   --option-padding: var(--space-4);
   --option-radius: var(--radius-md);
   --option-bg: var(--bg-surface);
   --option-border: var(--control-border);
-  --option-selected-bg: var(--bg-selected);
-  --option-selected-border: var(--role-action);
-  --option-ok-bg: var(--bg-feedback-ok);
-  --option-ok-border: var(--role-feedback-ok);
+  --option-selected-bg: var(--accent-primary-soft);
+  --option-selected-border: var(--accent-primary);
+  --option-ok-bg: var(--status-progress-bg);
+  --option-ok-border: var(--status-progress);
+  --option-review-border: var(--status-review-border);
 
   /* ProgressHeader */
   --progress-header-border: var(--card-border);
   --progress-header-padding: var(--space-2) var(--space-4);
   --progress-header-gap: var(--space-3);
-  --progress-back-min-size: var(--size-touch-min);
-
-  /* DashboardHero */
-  --hero-gap: var(--space-4);
-  --hero-banner-bg: var(--bg-page);
-  --hero-content-bg: var(--bg-content);
-  --hero-title-size: var(--font-size-600);
-  --hero-title-accent: var(--text-accent);
-  --hero-halo: var(--bg-halo);
-  --hero-flow-max: 24rem;
-
-  /* ProfileStepCard */
-  --step-card-padding: var(--card-padding);
-  --step-card-gap: var(--space-4);
-  --step-card-radius: var(--card-radius);
-  --step-card-bg: var(--bg-surface);
 
   /* RouteSummary y RoleSelector */
   --route-gap: var(--space-4);
@@ -329,7 +318,7 @@
 
 @media (min-width: 60rem) {
   :root {
-    --hero-title-size: var(--font-size-700);
+    --font-size-500: 2.25rem;   /* 36px */
   }
 }
 

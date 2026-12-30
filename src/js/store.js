@@ -4,7 +4,8 @@ const KEY = 'english-ux-flow:v2';
 const OLD_KEY = 'english-ux-flow:v1';
 
 export const FONTS = ['lexend', 'atkinson'];
-export const THEMES = ['cream', 'peach', 'dark'];
+// Quien tenía Melocotón (hasta la v2.3) pasa a Crema, el valor por defecto (D-28).
+export const THEMES = ['cream', 'light', 'dark'];
 export const RATES = [0.75, 1, 1.25];
 export const PROFILES = ['alto', 'medio', 'ligero'];
 export const DEFAULT_PROFILE = 'medio';
