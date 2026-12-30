@@ -1,11 +1,14 @@
 // Vista 05 · Micro-lección: 1 idea por pantalla, adaptada al perfil.
 // Pantalla A (escuchar): AudioPlayerCard. Pantalla B (practicar): pregunta + 2 PracticeOptionCard.
-import { h, icon, announce, phrase, phonetic, playButton, progressHeader, rateSelector, speechNotice, tag } from '../ui.js';
+import {
+  h, icon, announce, hardButton, lingLegend, phrase, phonetic, playButton, progressHeader, rateSelector, saveButton, speechNotice, tag,
+} from '../ui.js';
 import { adaptationFor, markCardDone } from '../store.js';
 
 const header = (mod, n, stage) => progressHeader({
   title: `${stage} ${n}/${mod.cards.length}`, subtitle: mod.title,
   back: { href: '#/modulos', label: 'Volver a los módulos' },
+  segments: { current: n, total: mod.cards.length },
 });
 
 const block = (label, ...content) => h('div', { class: 'audio-card__block' }, h('h2', { class: 'label' }, label), content);
@@ -29,16 +32,15 @@ export function renderListen(mod, index, courseBlock) {
   const phraseEl = phrase(card);
   return [
     header(mod, index + 1, 'Escuchar'),
-    h('main', { class: 'screen' },
+    h('main', { class: 'screen screen--lesson' },
       speechNotice(),
       h('section', { class: 'audio-card', 'aria-labelledby': 'audio-title' },
-        tag(courseBlock.shortTitle),
+        h('div', { class: 'audio-card__top' }, tag(courseBlock.shortTitle), saveButton(card)),
         h('h1', { id: 'audio-title', class: 'card-title', tabindex: '-1' }, 'Escucha la frase'),
         playButton({ text: card.audio, label: `Escuchar frase: ${card.phrase}`, highlightIn: phraseEl }),
         rateSelector({ compact: true }),
-        h('hr', { class: 'divider', 'aria-hidden': 'true' }),
         phoneticBlock(card, adaptationFor(mod).phonetics),
-        block('Frase', phraseEl),
+        block('Frase', phraseEl, lingLegend()),
         block('Significa', h('p', {}, card.meaning)),
       ),
       h('nav', { class: 'actions', 'aria-label': 'Siguiente paso' },
@@ -99,7 +101,7 @@ export function renderPractice(mod, index, nextHref, courseBlock) {
   const listen = card.practice === 'listen';
   return [
     header(mod, index + 1, 'Practicar'),
-    h('main', { class: 'screen' },
+    h('main', { class: 'screen screen--lesson' },
       speechNotice(),
       h('section', { class: 'practice', 'aria-labelledby': 'question' },
         tag(courseBlock.shortTitle),
@@ -108,10 +110,11 @@ export function renderPractice(mod, index, nextHref, courseBlock) {
         // En las preguntas de oído la frase no se muestra escrita (RN-11).
         listen ? null : phrase(card),
         adaptation.phonetics === 'always' ? block('Cómo suena', phonetic(card.phonetic)) : null,
-        options),
+        options,
+        h('div', { class: 'mark-row' }, hardButton(card))),
       h('nav', { class: 'actions', 'aria-label': 'Siguiente paso' },
         next,
-        h('a', { class: 'button', href: `#/m/${mod.id}/${index + 1}` }, 'Volver a la frase')),
+        h('a', { class: 'button button--quiet', href: `#/m/${mod.id}/${index + 1}` }, 'Volver a la frase')),
     ),
   ];
 }

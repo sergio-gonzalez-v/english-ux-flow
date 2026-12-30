@@ -1,5 +1,6 @@
 // Vistas 02 y 03 · Configuración visual y test de comodidad de lectura.
-import { h, icon, announce, tag, fontSelector, themeSelector, progressHeader, PROFILE_LABELS } from '../ui.js';
+import { h, icon, announce, tag, fontSelector, rateSelector, themeSelector, progressHeader, speechNotice, PROFILE_LABELS } from '../ui.js';
+import * as speech from '../speech.js';
 import { getProfile, getRole, setProfile, DEFAULT_PROFILE } from '../store.js';
 
 // Cada respuesta suma apoyo: 0 (poco) a 2 (mucho). No mide inglés ni diagnostica.
@@ -33,6 +34,31 @@ const CHANGES = {
 /** Lo que falta después del test: elegir perfil o, si ya se eligió, ver los módulos. */
 const afterTest = () => (getRole() ? '#/modulos' : '#/rol');
 
+const VOICE_SAMPLE = { audio: "Hello, let's practice your English today.", meaning: 'Hola, vamos a practicar tu inglés hoy.' };
+
+/** Probar voz: oye la voz del dispositivo antes de empezar. La frase en inglés solo se oye, no se muestra. */
+function voiceTest() {
+  if (!speech.isSupported) return speechNotice();
+  let playing = false;
+  const text = h('span', {});
+  const btn = h('button', { type: 'button', class: 'button' });
+  const help = h('p', { class: 'muted' }, 'Oirás una frase corta en inglés con la velocidad elegida.');
+  const set = (value) => {
+    playing = value;
+    text.textContent = value ? 'Detener' : 'Probar voz';
+    btn.replaceChildren(icon(value ? 'pause' : 'sound'), text);
+  };
+  btn.addEventListener('click', () => {
+    if (playing) { speech.stop(); set(false); announce('Audio detenido'); return; }
+    speech.speak(VOICE_SAMPLE.audio, { onStart: () => set(true), onEnd: () => set(false) });
+    help.textContent = `Dice: «${VOICE_SAMPLE.meaning}» ${speech.hasEnglishVoice()
+      ? 'Si no la oyes, sube el volumen o abre el curso en Chrome, Edge o Safari.'
+      : 'Este dispositivo no tiene una voz en inglés y puede sonar distinto. Prueba en Chrome, Edge o Safari.'}`;
+  });
+  set(false);
+  return h('div', { class: 'voice-test' }, btn, help);
+}
+
 export function renderConfig() {
   return [
     progressHeader({ title: 'Paso 1 de 3', subtitle: 'Tu lectura', back: { href: '#/', label: 'Volver al inicio' }, settings: false }),
@@ -40,7 +66,8 @@ export function renderConfig() {
       h('div', { class: 'stack' },
         h('h1', { class: 'page-title page-title--large', tabindex: '-1' }, 'Elige cómo quieres ', h('span', { class: 'accent' }, 'leer')),
         h('p', { class: 'lead' }, 'Lo ves al instante. Puedes cambiarlo cuando quieras en Ajustes.')),
-      h('div', { class: 'a11y-bar' }, fontSelector(), themeSelector()),
+      h('div', { class: 'a11y-bar' }, fontSelector(), themeSelector(), rateSelector()),
+      voiceTest(),
       h('section', { class: 'step-card', 'aria-label': 'Ejemplo de lectura' },
         tag('Así se verá el texto'),
         h('p', {}, 'Escucha primero, lee después. Una idea por pantalla.')),

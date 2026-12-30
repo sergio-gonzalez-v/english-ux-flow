@@ -1,5 +1,5 @@
 // Caché local del curso en localStorage (RN-15). Sin cuentas ni backend.
-// Guarda: preferencias, resultado del test, perfil profesional, módulos adaptados y progreso.
+// Guarda: preferencias, test, perfil profesional, módulos adaptados, progreso, favoritas y frases que costaron.
 const KEY = 'english-ux-flow:v2';
 const OLD_KEY = 'english-ux-flow:v1';
 
@@ -32,6 +32,8 @@ const defaults = () => ({
   role: null, // id de profiles.json · null si aún no se eligió
   adapted: {}, // { [moduleId]: { suggestedRate, phonetics, distractor, showGloss } }
   progress: {}, // { [moduleId]: [cardId, ...] }
+  favorites: [], // [cardId, ...] · frases guardadas con la estrella
+  pendingPhrases: [], // [cardId, ...] · marcadas con «Me costó». No afectan al progreso
 });
 
 function sanitize(raw) {
@@ -49,6 +51,9 @@ function sanitize(raw) {
       const newId = RENAMED[id];
       s.progress[newId || id] = newId ? cards.map((c) => `${newId}-${String(c).split('-c')[1]}`) : cards;
     }
+  }
+  for (const list of ['favorites', 'pendingPhrases']) {
+    if (Array.isArray(raw[list])) s[list] = [...new Set(raw[list].filter((id) => typeof id === 'string'))];
   }
   if (typeof raw.role === 'string') s.role = raw.role;
   else if (raw.version !== 3 && (s.profile || Object.keys(s.progress).length)) s.role = PREVIOUS_ROLE;
@@ -135,6 +140,20 @@ export function markCardDone(moduleId, cardId) {
   state.progress[moduleId] = [...done];
   write();
 }
+
+/* ---------- Favoritas y «Me costó» ---------- */
+/** Agrega o quita una frase de la lista. Devuelve si quedó dentro. */
+function toggleIn(list, cardId) {
+  const inside = state[list].includes(cardId);
+  state[list] = inside ? state[list].filter((id) => id !== cardId) : [...state[list], cardId];
+  write();
+  return !inside;
+}
+export const getFavorites = () => [...state.favorites];
+export const isFavorite = (cardId) => state.favorites.includes(cardId);
+export const toggleFavorite = (cardId) => toggleIn('favorites', cardId);
+export const isPendingPhrase = (cardId) => state.pendingPhrases.includes(cardId);
+export const togglePendingPhrase = (cardId) => toggleIn('pendingPhrases', cardId);
 
 export const hasProgress = () => Object.values(state.progress).some((cards) => cards.length > 0);
 export const hasStarted = () => Boolean(state.profile) || hasProgress();

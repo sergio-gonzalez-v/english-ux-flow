@@ -20,6 +20,12 @@ function pickVoice() {
     en[0] || null;
 }
 
+/** Hay una voz en inglés instalada en el dispositivo o en el navegador. */
+export function hasEnglishVoice() {
+  if (!voice) pickVoice();
+  return Boolean(voice);
+}
+
 if (isSupported) {
   pickVoice();
   synth.addEventListener?.('voiceschanged', pickVoice);

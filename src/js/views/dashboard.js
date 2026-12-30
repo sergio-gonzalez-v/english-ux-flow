@@ -1,5 +1,5 @@
 // Vista 01 · Dashboard: hero oscuro con resumen de progreso, método, bloques y cierre.
-import { h, icon, calmClosing, progressBar, progressHeader, resetControl, routeSummary, speechNotice, stepMark } from '../ui.js';
+import { h, icon, calmClosing, progressBar, progressHeader, resetControl, routeSize, speechNotice, stepMark } from '../ui.js';
 import { hasSavedData, hasStarted, getProfile, getRole } from '../store.js';
 import { isComplete, nextPending } from './home.js';
 
@@ -53,10 +53,11 @@ export function renderDashboard(data, { onReset, justReset = false }) {
               h('p', { class: 'lead' }, 'Frases cortas para tus reuniones y entrevistas. Pensado para personas con dislexia.'),
               h('div', { class: 'button-row' },
                 mainAction(),
-                started
-                  ? h('a', { class: 'button', href: '#/config' }, 'Ajustar mi lectura')
-                  : h('a', { class: 'button', href: '#/modulos' }, 'Ver los módulos')),
-              routeSummary(data, Boolean(getRole()))),
+                started ? h('a', { class: 'button', href: '#/config' }, 'Ajustar mi lectura') : null),
+              // Un solo camino de entrada: sin atajos que salten la configuración.
+              getRole()
+                ? h('p', {}, h('strong', {}, `Ruta: ${data.profile.label}`), ` ·\u00a0${routeSize(data)}`)
+                : h('p', {}, 'Empiezas con 3 pasos cortos: tu lectura, tu comodidad y tu perfil.')),
             progressSummary(data, started)))),
       h('div', { class: 'screen screen--wide' },
         speechNotice(),

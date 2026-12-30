@@ -1,5 +1,7 @@
 // Piezas compartidas de interfaz. Todo se crea con nodos del DOM (sin innerHTML con datos).
-import { getPrefs, setPref, activeRate, RATES, FONTS, THEMES } from './store.js';
+import {
+  getPrefs, setPref, activeRate, getRole, isFavorite, toggleFavorite, isPendingPhrase, togglePendingPhrase, RATES, FONTS, THEMES,
+} from './store.js';
 import * as speech from './speech.js';
 
 /** Crea un elemento: h('p', { class: 'x', onClick: fn }, 'texto', otroNodo) */
@@ -35,6 +37,8 @@ const ICONS = {
   text: [['path', { d: 'M5 7h14M5 12h14M5 17h8', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round' }]],
   next: [['path', { d: 'M5 12h13M13 6.5 18.5 12 13 17.5', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
   down: [['path', { d: 'M5.5 9 12 15.5 18.5 9', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
+  star: [['path', { d: 'm12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8Z', fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linejoin': 'round' }]],
+  flag: [['path', { d: 'M6 20.5v-16h11.5L15 8.5l2.5 4H6', fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
   check: [['path', { d: 'm5 12.5 5 4.5 9-10', fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
 };
 
@@ -60,6 +64,32 @@ export const stepMark = (n, done = false) =>
 /** Barra de avance. Es decorativa: el dato va en texto al lado. */
 export const progressBar = (done, total) => h('span', { class: 'progress', 'aria-hidden': 'true' },
   h('span', { class: 'progress__fill', style: `inline-size: ${(done / total) * 100}%` }));
+
+/** Barra fina de la lección: un segmento por frase. Decorativa: el título ya dice «1/3». */
+const segmentBar = ({ current, total }) => h('span', { class: 'segments', 'aria-hidden': 'true' },
+  Array.from({ length: total }, (_, i) => h('span', { class: `segments__item${i < current ? ' is-on' : ''}` })));
+
+/**
+ * Acordeón: cabecera con título y detalle, y un panel que se abre y se cierra.
+ * Lo usan ModuleAccordion y el acordeón de perfiles.
+ * @param {{id:string, title:string, detail:string|Node, mark?:Node, open:boolean, level?:string}} cfg
+ */
+export function accordion({ id, title, detail, mark = null, open, level = 'h3' }, ...content) {
+  const panel = h('div', { class: 'module__panel', id: `panel-${id}`, hidden: !open }, content);
+  const toggle = h('button', {
+    type: 'button', class: 'module__toggle', 'aria-expanded': String(open), 'aria-controls': panel.id,
+    onClick: () => {
+      panel.hidden = !panel.hidden;
+      toggle.setAttribute('aria-expanded', String(!panel.hidden));
+    },
+  },
+    mark,
+    h('span', { class: 'module__texts' },
+      h('span', { class: 'module__title' }, title), ' ',
+      h('span', { class: 'label module__count' }, detail)),
+    icon('down'));
+  return [h(level, { class: 'module__heading' }, toggle), panel];
+}
 
 /** Etiqueta pequeña con el bloque o el paso. */
 export const tag = (text) => h('p', { class: 'tag' }, text);
@@ -143,19 +173,40 @@ let roleLabel = '';
 /** Nombre de la ruta activa, para los ajustes de la cabecera. */
 export const setRoleLabel = (label) => { roleLabel = label; };
 
-/** RouteSummary: ruta activa y acceso para cambiarla. */
-export function routeSummary({ profile, modules }, chosen) {
+/** Cantidad de módulos y minutos de la ruta. */
+export const routeSize = ({ modules }) => {
   const minutes = Math.round(modules.reduce((sum, m) => sum + m.durationMinutes, 0) / 5) * 5;
-  return h('div', { class: 'route', role: 'group', 'aria-label': 'Tu ruta' },
-    h('p', {}, h('strong', {}, `Ruta: ${profile.label}`), ` ·\u00a0${modules.length}\u00a0módulos ·\u00a0~${minutes}\u00a0min`),
-    h('a', { class: 'button button--quiet', href: '#/rol' }, chosen ? 'Cambiar perfil' : 'Elegir mi perfil'));
+  return `${modules.length}\u00a0módulos\u00a0· ~${minutes}\u00a0min`;
+};
+
+/** RouteSummary: tarjeta con la ruta, el apoyo y un solo botón para editarlos. */
+export function routeSummary(data, { support, tested }) {
+  const panel = h('div', { class: 'button-row', id: 'route-edit', hidden: true },
+    h('a', { class: 'button', href: '#/rol' }, getRole() ? 'Cambiar perfil' : 'Elegir perfil'),
+    h('a', { class: 'button', href: '#/test/1' }, tested ? 'Repetir el test' : 'Hacer el test'));
+  const edit = h('button', {
+    type: 'button', class: 'button button--quiet', 'aria-expanded': 'false', 'aria-controls': panel.id,
+    'aria-label': 'Editar mi ruta',
+    onClick: () => {
+      panel.hidden = !panel.hidden;
+      edit.setAttribute('aria-expanded', String(!panel.hidden));
+    },
+  }, 'Editar');
+  return h('section', { class: 'route', 'aria-label': 'Tu ruta' },
+    h('div', { class: 'route__main' },
+      h('div', { class: 'route__texts' },
+        h('p', { class: 'steps__title' }, `Ruta: ${data.profile.label}`),
+        h('p', { class: 'label' }, `${support}\u00a0· ${routeSize(data)}`)),
+      edit),
+    panel);
 }
 
 /** AccessibilityQuickControl: panel dentro de la página (no modal). */
 function quickDrawer(roleLink) {
   const drawer = h('section', { class: 'drawer', id: 'quick-drawer', 'aria-label': 'Ajustes de lectura y audio', hidden: true },
     h('div', { class: 'a11y-bar' }, fontSelector(), themeSelector(), rateSelector(),
-      roleLink ? h('div', { class: 'drawer__role' },
+      // Antes de elegir perfil no hay atajo: se elige en el paso 3.
+      roleLink && getRole() ? h('div', { class: 'drawer__role' },
         h('p', { class: 'steps__title' }, 'Tu perfil'),
         h('p', {}, roleLabel),
         h('a', { class: 'button', href: '#/rol' }, 'Cambiar perfil')) : null));
@@ -180,9 +231,9 @@ function quickDrawer(roleLink) {
 /**
  * ProgressHeader: cabecera de todas las pantallas, con acceso directo a los ajustes.
  * Sin `title` muestra la marca (Dashboard y módulos); con `title`, volver y el paso actual.
- * @param {{title?:string, subtitle?:string, back?:{href:string,label:string}, settings?:boolean, roleLink?:boolean}} cfg
+ * @param {{title?:string, subtitle?:string, back?:{href:string,label:string}, settings?:boolean, roleLink?:boolean, segments?:{current:number,total:number}}} cfg
  */
-export function progressHeader({ title, subtitle, back, settings = true, roleLink = true } = {}) {
+export function progressHeader({ title, subtitle, back, settings = true, roleLink = true, segments } = {}) {
   const { btn, drawer } = quickDrawer(roleLink);
   return h('header', { class: 'app-header' },
     h('div', { class: 'progress-header' },
@@ -190,7 +241,8 @@ export function progressHeader({ title, subtitle, back, settings = true, roleLin
       title
         ? h('div', { class: 'progress-header__text' },
           h('p', { class: 'progress-header__step' }, title),
-          subtitle ? h('p', { class: 'progress-header__module' }, subtitle) : null)
+          subtitle ? h('p', { class: 'progress-header__module' }, subtitle) : null,
+          segments ? segmentBar(segments) : null)
         : h('a', { class: 'brand', href: '#/', 'aria-label': 'English UX Flow, ir al inicio' },
           h('span', { class: 'brand__mark' }, icon('sound')), h('span', {}, 'English UX Flow')),
       settings ? btn : null,
@@ -237,6 +289,81 @@ export function phrase(card, { tag = 'p' } = {}) {
       ];
     }),
   );
+}
+
+/** Mini-leyenda del código de color de la frase. El color siempre va con su nombre. */
+export const lingLegend = () => h('ul', { class: 'legend', role: 'list', 'aria-label': 'Colores de la frase' },
+  [['action', 'Acción'], ['connector', 'Conector'], ['ux', 'Término\u00a0UX']].map(([role, text]) =>
+    h('li', { class: 'legend__item' }, h('span', { class: `legend__dot legend__dot--${role}`, 'aria-hidden': 'true' }), text)));
+
+/**
+ * Botón de marcar una frase. El estado se lee en el texto, no solo en el color ni en el ícono.
+ * `onToggle` guarda el cambio y devuelve si quedó marcada.
+ */
+function markButton({ iconName, off, on, active, about, onToggle }) {
+  const text = h('span', {});
+  const btn = h('button', { type: 'button', class: 'mark' }, icon(iconName), text);
+  const paint = (value) => {
+    text.textContent = value ? on : off;
+    btn.classList.toggle('is-on', value);
+    btn.setAttribute('aria-label', `${value ? on : off}: ${about}`);
+  };
+  btn.addEventListener('click', () => paint(onToggle()));
+  paint(active);
+  return btn;
+}
+
+/** Estrella: guarda la frase en Favoritas. */
+export const saveButton = (card) => markButton({
+  iconName: 'star', off: 'Guardar', on: 'Guardada', active: isFavorite(card.id), about: card.meaning,
+  onToggle: () => {
+    const saved = toggleFavorite(card.id);
+    announce(saved ? 'Frase guardada en Favoritas' : 'Frase quitada de Favoritas');
+    return saved;
+  },
+});
+
+/** «Me costó»: anota la frase para repasarla. No cambia el progreso. */
+export const hardButton = (card) => markButton({
+  iconName: 'flag', off: 'Me costó', on: 'Para repasar', active: isPendingPhrase(card.id), about: card.meaning,
+  onToggle: () => {
+    const pending = togglePendingPhrase(card.id);
+    announce(pending ? 'Frase anotada para repasar. Tu progreso sigue igual.' : 'Frase quitada del repaso');
+    return pending;
+  },
+});
+
+/** Lista de frases con audio, significado y botones de marcar. La usan el cierre y Favoritas. */
+export const phraseList = (cards) => h('ul', { class: 'summary', role: 'list' },
+  cards.map((c) => h('li', { class: 'summary__item' },
+    playButton({ text: c.audio, label: `Escuchar frase: ${c.phrase}`, size: 'small', caption: false }),
+    h('div', { class: 'summary__texts' }, phrase(c), h('p', { class: 'muted' }, c.meaning),
+      h('div', { class: 'mark-row' }, saveButton(c), hardButton(c))))));
+
+/** Lee seguidas todas las frases de una lista. */
+export function listenAllButton(cards, list) {
+  let playing = false;
+  const label = h('span', {}, 'Escuchar todas');
+  const btn = h('button', { type: 'button', class: 'button', 'aria-pressed': 'false' }, icon('play'), label);
+  const mark = (i) => list.querySelectorAll('.summary__item').forEach((li, j) => li.classList.toggle('is-speaking', j === i));
+  const set = (value) => {
+    playing = value;
+    btn.setAttribute('aria-pressed', String(value));
+    btn.replaceChildren(icon(value ? 'pause' : 'play'), label);
+    label.textContent = value ? 'Detener' : 'Escuchar todas';
+    if (!value) mark(-1);
+  };
+  btn.addEventListener('click', () => {
+    if (!speech.isSupported) return announce('Este navegador no puede leer en voz alta.');
+    if (playing) { speech.stop(); set(false); return announce('Audio detenido'); }
+    document.querySelectorAll('.play.is-playing').forEach((b) => b.dispatchEvent(new CustomEvent('audio:reset')));
+    speech.speakSequence(cards.map((c) => c.audio), {
+      onStart: () => { set(true); announce('Reproduciendo todas las frases'); },
+      onItem: mark,
+      onEnd: () => set(false),
+    });
+  });
+  return btn;
 }
 
 /**
